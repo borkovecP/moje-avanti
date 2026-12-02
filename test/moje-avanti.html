@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.219</title>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.223</title>
 <link rel="apple-touch-icon" sizes="180x180" href="./moje-avanti-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./moje-avanti-icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="./moje-avanti-icon-512.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Moje AVANTI">
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}header{background:#a71f2b;color:white;padding:13px 25px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}header strong{font-size:23px}header small{display:block;opacity:.85;margin-top:3px}main{max-width:1480px;margin:25px auto;padding:0 18px}h1{font-size:25px;margin:0 0 8px}h2{font-size:21px;margin:0 0 16px}p{line-height:1.5}button,.filebutton{border:0;background:#a71f2b;color:#fff;border-radius:9px;padding:10px 14px;font:600 14px inherit;cursor:pointer}button{font-size:14px;font-weight:600}button.secondary,.filebutton{background:white;color:#34353a;border:1px solid #d7d9df}button.danger{background:#fff0f1;color:#9a1a24}button:hover,.tile:hover{filter:brightness(.97)}.panel{background:white;border:1px solid #e0e2e6;border-radius:14px;padding:20px;box-shadow:0 3px 14px #1c26300a}.muted{color:#737780}.lead{color:#737780;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;min-height:155px;padding:20px;background:white;border:1px solid #e0e2e6;border-radius:15px;color:#27282b;box-shadow:0 3px 12px #1c263008}.tile .symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:12px;background:#f9e8ea;color:#a71f2b;font-size:24px}.tile b{font-size:18px}.tile small{color:#737780;font-size:13px;font-weight:400}.tile.placeholder{opacity:.75}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline h1{margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,textarea{width:100%;padding:11px;border:1px solid #cfd2d9;border-radius:9px;font:inherit;background:white}input[type=file]{display:none}.search{margin-bottom:14px}.customer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding:9px 0}.customer:first-child{border-top:0}.customer h3{margin:0 0 3px;font-size:15px}.customer p{margin:0;font-size:13px;color:#737780}.customer button{padding:8px 11px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.wide{grid-column:1/-1}.address-group{border:1px solid #e0e2e6;border-radius:10px;padding:12px;margin-top:2px}.address-group summary{font-weight:700;cursor:pointer;padding:4px}.address-group .formgrid{margin-top:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.notice{font-size:12px;color:#777;margin-top:20px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px}.detail section{border-bottom:1px solid #eee;padding-bottom:12px}.detail h3{font-size:13px;color:#777;margin:0 0 7px}.detail p{margin:4px 0}.detail a{color:#a71f2b;text-decoration:none}.detail .full{grid-column:1/-1}[hidden]{display:none!important}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:140px}.detail{grid-template-columns:1fr}.detail .full{grid-column:auto}.formgrid{grid-template-columns:1fr}.toolbar button,.toolbar .filebutton{flex:1;text-align:center}header{padding:18px}main{margin:18px auto}}@media(max-width:420px){.tiles{gap:10px}.tile{padding:14px;min-height:135px}.tile b{font-size:16px}.topline{flex-wrap:wrap}}
@@ -1510,7 +1510,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 /* Kontrola aktuální schválené verze: pouze čtení, bez změn databáze. */
 (function(){
  'use strict';
- const THIS_VERSION='2.9.219';
+ const THIS_VERSION='2.9.223';
  const MANIFEST='./moje-avanti-release.json';
  let latestChecked=0, checking=false;
  function showWarning(message, version, canUpdate){
@@ -1535,7 +1535,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
  }
  // Každá verze má vlastní URL: nečteme případně zastaralý trvalý soubor.
  function openRelease(version){
-   const url=new URL('./moje-avanti-'+version+'.html',window.location.href);
+   const url=new URL('./moje-avanti.html',window.location.href);
    url.searchParams.set('release',version);
    url.searchParams.set('refresh',String(Date.now()));
    window.location.replace(url.href);
@@ -1797,6 +1797,20 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 #av211OpenSamplesDb{cursor:pointer;background:#eff3fc;border:1px solid #c8d5eb}
 #av211OpenSamplesDb strong{color:#245fa8}
 </style><style id="av218-theme">.av217-detail-visits .av218-count{color:#25384f}.av217-detail-visits .av218-negative{color:#ba2236}.av217-detail-visits .av218-positive{color:#23834b}.av217-detail-visits .av218-zero{color:#25384f}.av218-floating-task{display:flex;align-items:center;gap:8px}.av218-floating-task input{width:20px;height:20px}</style>
+
+<style id="avanti-sync-220-layout">
+/* 2.9.223 – bezpečné rozložení synchronizace na všech obrazovkách. */
+#syncBar.settings-sync-controls{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:12px!important;padding:16px!important}
+#syncBar>strong{grid-column:1/-1;width:auto!important}
+#syncBar #syncState{grid-column:1/-1;min-width:0!important;max-width:100%;width:100%;flex:none!important;overflow-wrap:anywhere;word-break:break-word;white-space:pre-wrap;line-height:1.55}
+#syncBar #syncIndicator{grid-column:1;justify-self:start;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#syncBar #syncChecked{grid-column:2;justify-self:end;align-self:center;white-space:normal;overflow-wrap:anywhere;text-align:right}
+#syncBar #syncLogin,#syncBar #syncCheckCloud{grid-column:1/-1;justify-self:start;max-width:100%;white-space:normal}
+#syncBar #syncEnable,#syncBar #syncNow,#syncBar #syncPause{grid-column:auto;justify-self:start;max-width:100%;white-space:normal}
+#syncBar #syncPause{grid-column:1/-1}
+#syncCheckResult{max-width:100%;box-sizing:border-box;overflow-x:auto;white-space:pre-wrap!important;overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:650px){#syncBar.settings-sync-controls{grid-template-columns:minmax(0,1fr)}#syncBar #syncChecked{grid-column:1;justify-self:start;text-align:left}#syncBar #syncEnable,#syncBar #syncNow,#syncBar #syncPause{grid-column:1;justify-self:stretch;width:100%}}
+</style>
 </head><body>
 <script>
 /* České státní a ostatní svátky (dny pracovního klidu); bez nových oprávnění ke Google účtu. */
@@ -1837,7 +1851,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
  };
 })();
 </script>
-<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version">2.9.219</span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
+<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version">2.9.223</span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
 <main>
 <section id="homeView"><div class="tiles">
 <button class="tile" id="tileCustomers"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg></span><b>Zákazníci <span id="tileCustomerIncomplete" class="unassigned-badge" hidden></span></b><small>Kontakty a karty zákazníků · <span id="homeCount">0</span></small></button>
@@ -2113,7 +2127,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 <option value="300000">Každých 5 minut (Mac)</option>
 </select></label>
 <p class="muted" id="syncIntervalInfo" style="font-size:13px;margin:8px 0 0">Nastavení platí jen pro toto zařízení. Po uložení změn se synchronizuje bez čekání na interval. Tlačítko „Synchronizovat nyní“ funguje kdykoliv.</p>
-</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.219</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
+</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.223</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
 
 <section id="av196MailView" hidden>
   <div class="topline"><button type="button" class="secondary" id="av196MailBack">← Nástroje</button><h1>Hromadné e-maily</h1></div>
@@ -3231,6 +3245,29 @@ async function av165ParseExcel(file){
  if(new Set(rows.filter(r=>!r.ico).map(r=>av165KeyName(r.name))).size!==rows.filter(r=>!r.ico).length)throw Error('Excel obsahuje duplicitní jména bez IČO.');
  return {months,rows,year:months[0].year};
 }
+// 2.9.223: verify persisted monthly values, including after cloud synchronization.
+function av222CheckImport(audit,byId){
+ const errors=[];
+ for(const row of audit){
+  const year=byId.get(row.id)?.turnovers?.[row.year];
+  for(const [month,amount] of Object.entries(row.months)){
+   if(!year||!Object.prototype.hasOwnProperty.call(year,month)||Number(year[month])!==amount)
+    errors.push(row.name+' / '+row.year+'/'+month+': očekáváno '+amount+', uloženo '+(year?.[month]??'CHYBÍ'));
+  }
+ }
+ return errors;
+}
+window.addEventListener('avanti-cloud-applied',()=>{
+ let audit;
+ try{audit=JSON.parse(localStorage.getItem('avanti-turnover-import-audit-v222')||'null');}catch(_){return;}
+ if(!Array.isArray(audit)||!audit.length)return;
+ const persisted=new Map((JSON.parse(localStorage.getItem(KEY)||'[]')).map(c=>[c.id,c]));
+ const differences=av222CheckImport(audit,persisted);
+ if(differences.length){
+  // Do not restore or overwrite anything automatically. Preserve the audit for manual recovery.
+  alert('POZOR: Po převzetí dat z cloudu se liší '+differences.length+' měsíčních obratů od posledního importu.\n'+differences.slice(0,12).join('\n')+'\nSynchronizaci pozastav a vytvoř zálohu.');
+ }
+});
 // 2.9.210: Both annual imports always process 12 months. No month checkbox.
 function av165Preview(imp,target=$('av165ExcelPreview')){
  const months=Array.from({length:12},(_,i)=>i+1);
@@ -3305,6 +3342,16 @@ function av165Preview(imp,target=$('av165ExcelPreview')){
    for(const {customer} of assignments){const old=originals.get(customer.id);customer.turnovers=JSON.parse(old.turnovers);if(old.aliases===undefined)delete customer.turnoverImportAliases;else customer.turnoverImportAliases=old.aliases;if(old.icoAliases===undefined)delete customer.turnoverImportIcoAliases;else customer.turnoverImportIcoAliases=old.icoAliases}
    return;
   }
+  // 2.9.223: never announce success unless all 12 months were actually saved for every linked customer.
+  const savedRecords=JSON.parse(localStorage.getItem(KEY)||'[]');
+  const savedById=new Map(savedRecords.map(c=>[c.id,c]));
+  const audit=assignments.map(({row,customer})=>({id:customer.id,name:row.name,year:String(imp.year),months:Object.fromEntries(months.map(m=>[String(m),Number(row.amounts[m])||0]))}));
+  const discrepancies=av222CheckImport(audit,savedById);
+  if(discrepancies.length){
+   alert('POZOR: Kontrola uložení zjistila '+discrepancies.length+' rozdílů!\n'+discrepancies.slice(0,12).join('\n')+'\nPonech zálohu a neprováděj další import.');
+   return;
+  }
+  try{localStorage.setItem('avanti-turnover-import-audit-v222',JSON.stringify(audit));}catch(_){/* localStorage samotných obratů byl již ověřen */}
   window.dispatchEvent(new Event('avanti-local-change'));
   if(current)av163RenderCustomerTurnover();av167RefreshIndicators();
   av165Pending=null;target.hidden=true;target.innerHTML='';
@@ -4300,7 +4347,7 @@ $('av200ExportCustomer').onclick=async()=>{
  finally{btn.disabled=false;btn.textContent='↓ Exportovat'}
 };
 $('add').onclick=()=>edit();$('detailBack').onclick=()=>show('listView');$('detailEdit').onclick=()=>edit(current);$('editBack').onclick=backEdit;$('cancel').onclick=backEdit;$('search').oninput=()=>{updateSearchClear();render()};function updateSearchClear(){$('searchClear').hidden=!$('search').value.length}$('searchClear').onclick=()=>{$('search').value='';updateSearchClear();render();$('search').focus()};updateSearchClear();
-$('form').onsubmit=async e=>{e.preventDefault();avCollectDraft();const obj={id:current||('c_'+Date.now()+'_'+Math.random().toString(36).slice(2))};for(const f of fields)obj[f]=$('form').elements[f].value.trim();obj.shortName=$('form').elements.shortName.value.trim();obj.ownVisitGroup=$('av191OwnGroup').value;obj.ownership=$('form').elements.customerOwnership.value==='cizi'?'cizi':'muj';obj.phone=normalizeAvantiPhone(obj.phone);obj.phone2=normalizeAvantiPhone(obj.phone2);obj.phoneUnavailable=$('customerPhoneUnavailable').checked&&!obj.phone&&!obj.phone2;obj.emailUnavailable=$('customerEmailUnavailable').checked&&!obj.email;obj.icoNone=$('customerIcoNone').checked;obj.ico=normIco(obj.ico);if(obj.icoNone)obj.ico='';if(obj.ico&&!/^\d{8}$/.test(obj.ico)){alert('IČO musí mít 8 číslic, nebo označ Nemá IČO / Doplnit později.');return;}if(current){const existing=data.find(x=>x.id===current);obj.archived=existing?.archived===true;obj.av217Regular=existing?.av217Regular===true;obj.sampleEvents=existing?.sampleEvents||[];obj.historyEntries=existing?.historyEntries||[];obj.sampleInventoryNoSamples=existing?.sampleInventoryNoSamples===true;obj.branches=existing?.branches||[];obj.primaryContactArchived=existing?.primaryContactArchived===true;}obj.contacts=avExtraDraft.filter(c=>c.name||c.phone||c.email);if(obj.contacts.some(c=>!c.name)){alert('U další kontaktní osoby vyplň jméno nebo prázdný řádek archivuj a pojmenuj.');return;}if(obj.contacts.some(c=>c.email&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c.email))){alert('Zkontroluj e-mail u kontaktní osoby.');return;}if(!obj.company){alert('Vyplň firmu.');return}if(!current&&pdfImportPending){const duplicate=pdfImportFindExisting(obj);if(duplicate){alert('Zákazník už v databázi existuje ('+duplicate.by+'). Nový záznam nevznikl.');return}}const missing=customerMissing(obj);if(missing.length){avantiHighlightMissing=true;avantiMarkCustomerMissing();const continueLater=await askAvantiDecision('Neúplná karta zákazníka','Chybí: '+missing.join(', ')+'\n\nZákazníka můžeš uložit a údaje doplnit později.','Doplnit nyní','Uložit a doplnit později');if(!continueLater)return;}if(current){const i=data.findIndex(x=>x.id===current);if(i<0)return;const stored=JSON.parse(localStorage.getItem(KEY)||'[]').find(x=>x.id===current);if(JSON.stringify(stored||null)!==editOriginal){alert('Karta se mezitím změnila. Zápis nebyl proveden, aby nedošlo ke ztrátě dat. Zkopíruj případné nové poznámky a znovu otevři kartu.');return}data[i]=obj}else data.push(obj);if(save()){pdfImportPending=null;$('pdfImportNotice').hidden=true;if(fromEdit==='visitView'){const newId=obj.id;visitCustomerCreation=false;const select=$('visitCustomer');select.add(new Option([obj.company,obj.person].filter(Boolean).join(' – '),newId));select.value=newId;visitCustomerLookup.setSelected(newId);visitSampleCustomerId=newId;vf.elements.city.value=obj.city||vf.elements.city.value;visitRefreshTargets();show('visitView')}else if(current)detail(current);else show('listView');window.dispatchEvent(new Event('avanti-local-change'))}};
+$('form').onsubmit=async e=>{e.preventDefault();avCollectDraft();const obj={...(current?data.find(x=>x.id===current)||{}:{}),id:current||('c_'+Date.now()+'_'+Math.random().toString(36).slice(2))};for(const f of fields)obj[f]=$('form').elements[f].value.trim();obj.shortName=$('form').elements.shortName.value.trim();obj.ownVisitGroup=$('av191OwnGroup').value;obj.ownership=$('form').elements.customerOwnership.value==='cizi'?'cizi':'muj';obj.phone=normalizeAvantiPhone(obj.phone);obj.phone2=normalizeAvantiPhone(obj.phone2);obj.phoneUnavailable=$('customerPhoneUnavailable').checked&&!obj.phone&&!obj.phone2;obj.emailUnavailable=$('customerEmailUnavailable').checked&&!obj.email;obj.icoNone=$('customerIcoNone').checked;obj.ico=normIco(obj.ico);if(obj.icoNone)obj.ico='';if(obj.ico&&!/^\d{8}$/.test(obj.ico)){alert('IČO musí mít 8 číslic, nebo označ Nemá IČO / Doplnit později.');return;}if(current){const existing=data.find(x=>x.id===current);obj.archived=existing?.archived===true;obj.av217Regular=existing?.av217Regular===true;obj.sampleEvents=existing?.sampleEvents||[];obj.historyEntries=existing?.historyEntries||[];obj.sampleInventoryNoSamples=existing?.sampleInventoryNoSamples===true;obj.branches=existing?.branches||[];obj.primaryContactArchived=existing?.primaryContactArchived===true;}obj.contacts=avExtraDraft.filter(c=>c.name||c.phone||c.email);if(obj.contacts.some(c=>!c.name)){alert('U další kontaktní osoby vyplň jméno nebo prázdný řádek archivuj a pojmenuj.');return;}if(obj.contacts.some(c=>c.email&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c.email))){alert('Zkontroluj e-mail u kontaktní osoby.');return;}if(!obj.company){alert('Vyplň firmu.');return}if(!current&&pdfImportPending){const duplicate=pdfImportFindExisting(obj);if(duplicate){alert('Zákazník už v databázi existuje ('+duplicate.by+'). Nový záznam nevznikl.');return}}const missing=customerMissing(obj);if(missing.length){avantiHighlightMissing=true;avantiMarkCustomerMissing();const continueLater=await askAvantiDecision('Neúplná karta zákazníka','Chybí: '+missing.join(', ')+'\n\nZákazníka můžeš uložit a údaje doplnit později.','Doplnit nyní','Uložit a doplnit později');if(!continueLater)return;}if(current){const i=data.findIndex(x=>x.id===current);if(i<0)return;const stored=JSON.parse(localStorage.getItem(KEY)||'[]').find(x=>x.id===current);if(JSON.stringify(stored||null)!==editOriginal){alert('Karta se mezitím změnila. Zápis nebyl proveden, aby nedošlo ke ztrátě dat. Zkopíruj případné nové poznámky a znovu otevři kartu.');return}data[i]=obj}else data.push(obj);if(save()){pdfImportPending=null;$('pdfImportNotice').hidden=true;if(fromEdit==='visitView'){const newId=obj.id;visitCustomerCreation=false;const select=$('visitCustomer');select.add(new Option([obj.company,obj.person].filter(Boolean).join(' – '),newId));select.value=newId;visitCustomerLookup.setSelected(newId);visitSampleCustomerId=newId;vf.elements.city.value=obj.city||vf.elements.city.value;visitRefreshTargets();show('visitView')}else if(current)detail(current);else show('listView');window.dispatchEvent(new Event('avanti-local-change'))}};
 $('delete').onclick=()=>{if(!current||!confirm('Opravdu smazat tohoto zákazníka?'))return;const deletedId=current;data=data.filter(x=>x.id!==current);if(save()){markDeleted('customers',deletedId);show('listView')}};
 // Samostatny tabulkovy import/export zakazniku (zalohy JSON zustavaji nedotcene).
 function normalizeAvantiPhone(value){let v=String(value||'').trim();if(!v)return '';v=v.replace(/^(00)(\d+)/,'+$2');if(/^\+/.test(v))return v;const digits=v.replace(/\D/g,'');if(digits.length===9)return '+420 '+digits.replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3');return v;}
@@ -4848,7 +4895,7 @@ $('googleOriginHint').hidden=!(editId&&isGoogleImportedVisit(originalCalendarEve
 const visitRecord=editId?visits.find(x=>x.id===editId):null;
 visitCityPolicy();
 renderVisitSampleDraft();visitSampleCustomerId=vf.elements.customerId.value;visitCustomerLookup.setSelected(visitSampleCustomerId);if(editId){const original=visits.find(x=>x.id===editId);if(original){visitRefreshTargets(original.branchId||'',original.contactId||'');vf.elements.city.value=original.city||'';}}show('visitView');window.avantiVisitTasksStart?.();window.av210GiftVisitStart?.(editId);avLoanRender();queueMicrotask(()=>{av219MeetingSwitchIfSelected();if(!$('visitView').classList.contains('av219-is-meeting'))maybeShowInventoryReminder()});}
-// 2.9.219: jednoduchý zápis porad používá stejný záznam návštěvy i původní vazbu na Google.
+// 2.9.223: jednoduchý zápis porad používá stejný záznam návštěvy i původní vazbu na Google.
 let av219MeetingOpening=false;
 function av219MeetingSwitchIfSelected(){
  if($('visitView').hidden||av219MeetingOpening)return;
@@ -7494,7 +7541,7 @@ async function verifiedGoogleEndResolutions(base,loc,remote){
  }
  return result;
 }
-function merge(base,loc,remote,verifiedEnds={}){
+function merge(base,loc,remote,verifiedEnds={},approvedRegularRepair=false){
  const gone={customers:{...remote.deleted.customers,...loc.deleted.customers},visits:{...remote.deleted.visits,...loc.deleted.visits}};
  const out={customers:[],visits:[],deleted:gone,settings:{historyView:''}};
  for(const kind of ['customers','visits']){
@@ -7555,6 +7602,14 @@ function merge(base,loc,remote,verifiedEnds={}){
        const suffixR=rv.slice(bv.length).split('\n').map(x=>x.trim()).filter(Boolean);
        const extra=[...new Set([...suffixR,...suffixL])];
        obj[field]=bv+(extra.length?'\n'+extra.join('\n'):'');
+       continue;
+      }
+      // 2.9.223: jediná ručně schválená oprava. Platí jen při aktivaci,
+      // pouze pro přesné ID, pole a očekávané hodnoty. Diagnostika ji nevyužívá.
+      if(approvedRegularRepair===true&&kind==='customers'&&
+         id==='c_1792508864721_uswhu4f2pc'&&field==='av217Regular'&&
+         bv===undefined&&lv===true&&rv===false){
+       obj[field]=true;
        continue;
       }
       throw Error('Současná úprava stejného pole ('+kind+'/'+id+'/'+field+'). Nic se nepřepsalo; synchronizace pozastavena');
@@ -7733,7 +7788,29 @@ $('syncCheckCloud').onclick=async()=>{
       'Po případném sloučení: '+p.final+' zákazníků, '+p.finalVisits+' návštěv.',
       'Rozdíl vůči Macu: '+(eq(device,merged)?'žádný':'ano'),
       'Rozdíl vůči cloudu: '+(eq(remote,merged)?'žádný':'ano'));
-    }catch(err){lines.push('⚠ KONFLIKT NEBO OCHRANNÉ ZASTAVENÍ: '+err.message)}
+    }catch(err){
+     lines.push('⚠ KONFLIKT NEBO OCHRANNÉ ZASTAVENÍ: '+err.message);
+     // 2.9.223: výhradně čtení hodnot ze tří již načtených snímků.
+     // Nevytváří zápis, nemění localStorage ani stav synchronizace.
+     const m=String(err?.message||'').match(/Současná úprava stejného pole \((customers|visits)\/([^/]+)\/([^)]*)\)/);
+     if(m){
+      const [,kind,id,field]=m;
+      const b=base[kind].find(x=>x.id===id);
+      const l=device[kind].find(x=>x.id===id);
+      const r=remote[kind].find(x=>x.id===id);
+      const format=(rec)=>!rec?'ZÁZNAM NENALEZEN':!Object.prototype.hasOwnProperty.call(rec,field)?'NEUVEDENO (pole chybí)':
+       typeof rec[field]==='boolean'?(rec[field]?'ANO (true)':'NE (false)'):
+       JSON.stringify(rec[field])?.slice(0,250)||'null';
+      lines.push('', 'DETAIL KONFLIKTU – POUZE ČTENÍ',
+       'Zákazník / záznam: '+(l?.company||r?.company||l?.person||r?.person||id),
+       'Pole: '+field+(field==='av217Regular'?' (Stálý zákazník)':''),
+       'Společný základ: '+format(b),
+       'Mac (aktuálně): '+format(l),
+       'Cloud (aktuálně): '+format(r),
+       'Rozdíl mezi Macem a cloudem: '+(eq(l?.[field],r?.[field])?'NE':'ANO'),
+       'ŽÁDNÁ DATA NEBYLA ZMĚNĚNA. Nepovoluj synchronizaci, dokud není konflikt vyřešen.');
+     }
+    }
    }
   }
   lines.push('','ČÍSELNÍK VZORKŮ');
@@ -7831,11 +7908,30 @@ $('syncEnable').onclick=async()=>{
     base=repairProtection(clean(JSON.parse(raw)));valid(base);
     let proof={};
     try{result=merge(base,before,remote)}catch(e){
-     if(!String(e.message||'').includes('Google konec události má skutečně rozdílné hodnoty'))throw e;
-     proof=await verifiedGoogleEndResolutions(base,before,remote);
-     if(!eq(local(),beforeRaw)||user?.uid!==uid)
-      throw Error('Místní data se během ověřování Google změnila. Nic se nepřepsalo.');
-     result=merge(base,before,remote,proof);
+     const expected='Současná úprava stejného pole (customers/c_1792508864721_uswhu4f2pc/av217Regular)';
+     if(String(e.message||'').includes(expected)){
+      const target='c_1792508864721_uswhu4f2pc';
+      const b=base.customers.find(x=>x.id===target);
+      const l=before.customers.find(x=>x.id===target);
+      const r=remote.customers.find(x=>x.id===target);
+      if(!b||!l||!r||Object.prototype.hasOwnProperty.call(b,'av217Regular')||
+         l.av217Regular!==true||r.av217Regular!==false)
+       throw Error('Údaje INTERFLOOR se změnily. Oprava není povolena; nejprve spusť diagnostiku znovu.');
+      if(!confirm('JEDNORÁZOVÁ OPRAVA KONFLIKTU – INTERFLOOR v.o.s.\n\n'+
+         'Stálý zákazník: Mac ANO, cloud NE, společný základ bez hodnoty.\n\n'+
+         'Výslovně jsi schválil ANO. Při sloučení se nastaví ANO. '+
+         'Žádný další konflikt nebude automaticky řešen.\n\n'+
+         'Pokračovat k závěrečné kontrole a potvrzení synchronizace?'))return;
+      if(!eq(local(),beforeRaw)||user?.uid!==uid)
+       throw Error('Místní data se mezitím změnila. Nic nebylo přepsáno.');
+      result=merge(base,before,remote,{},true);
+     }else{
+      if(!String(e.message||'').includes('Google konec události má skutečně rozdílné hodnoty'))throw e;
+      proof=await verifiedGoogleEndResolutions(base,before,remote);
+      if(!eq(local(),beforeRaw)||user?.uid!==uid)
+       throw Error('Místní data se během ověřování Google změnila. Nic se nepřepsalo.');
+      result=merge(base,before,remote,proof);
+     }
     }
     requiresWrite=!eq(result,remote);
    }
@@ -10040,7 +10136,7 @@ header nav .av217-hidden-nav{display:none!important}
 .av217-event-name{background:#e8f0fb;color:#204e85}
 .av217-settings-title{margin:18px 0 12px}
 @media(max-width:700px){#detailView .av167-heading{flex-wrap:wrap}#detailView .av167-heading h1{flex:1 0 100%}.av217-detail-visits{margin-left:0;margin-right:auto}.av167-heading #av167DetailTrend{margin-left:auto}}
-/* 2.9.219: pouze podnabídka dlaždice Návštěvy */
+/* 2.9.223: pouze podnabídka dlaždice Návštěvy */
 /* Vnořené dlaždice mají stejné rozměry a styl jako hlavní dlaždice. */
 #av215VisitsMenu .av215-visits-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,240px));justify-content:center;gap:17px;max-width:100%;margin:24px auto 0}
 #av215VisitsMenu .av215-visits-tiles .tile{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;min-height:205px;min-width:0;padding:20px;border-radius:15px;background:var(--soft)!important;border:2px solid color-mix(in srgb,var(--accent) 76%,#253443);box-shadow:0 4px 13px #14233712;color:var(--accent)!important;opacity:1}
@@ -10054,7 +10150,7 @@ header nav .av217-hidden-nav{display:none!important}
 @media(max-width:700px){#av215VisitsMenu .av215-visits-tiles{gap:11px;margin-top:15px}#av215VisitsMenu .av215-visits-tiles .tile{min-height:155px;padding:12px}#av215VisitsMenu .av215-visits-tiles .tile .symbol{width:62px;height:62px}#av215VisitsMenu .av215-visits-tiles .tile .symbol svg{width:54px;height:54px}#av215VisitsMenu .av215-visits-tiles .tile b{font-size:16px}}
 </style>
 <script>
-/* 2.9.219: change only the entry point of the home Visits tile. */
+/* 2.9.223: change only the entry point of the home Visits tile. */
 (function(){
  'use strict';
  const byId=id=>document.getElementById(id);
