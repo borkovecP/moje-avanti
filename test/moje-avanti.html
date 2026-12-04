@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.231</title>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.232</title>
 <link rel="apple-touch-icon" sizes="180x180" href="./moje-avanti-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./moje-avanti-icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="./moje-avanti-icon-512.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Moje AVANTI">
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}header{background:#a71f2b;color:white;padding:13px 25px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}header strong{font-size:23px}header small{display:block;opacity:.85;margin-top:3px}main{max-width:1480px;margin:25px auto;padding:0 18px}h1{font-size:25px;margin:0 0 8px}h2{font-size:21px;margin:0 0 16px}p{line-height:1.5}button,.filebutton{border:0;background:#a71f2b;color:#fff;border-radius:9px;padding:10px 14px;font:600 14px inherit;cursor:pointer}button{font-size:14px;font-weight:600}button.secondary,.filebutton{background:white;color:#34353a;border:1px solid #d7d9df}button.danger{background:#fff0f1;color:#9a1a24}button:hover,.tile:hover{filter:brightness(.97)}.panel{background:white;border:1px solid #e0e2e6;border-radius:14px;padding:20px;box-shadow:0 3px 14px #1c26300a}.muted{color:#737780}.lead{color:#737780;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;min-height:155px;padding:20px;background:white;border:1px solid #e0e2e6;border-radius:15px;color:#27282b;box-shadow:0 3px 12px #1c263008}.tile .symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:12px;background:#f9e8ea;color:#a71f2b;font-size:24px}.tile b{font-size:18px}.tile small{color:#737780;font-size:13px;font-weight:400}.tile.placeholder{opacity:.75}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline h1{margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,textarea{width:100%;padding:11px;border:1px solid #cfd2d9;border-radius:9px;font:inherit;background:white}input[type=file]{display:none}.search{margin-bottom:14px}.customer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding:9px 0}.customer:first-child{border-top:0}.customer h3{margin:0 0 3px;font-size:15px}.customer p{margin:0;font-size:13px;color:#737780}.customer button{padding:8px 11px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.wide{grid-column:1/-1}.address-group{border:1px solid #e0e2e6;border-radius:10px;padding:12px;margin-top:2px}.address-group summary{font-weight:700;cursor:pointer;padding:4px}.address-group .formgrid{margin-top:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.notice{font-size:12px;color:#777;margin-top:20px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px}.detail section{border-bottom:1px solid #eee;padding-bottom:12px}.detail h3{font-size:13px;color:#777;margin:0 0 7px}.detail p{margin:4px 0}.detail a{color:#a71f2b;text-decoration:none}.detail .full{grid-column:1/-1}[hidden]{display:none!important}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:140px}.detail{grid-template-columns:1fr}.detail .full{grid-column:auto}.formgrid{grid-template-columns:1fr}.toolbar button,.toolbar .filebutton{flex:1;text-align:center}header{padding:18px}main{margin:18px auto}}@media(max-width:420px){.tiles{gap:10px}.tile{padding:14px;min-height:135px}.tile b{font-size:16px}.topline{flex-wrap:wrap}}
@@ -1517,7 +1517,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 /* Kontrola aktuální schválené verze: pouze čtení, bez změn databáze. */
 (function(){
  'use strict';
- const THIS_VERSION='2.9.231';
+ const THIS_VERSION='2.9.232';
  const MANIFEST='./moje-avanti-release.json';
  let latestChecked=0, checking=false;
  function showWarning(message, version, canUpdate){
@@ -1908,7 +1908,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 @media(max-width:600px){.av227-dialog{padding:16px}.av227-dialog .actions button{flex:1 1 100%}}
 </style>
 <style id="avanti-contact-history-v29228">
-/* 2.9.231: způsob kontaktu pouze v přehledu návštěv zákazníka a provozovny. */
+/* 2.9.232: způsob kontaktu pouze v přehledu návštěv zákazníka a provozovny. */
 .visit-history-date{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
 .av228-contact-badge{display:inline-flex;align-items:center;vertical-align:middle;white-space:nowrap;font-size:12px;font-weight:700;line-height:1.25;padding:4px 8px;border-radius:20px;border:1px solid #cbd5e1;background:#edf2f7;color:#415267}
 .av228-contact-email{background:#e8f1ff;border-color:#bad1ee;color:#245a94}
@@ -1935,7 +1935,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 #av196MailSaved{border:1px solid #b9cfbe;border-radius:9px;padding:11px;background:#eef8ef;color:#285d39;font-size:13px}
 </style>
 <style id="av229-mail-history-style">.avanti-history-line.av229-mail-history-line{background:#e8ebef;border-left:5px solid #566171;border-radius:8px;padding:10px 12px}.av229-mail-history-line .avanti-history-icon{color:#4b5869}</style><style id="av230-sample-categories">
-/* 2.9.231: Kategorie jsou rozbalovací bloky, nikoli výběrový filtr. */
+/* 2.9.232: Kategorie jsou rozbalovací bloky, nikoli výběrový filtr. */
 #pane-samples .sample-filter-wrap,#pane-samples .sample-sort-label,#branchPaneSamples .sample-filter-wrap,#branchPaneSamples .sample-sort-label{display:none!important}
 .av230-category{background:#fff;border:1px solid #dfe3e9;border-radius:12px;margin:9px 0;overflow:hidden}
 .av230-category>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;padding:14px 16px;font-weight:750;font-size:16px;cursor:pointer;background:#fafbfc;color:#273245}
@@ -2001,7 +2001,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
  };
 })();
 </script>
-<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version">2.9.231</span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
+<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version">2.9.232</span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
 <main>
 <section id="homeView"><div class="tiles">
 <button class="tile" id="tileCustomers"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg></span><b>Zákazníci <span id="tileCustomerIncomplete" class="unassigned-badge" hidden></span></b><small>Kontakty a karty zákazníků · <span id="homeCount">0</span></small></button>
@@ -2021,6 +2021,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
   <div class="topline"><button type="button" class="secondary" id="av215VisitsBack">← Zpět</button><h1>Návštěvy</h1></div>
   <div class="tiles av215-visits-tiles">
     <button class="tile" type="button" id="av215VisitNew"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4.5h6M9 10h6M9 14h3M14 19l5-5 2 2-5 5-3 1z"/></svg></span><b>Nová návštěva</b><small>Rychlý zápis návštěvy</small></button>
+    <button class="tile" type="button" id="av232VisitPlan"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 15h4M10 13v4"/></svg></span><b>Plánovaná návštěva</b><small>Naplánovat schůzku</small></button>
     <button class="tile" type="button" id="av215VisitList"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 9h9M8 13h9M8 17h6"/></svg></span><b>Seznam návštěv</b><small>Historie a přehled návštěv</small></button>
   </div>
 </section>
@@ -2294,7 +2295,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 <option value="300000">Každých 5 minut (Mac)</option>
 </select></label>
 <p class="muted" id="syncIntervalInfo" style="font-size:13px;margin:8px 0 0">Nastavení platí jen pro toto zařízení. Po uložení změn se synchronizuje bez čekání na interval. Tlačítko „Synchronizovat nyní“ funguje kdykoliv.</p>
-</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.231</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
+</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.232</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
 
 <section id="av196MailView" hidden>
   <div class="topline"><button type="button" class="secondary" id="av196MailBack">← Nástroje</button><h1>Hromadné e-maily</h1></div>
@@ -3888,7 +3889,7 @@ for(const id of ['sampleSort','branchSampleSort']){
 document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const prefix of ['sample','branchSample']){
  const pop=$(prefix+'FilterPopup');if(pop)pop.hidden=true;$(prefix+'FilterButton')?.setAttribute('aria-expanded','false');
 }});
-// 2.9.231 – zvláštní pořadí pro zobrazení, synchronizované v číselníku vzorků.
+// 2.9.232 – zvláštní pořadí pro zobrazení, synchronizované v číselníku vzorků.
 const AV230_DEFAULT_ORDER=['Vzorky','Kufry','Knihy','Katalogy','Stojany','Ostatní'];
 const av230OpenState={company:null,branch:null};
 function av230Order(catalog=getSampleCatalog()){
@@ -5633,7 +5634,7 @@ function avantiMonthShowAll(cell,events){
  const list=document.createElement('div');list.className='avanti-month-dialog-events';
  for(const event of events){
   const item=document.createElement('button');item.type='button';
-  for(const style of ['cal-assigned-event','cal-google-event','cal-google-removed','cal-followup-event']){
+  for(const style of ['cal-assigned-event','cal-google-event','cal-google-removed','cal-followup-event','av232-email-calendar']){
    if(event.classList.contains(style))item.classList.add(style);
   }
   const time=document.createElement('span');time.className='avanti-month-popup-time';
@@ -5704,7 +5705,7 @@ function renderCalendar(){
   const holiday=valid?window.avantiCzechHolidayName?.(iso)||'':'';
   html+='<div class="cal-day'+(!valid?' outside':'')+((valid&&(date.getDay()===0||date.getDay()===6))?' weekend':'')+(iso===today?' today':'')+(iso&&iso===calSelectedDate?' cal-selected-date':'')+'"'+(calMode==='month'?' style="--avanti-month-weeks:'+monthWeeks+'"':'')+' data-cal-date="'+iso+'"><div class="cal-number">'+(valid?(calMode==='month'?date.getDate():date.toLocaleDateString('cs-CZ',{weekday:'short',day:'numeric',month:'numeric'})):'')+'</div>'+(holiday?'<div class="cal-holiday" title="'+safe(holiday)+'">'+safe(holiday)+'</div>':'')+events.map(v=>{
    const c=data.find(x=>x.id===v.customerId),name=visitDisplayName(v);
-   return '<button class="cal-event'+(avantiIsFollowUp(v)?' cal-followup-event':v.status==='planned'?' cal-assigned-event':'')+(v.status!=='planned'&&v.googleCalendarDeleted===true?' cal-google-removed':'')+'" type="button" data-avanti-all-day="'+String(v.calendarAllDay===true||v.googleAllDay===true)+'" data-cal-visit="'+safe(v.id)+'">'+(v.time||v.calendarAllDay===true||isGoogleImportedVisit(v)?'<small>'+safe(visitTimeLabel(v))+'</small>':'')+(v.status!=='planned'&&v.googleCalendarDeleted===true?'<small>Mimo Google · uskutečněná</small>':'')+'<span class="avanti-cal-name"><span class="avanti-status-dot avanti-dot-'+(avantiIsFollowUp(v)?'followup':v.status==='planned'?'planned':'completed')+'" aria-hidden="true"></span>'+safe(name)+(v.mode==='own'&&(c?.sampleEvents||[]).some(ev=>ev.visitId===v.id)?' 📦':'')+'</span>'+(v.city&&!isInternalVisit(v)?'<span class="avanti-cal-city">⌖ '+safe(v.city)+'</span>':'')+'</button>';
+   return '<button class="cal-event'+(String(v.contactType||'').toLowerCase()==='email'?' av232-email-calendar':'')+(avantiIsFollowUp(v)?' cal-followup-event':v.status==='planned'?' cal-assigned-event':'')+(v.status!=='planned'&&v.googleCalendarDeleted===true?' cal-google-removed':'')+'" type="button" data-avanti-all-day="'+String(v.calendarAllDay===true||v.googleAllDay===true)+'" data-cal-visit="'+safe(v.id)+'">'+(v.time||v.calendarAllDay===true||isGoogleImportedVisit(v)?'<small>'+safe(visitTimeLabel(v))+'</small>':'')+(v.status!=='planned'&&v.googleCalendarDeleted===true?'<small>Mimo Google · uskutečněná</small>':'')+'<span class="avanti-cal-name"><span class="avanti-status-dot avanti-dot-'+(avantiIsFollowUp(v)?'followup':v.status==='planned'?'planned':'completed')+'" aria-hidden="true"></span>'+safe(name)+(v.mode==='own'&&(c?.sampleEvents||[]).some(ev=>ev.visitId===v.id)?' 📦':'')+'</span>'+(v.city&&!isInternalVisit(v)?'<span class="avanti-cal-city">⌖ '+safe(v.city)+'</span>':'')+'</button>';
   }).join('')+'</div>';
  }
  $('calGrid').innerHTML=html;
@@ -10573,6 +10574,38 @@ header nav .av217-hidden-nav{display:none!important}
   });
  }
  for(const id of ['sampleSearch','branchSampleSearch'])install(id);
+})();
+</script>
+
+<style id="av232-visit-and-email-style">
+/* 2.9.232: existing visits menu + single shared meeting form. */
+#av215VisitsMenu .av215-visits-tiles{grid-template-columns:repeat(3,minmax(0,240px))}
+#av232VisitPlan{--accent:#146b43;--soft:#e1f2e8}
+@media(max-width:700px){#av215VisitsMenu .av215-visits-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){#av215VisitsMenu .av215-visits-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* A visit logged as email is gray in month, week and day calendar views. */
+#calendarView .cal-event.av232-email-calendar,
+.avanti-month-dialog-events button.av232-email-calendar{
+ background:#e9edf2!important;background-image:none!important;
+ color:#303b4c!important;border-left:4px solid #596474!important;
+ border-color:#c5cdd7!important;
+}
+#calendarView .cal-event.av232-email-calendar small,
+#calendarView .cal-event.av232-email-calendar .avanti-cal-city,
+.avanti-month-dialog-events button.av232-email-calendar .avanti-month-popup-name{color:#465466!important}
+#calendarView .cal-event.av232-email-calendar .avanti-status-dot,
+.avanti-month-dialog-events button.av232-email-calendar .avanti-status-dot{background:#596474!important}
+</style>
+<script id="av232-visit-plan-entry">
+(function(){
+ 'use strict';
+ const tile=document.getElementById('av232VisitPlan');
+ if(!tile)return;
+ tile.addEventListener('click',()=>{
+  // Reuse the calendar's original planning form, including one-off visitors.
+  document.getElementById('calNewOpen')?.click();
+  document.getElementById('calNewMeeting')?.click();
+ });
 })();
 </script>
 </body></html>
