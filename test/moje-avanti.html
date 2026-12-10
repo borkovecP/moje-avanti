@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.245</title>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.246</title>
 <link rel="apple-touch-icon" sizes="180x180" href="./moje-avanti-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./moje-avanti-icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="./moje-avanti-icon-512.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Moje AVANTI">
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}header{background:#a71f2b;color:white;padding:13px 25px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}header strong{font-size:23px}header small{display:block;opacity:.85;margin-top:3px}main{max-width:1480px;margin:25px auto;padding:0 18px}h1{font-size:25px;margin:0 0 8px}h2{font-size:21px;margin:0 0 16px}p{line-height:1.5}button,.filebutton{border:0;background:#a71f2b;color:#fff;border-radius:9px;padding:10px 14px;font:600 14px inherit;cursor:pointer}button{font-size:14px;font-weight:600}button.secondary,.filebutton{background:white;color:#34353a;border:1px solid #d7d9df}button.danger{background:#fff0f1;color:#9a1a24}button:hover,.tile:hover{filter:brightness(.97)}.panel{background:white;border:1px solid #e0e2e6;border-radius:14px;padding:20px;box-shadow:0 3px 14px #1c26300a}.muted{color:#737780}.lead{color:#737780;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;min-height:155px;padding:20px;background:white;border:1px solid #e0e2e6;border-radius:15px;color:#27282b;box-shadow:0 3px 12px #1c263008}.tile .symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:12px;background:#f9e8ea;color:#a71f2b;font-size:24px}.tile b{font-size:18px}.tile small{color:#737780;font-size:13px;font-weight:400}.tile.placeholder{opacity:.75}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline h1{margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,textarea{width:100%;padding:11px;border:1px solid #cfd2d9;border-radius:9px;font:inherit;background:white}input[type=file]{display:none}.search{margin-bottom:14px}.customer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding:9px 0}.customer:first-child{border-top:0}.customer h3{margin:0 0 3px;font-size:15px}.customer p{margin:0;font-size:13px;color:#737780}.customer button{padding:8px 11px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.wide{grid-column:1/-1}.address-group{border:1px solid #e0e2e6;border-radius:10px;padding:12px;margin-top:2px}.address-group summary{font-weight:700;cursor:pointer;padding:4px}.address-group .formgrid{margin-top:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.notice{font-size:12px;color:#777;margin-top:20px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px}.detail section{border-bottom:1px solid #eee;padding-bottom:12px}.detail h3{font-size:13px;color:#777;margin:0 0 7px}.detail p{margin:4px 0}.detail a{color:#a71f2b;text-decoration:none}.detail .full{grid-column:1/-1}[hidden]{display:none!important}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:140px}.detail{grid-template-columns:1fr}.detail .full{grid-column:auto}.formgrid{grid-template-columns:1fr}.toolbar button,.toolbar .filebutton{flex:1;text-align:center}header{padding:18px}main{margin:18px auto}}@media(max-width:420px){.tiles{gap:10px}.tile{padding:14px;min-height:135px}.tile b{font-size:16px}.topline{flex-wrap:wrap}}
@@ -1521,7 +1521,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 /* Kontrola aktuální schválené verze: pouze čtení, bez změn databáze. */
 (function(){
  'use strict';
- const THIS_VERSION='2.9.245';
+ const THIS_VERSION='2.9.246';
  const MANIFEST='./moje-avanti-release.json';
  let latestChecked=0, checking=false;
  function showWarning(message, version, canUpdate){
@@ -2019,7 +2019,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
  };
 })();
 </script>
-<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version">2.9.245</span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
+<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version">2.9.246</span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
 <main>
 <section id="homeView"><div class="tiles">
 <button class="tile" id="tileCustomers"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg></span><b>Zákazníci <span id="tileCustomerIncomplete" class="unassigned-badge" hidden></span></b><small>Kontakty a karty zákazníků · <span id="homeCount">0</span></small></button>
@@ -2320,7 +2320,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 <option value="300000">Každých 5 minut (Mac)</option>
 </select></label>
 <p class="muted" id="syncIntervalInfo" style="font-size:13px;margin:8px 0 0">Nastavení platí jen pro toto zařízení. Po uložení změn se synchronizuje bez čekání na interval. Tlačítko „Synchronizovat nyní“ funguje kdykoliv.</p>
-</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.245</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
+</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.246</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
 
 <section id="av196MailView" hidden>
   <div class="topline"><button type="button" class="secondary" id="av196MailBack">← Nástroje</button><h1>Hromadné e-maily</h1></div>
@@ -6146,7 +6146,7 @@ $('visitDetailDelete').onclick=()=>{
   const visit=visits.find(v=>v.id===visitDetailId);
   if(!visit)return;
   const label=visit.date?new Date(visit.date+'T12:00:00').toLocaleDateString('cs-CZ'):'bez data';
-  // 2.9.245: propojené dárkové výdeje nesmí zmizet ani se tiše odečíst dvakrát.
+  // 2.9.246: propojené dárkové výdeje nesmí zmizet ani se tiše odečíst dvakrát.
   const stock=window.av242WarehouseVisit;
   const linked=stock?.getIssues?.(visitDetailId)||[];
   let voidStock=false;
@@ -10132,7 +10132,7 @@ function currentCustomers(){return customerContext().customers.filter(c=>c&&!c.a
 const cusName=c=>[c.company||c.person||'Zákazník',c.city].filter(Boolean).join(' – ');
 function balances(){const map=new Map(db.items.map(x=>[x.id,{receipt:0,customer:0,return:0,balance:0}]));for(const m of db.movements){const a=map.get(m.itemId);if(!a)continue;a[m.type]+=m.qty;a.balance+=(m.type==='receipt'?m.qty:-m.qty)}return map}
 const moveNames={receipt:'Příjem',customer:'Výdej na zákazníka',return:'Vratka na firmu'};
-// 2.9.245: storno je nový nezměnitelný opravný příjem, navázaný na původní výdej.
+// 2.9.246: storno je nový nezměnitelný opravný příjem, navázaný na původní výdej.
 const reversalId=movementId=>'gift_void_v242_'+movementId;
 const reversed=m=>db.movements.some(x=>x.reversalOf===m.id);
 const activeVisitIssues=visitId=>db.movements.filter(m=>m.type==='customer'&&m.visitId===visitId&&!reversed(m));
@@ -11007,7 +11007,7 @@ header nav .av217-hidden-nav{display:none!important}
 .av243-svg{max-height:none}
 @media(max-width:850px){.av244-goal-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.av243-legend{gap:10px!important;font-size:10px}.av244-panel-kpi{white-space:normal;text-align:right;font-size:10px}}
 </style><style id="av245ExactDashboardStyle">
-/* 2.9.245: faithfully reproduce approved blue-header dashboard while retaining AVANTI global navigation */
+/* 2.9.246: faithfully reproduce approved blue-header dashboard while retaining AVANTI global navigation */
 #av243DashboardView .av243-dashboard-toolbar{background:#fff;border:1px solid #d5deea;border-radius:10px;padding:8px 14px;margin-bottom:12px}
 #av243DashboardView .av243-preview-label{font-size:12px;color:#496584}
 #av243DashboardView .av243-dashboard-grid{gap:13px}
@@ -11050,6 +11050,37 @@ header nav .av217-hidden-nav{display:none!important}
 #av243DashboardView .av243-dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 #av243DashboardView .av243-panel.av243-span{grid-column:1/-1}
 @media(max-width:800px){#av243DashboardView .av243-dashboard-grid{grid-template-columns:1fr}#av243DashboardView .av243-panel.av243-span{grid-column:auto}}
+</style><style id="av246ReferenceDashboard">
+/* Vector recreation of approved 2+2+1 dashboard. The main AVANTI header remains untouched. */
+#av243DashboardView .av243-dashboard-grid {gap:14px!important;align-items:stretch}
+#av243DashboardView .av243-panel {border:1px solid #c5d3e2!important;border-radius:17px!important;background:#fff!important;box-shadow:0 2px 6px #16395b19!important;overflow:hidden!important}
+#av243DashboardView .av246-head {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 12px 7px 17px;min-height:44px;background:linear-gradient(180deg,#0f548b,#073b72)!important;color:white!important}
+#av243DashboardView .av246-head-title {display:flex;align-items:center;gap:11px;min-width:0;font-size:21px;font-weight:750;line-height:1.2;color:#fff!important;white-space:nowrap}
+#av243DashboardView .av246-head-title svg {width:27px;height:27px;flex-shrink:0;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#av243DashboardView .av246-head-stat {display:flex;align-items:center;gap:12px;border-radius:12px;padding:5px 8px 5px 15px;background:#eff5fc;color:#111;font-size:12px;white-space:nowrap}
+#av243DashboardView .av246-head-stat b{font-weight:750}
+#av243DashboardView .av246-head-stat .av246-pill{font-weight:750;background:linear-gradient(#3ebf2e,#168c25);color:#fff;padding:3px 11px;border-radius:8px;font-size:15px}
+#av243DashboardView .av246-head-stat.av246-small {font-size:12px}
+#av243DashboardView .av246-body {padding:9px 13px 10px!important}
+#av243DashboardView .av246-body>p {display:none!important}
+#av243DashboardView .av246-body .av243-svg {width:100%;height:auto;max-height:none;overflow:visible}
+#av243DashboardView .av243-legend {display:flex!important;flex-wrap:nowrap!important;align-items:center;justify-content:center;gap:34px!important;margin:3px auto 0!important;font-size:13px!important;color:#111!important}
+#av243DashboardView .av243-legend span {display:inline-flex!important;align-items:center;gap:5px;white-space:nowrap}
+#av243DashboardView .av243-dot {width:15px!important;height:15px!important;border-radius:3px!important;margin-right:2px!important}
+#av243DashboardView .av243-panel.av243-span .av246-body {padding:9px 16px 12px!important;display:flex;flex-direction:column}
+#av243DashboardView .av243-panel.av243-span .av243-goal{order:6;margin-top:12px!important}
+#av243DashboardView .av243-panel.av243-span .av243-test-panel{order:7;margin-top:7px!important}
+#av243DashboardView .av243-panel.av243-span #av243GoalChart{order:2}
+#av243DashboardView .av243-panel.av243-span .av243-legend{order:3;gap:36px!important}
+#av243DashboardView .av243-panel.av243-span .av243-note{order:8}
+#av243DashboardView .av243-dashboard-toolbar{padding:10px 15px!important}
+#av243DashboardView .av246-goal-head{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:nowrap}
+#av243DashboardView .av246-goal-chip{background:#e8f2ff;color:#092f53;padding:4px 8px;border-radius:8px;font-size:11px;white-space:nowrap}
+#av243DashboardView .av246-goal-chip strong{font-size:12px}
+#av243DashboardView .av246-goal-chip:last-child{background:#d7f0d7;color:#154d25}
+#av243DashboardView .av246-graph-ticks{font-variant-numeric:tabular-nums}
+@media (max-width:1250px){#av243DashboardView .av246-head-title{font-size:17px}#av243DashboardView .av246-head-stat{font-size:10px;gap:7px}#av243DashboardView .av246-goal-chip{font-size:9px;padding:4px}#av243DashboardView .av246-goal-chip strong{font-size:10px}}
+@media(max-width:850px){#av243DashboardView .av243-dashboard-grid{grid-template-columns:1fr!important}#av243DashboardView .av243-span{grid-column:auto!important}#av243DashboardView .av246-head{flex-wrap:wrap}#av243DashboardView .av246-goal-head{flex-wrap:wrap;justify-content:flex-start}#av243DashboardView .av243-panel.av243-span .av243-legend{flex-wrap:wrap!important}}
 </style><style id="av243TestStyle">
 .av243-test-panel{background:#f8f9fb;border:1px solid #e1e4eb;border-radius:12px;padding:12px 14px;margin:12px 0}
 .av243-test-panel summary{cursor:pointer;font-weight:650;color:#354052}
@@ -11071,7 +11102,7 @@ const prevSample=[380000,460000,590000,540000,650000,520000,590000,700000,680000
 function show(id){document.querySelectorAll('main > section').forEach(x=>x.hidden=x.id!==id);document.querySelectorAll('header nav button').forEach(x=>x.classList.remove('active'));window.scrollTo(0,0)}
 const home=$('homeView')?.querySelector('.tiles');if(!home)return;
 const tile=document.createElement('button');tile.id='av243MainTile';tile.type='button';tile.className='tile av193-home-tile';tile.style.cssText='--accent:#47678f;--soft:#eaf1fa';tile.innerHTML='<span class="symbol" aria-hidden="true" style="font-size:45px;line-height:1">▥</span><b>Analýzy</b><small>Statistiky, grafy a mapy</small>';home.appendChild(tile);
-const main=document.querySelector('main');main.insertAdjacentHTML('beforeend',`<!-- 2.9.245 dynamic sections -->`);
+const main=document.querySelector('main');main.insertAdjacentHTML('beforeend',`<!-- 2.9.246 dynamic sections -->`);
 const target=$('av243AnalysesView');if(!target)return;
 tile.onclick=()=>show('av243AnalysesView');$('av243AnalysesBack').onclick=()=>$('brandHome').click();
 $('av243OpenDashboard').onclick=()=>{show('av243DashboardView');renderAll()};$('av243OpenMaps').onclick=()=>show('av243MapsView');
@@ -11100,92 +11131,43 @@ $('av243SaveGoal').onclick=()=>{const v=Number($('av243Goal').value);if(!Number.
 $('av243PrevGoal').onclick=()=>{$('av243Goal').value=23500000;$('av243GoalStatus').textContent='Ukázková částka minulého roku – potvrď tlačítkem Nastavit plán.'};
 renderAll();
 })();
-</script><script id="av245DashboardPresentation">
+</script><script id="av246FaithfulDashboard">
 (function(){'use strict';
-const $=id=>document.getElementById(id),months=['Led','Úno','Bře','Dub','Kvě','Čvn','Čvc','Srp','Zář','Říj','Lis','Pro'];
+const $=id=>document.getElementById(id), months=['Led','Úno','Bře','Dub','Kvě','Čvn','Čvc','Srp','Zář','Říj','Lis','Pro'];
 const fmt=v=>Math.round(v).toLocaleString('cs-CZ');
 const year=()=>Number($('av243Year')?.value||2026);
-const visits=[35,58,66,61,72,62,55,48,67,70,72,28],outreach=[7,9,12,8,11,14,9,10,13,16,12,5];
-const monthly=[410000,530000,620000,480000,710000,560000,630000,750000,620000,810000,780000,680000];
-const prior=[380000,460000,590000,540000,650000,520000,590000,700000,680000,780000,720000,610000];
-const AX='#dde5ed',BLACK='#263b55',BLUE='#13549a';
-function axis(max,step,x0,width,y0,height,type){let s='';for(let n=0;n<=max;n+=step){const y=y0+height-n/max*height;const t=type==='money'?fmt(n/1000)+' tis.':type==='millions'?(n/1000000).toLocaleString('cs-CZ')+' mil.':n;s+=`<line x1="${x0}" x2="${x0+width}" y1="${y}" y2="${y}" stroke="${AX}" stroke-width="1"/><text x="${x0-6}" y="${y+4}" font-size="11" fill="${BLACK}" text-anchor="end">${t}</text>`}return s}
-function write(id,text){const el=$(id);if(el)el.innerHTML=text}
-function planChart(target,arr,limit,step){
- // The approved reference uses gray plan bars alongside saturated blue/orange actual bars.
- // +/- is displayed over actual bars, never inside them. Scale follows the user's chosen interval.
- const isVisits=target==='av243VisitsChart',d=year()-2026;
- const actual=arr.map(v=>Math.max(0,v+d*(isVisits?2:1)));
- const max=Math.ceil(Math.max(...actual,limit)*1.20/step)*step;
- const x0=38,w=714,y0=37,h=210,slot=w/12,bw=20,gap=3;
- const actualColor=isVisits?'#12549b':'#f26b12';
- let svg=`<svg class="av243-svg" viewBox="0 0 770 282" role="img" aria-label="Plán a skutečnost po měsících">${axis(max,step,x0,w,y0,h,'number')}`;
- actual.forEach((v,i)=>{
-  const left=x0+i*slot+(slot-2*bw-gap)/2;
-  const planHeight=limit/max*h,planY=y0+h-planHeight;
-  const actHeight=Math.max(2,v/max*h),actY=y0+h-actHeight;
-  const middle=left+bw+gap+bw/2;
-  const diff=v-limit;
-  const diffColor=diff>=0?'#17663c':'#ac2737';
-  svg+=`<rect x="${left}" y="${planY}" width="${bw}" height="${planHeight}" rx="2" fill="#bec4cc"/>`;
-  svg+=`<rect x="${left+bw+gap}" y="${actY}" width="${bw}" height="${actHeight}" rx="2" fill="${actualColor}"/>`;
-  svg+=`<text x="${left+bw/2}" y="${Math.max(12,planY-5)}" text-anchor="middle" font-size="10" fill="#697586">${limit}</text>`;
-  svg+=`<text x="${middle}" y="${Math.max(12,actY-5)}" text-anchor="middle" font-size="11" fill="#1c2a42" font-weight="700">${v}</text>`;
-  svg+=`<text x="${middle}" y="${Math.max(12,Math.min(planY,actY)-20)}" text-anchor="middle" font-size="10" font-weight="700" fill="${diffColor}">${diff>=0?'+':'−'}${Math.abs(diff)}</text>`;
-  svg+=`<text x="${left+bw+gap/2}" y="266" text-anchor="middle" font-size="11" fill="${BLACK}">${months[i]}</text>`;
- });
- svg+='</svg>';
- svg+=`<div class="av243-legend"><span><i class="av243-dot" style="background:#bec4cc"></i>Plán</span><span><i class="av243-dot" style="background:${actualColor}"></i>Skutečnost</span></div>`;
- write(target,svg);
- const total=actual.reduce((a,b)=>a+b,0),plan=limit*12,el=document.querySelector('[data-kpi="'+target+'"]');
- if(el)el.innerHTML=`Plán: ${fmt(plan)} &nbsp; Skutečnost: ${fmt(total)} &nbsp; Plnění: <span class="av245-kpi-tag">${(100*total/plan).toLocaleString('cs-CZ',{maximumFractionDigits:1})} %</span>`;
+const visit=[38,45,42,47,41,39,36,38,44,46,43,43], contact=[18,22,21,24,19,17,18,17,23,22,21,21];
+const cur=[1500000,2300000,1850000,2300000,2100000,1960000,2050000,1990000,2250000,2140000,2070000,2100000];
+const prev=[1500000,1600000,1750000,1800000,1850000,1900000,1920000,1930000,1900000,1900000,1900000,1900000];
+const BLUE='#08509a', ORANGE='#f46a00', GREY='#b9bec5', LIGHT='#dbe2e8', TEXT='#111827';
+function icon(k){const paths={calendar:'<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M7 2v6 M17 2v6 M3 10h18"/>',people:'<path d="M8 16a4 4 0 1 1 8 0"/><path d="M4 20a6 6 0 0 1 16 0"/><circle cx="12" cy="7" r="3"/>',bars:'<rect x="3" y="12" width="4" height="9"/><rect x="10" y="7" width="4" height="14"/><rect x="17" y="3" width="4" height="18"/>',goal:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 23 1 M18 1h5v5"/>'};return `<svg aria-hidden="true" viewBox="0 0 24 24">${paths[k]||paths.bars}</svg>`}
+function head(panel,title,i,key){const old=panel.querySelector('.av244-panel-top');if(old)old.remove();const h=panel.querySelector(':scope > h3');if(h)h.remove();const bar=document.createElement('div');bar.className='av246-head';bar.innerHTML=`<div class="av246-head-title">${icon(i)}<span>${title}</span></div><div class="av246-head-stat" id="${key}"></div>`;panel.prepend(bar);let body=panel.querySelector('.av244-panel-body');if(!body){body=document.createElement('div');body.className='av246-body';while(bar.nextSibling)body.appendChild(bar.nextSibling);panel.appendChild(body)}else{body.classList.add('av246-body')}return body}
+function textAxis(max,step,x0,xmax,y0,base,format){let t='';for(let v=0;v<=max;v+=step){const yy=base-(v/max)*(base-y0);t+=`<line x1="${x0}" x2="${xmax}" y1="${yy}" y2="${yy}" stroke="${LIGHT}" stroke-width="1"/><text x="${x0-6}" y="${yy+4}" font-size="11" fill="${TEXT}" text-anchor="end">${format(v)}</text>`}return t}
+function labelMonth(x,y,m){return `<text x="${x}" y="${y}" text-anchor="middle" font-size="13" fill="#161616">${m}</text>`}
+function pairGraph(id,values,plans,col,max,step){const w=766,x0=45,x1=751,y0=15,base=205,sw=(x1-x0)/12,bw=22;
+let svg=`<svg class="av243-svg" viewBox="0 0 ${w} 252" role="img" aria-label="${id==='av243VisitsChart'?'Návštěvy':'Oslovení'}: plán a skutečnost">${textAxis(max,step,x0,x1,y0,base,v=>v)}`;
+values.forEach((v,i)=>{const a=x0+i*sw+(sw-2*bw-3)/2,p=plans[i],ph=p/max*(base-y0),vh=v/max*(base-y0);svg+=`<rect x="${a}" y="${base-ph}" width="${bw}" height="${ph}" fill="${GREY}" rx="1"/><rect x="${a+bw+3}" y="${base-vh}" width="${bw}" height="${vh}" fill="${col}" rx="1"/><text x="${a+bw/2}" y="${base-ph-5}" font-size="12" fill="#6b7280" text-anchor="middle">${p}</text><text x="${a+bw+3+bw/2}" y="${base-vh-5}" font-size="12" font-weight="800" fill="#050505" text-anchor="middle">${v}</text>${labelMonth(a+bw+1.5,228,months[i])}`});
+svg+='</svg>';$(id).innerHTML=svg+`<div class="av243-legend"><span><i class="av243-dot" style="background:${GREY}"></i>Plán</span><span><i class="av243-dot" style="background:${col}"></i>Skutečnost</span></div>`;
+const total=values.reduce((a,b)=>a+b,0),planned=plans.reduce((a,b)=>a+b,0),k=$(id==='av243VisitsChart'?'av246VisitsKpi':'av246ContactsKpi');if(k)k.innerHTML=`<span>Plán: <b>${fmt(planned)}</b></span><span>Skutečnost: <b>${fmt(total)}</b></span><span>Plnění:</span><span class="av246-pill">${(100*total/planned).toLocaleString('cs-CZ',{maximumFractionDigits:1})} %</span>`;}
+function monthly(){const y=year(),shift=y-2026,current=cur.map(x=>Math.max(0,x+shift*16000)),previous=prev.map(x=>Math.max(0,x+(shift?shift*7000:0)));const w=766,x0=83,x1=751,y0=12,base=223,max=2500000,step=250000,sw=(x1-x0)/12,bw=23;
+let svg=`<svg class="av243-svg" viewBox="0 0 ${w} 270" role="img" aria-label="Měsíční obraty předchozí a vybraný rok">${textAxis(max,step,x0,x1,y0,base,v=>fmt(v)+' Kč')}`;
+current.forEach((v,i)=>{const x=x0+i*sw+3;for(const [val,k] of [[previous[i],0],[v,1]]){const bh=val/max*(base-y0),xx=x+k*(bw+1),fill=k?BLUE:GREY;svg+=`<rect x="${xx}" y="${base-bh}" width="${bw}" height="${bh}" fill="${fill}"/><text transform="translate(${xx+bw/2+3} ${base-9}) rotate(-90)" text-anchor="start" font-weight="700" font-size="11" fill="#fff">${fmt(val)}</text>`}svg+=labelMonth(x+bw,245,months[i])});svg+='</svg>';$( 'av243MonthlyChart').innerHTML=svg+`<div class="av243-legend"><span><i class="av243-dot" style="background:${GREY}"></i>Obrat ${y-1}</span><span><i class="av243-dot" style="background:${BLUE}"></i>Obrat ${y}</span></div>`;
+const total=current.reduce((a,b)=>a+b,0),prior=previous.reduce((a,b)=>a+b,0);$('av246MonthKpi').innerHTML=`<span>Obrat ${y}: <b>${fmt(total)} Kč</b></span><span class="av246-pill">${(100*(total-prior)/prior).toLocaleString('cs-CZ',{maximumFractionDigits:1,signDisplay:'always'})} %</span>`;}
+function annual(){const y=year(),vals=[18400000,20150000,21900000,23450000,24250000].map(v=>Math.max(0,v+(y-2026)*275000)),max=30000000,step=2500000,x0=100,x1=745,top=12,base=220,sw=(x1-x0)/5,bw=95;
+let svg=`<svg class="av243-svg" viewBox="0 0 766 271" role="img" aria-label="Roční obraty">${textAxis(max,step,x0,x1,top,base,v=>fmt(v)+' Kč')}`;
+vals.forEach((v,i)=>{let x=x0+i*sw+(sw-bw)/2,bh=v/max*(base-top);svg+=`<rect x="${x}" y="${base-bh}" width="${bw}" height="${bh}" fill="${BLUE}" rx="2"/><text transform="translate(${x+bw/2+6} ${base-12}) rotate(-90)" font-size="15" font-weight="750" fill="#fff">${fmt(v)}</text>${labelMonth(x+bw/2,246,y-4+i)}`});svg+='</svg>';$('av243YearlyChart').innerHTML=svg;$('av246YearKpi').remove();}
+function actual(){const inputs=Array.from(document.querySelectorAll('#av243TestMonths input'));let a=[];for(const input of inputs){if(input.value.trim()==='')break;let v=Number(input.value);if(!Number.isFinite(v)||v<0)break;a.push(v)}return a}
+function goal(){const input=$('av243Goal');const total=Number(input.value)||24000000;let values=actual();let remaining=total,monthlyTarget=total/12,data=[];for(let i=0;i<12;i++){if(i<values.length){const value=values[i];data.push({v:value,closed:true,goal:monthlyTarget});remaining-=value;monthlyTarget=Math.max(0,remaining/Math.max(1,11-i))}else data.push({v:monthlyTarget,closed:false,goal:monthlyTarget})}
+const closed=values.length,current=closed<12?Math.max(0,remaining)/(12-closed):0;let head=$('av246GoalKpi');if(head)head.innerHTML=`<span class="av246-goal-chip">Roční cíl: <strong>${fmt(total)} Kč</strong></span><span class="av246-goal-chip">Skutečnost: <strong>${fmt(total-remaining)} Kč</strong></span><span class="av246-goal-chip">Zbývá do cíle: <strong>${fmt(Math.max(0,remaining))} Kč</strong></span><span class="av246-goal-chip">Zbývá měsíců: <strong>${12-closed}</strong></span><span class="av246-goal-chip">Minimální obrat: <strong>${fmt(current)} Kč</strong></span>`;
+const max=Math.max(2500000,Math.ceil(Math.max(...data.map(x=>x.v))*1.13/250000)*250000),step=250000,x0=124,x1=1216,top=17,base=224,sw=(x1-x0)/12,bw=72;
+let svg=`<svg class="av243-svg" viewBox="0 0 1300 276" role="img" aria-label="Plán obratu do konce roku">${textAxis(max,step,x0,x1,top,base,v=>fmt(v)+' Kč')}`;
+data.forEach((v,i)=>{const x=x0+i*sw+(sw-bw)/2,bh=Math.max(1,v.v/max*(base-top)),fill=!v.closed?'#a6a6a6':v.v>=v.goal?'#189a31':'#f23e45';svg+=`<rect x="${x}" y="${base-bh}" width="${bw}" height="${bh}" fill="${fill}" rx="2"/><text transform="translate(${x+bw/2+5} ${base-9}) rotate(-90)" font-size="17" font-weight="750" fill="#fff">${fmt(v.v)}</text>${labelMonth(x+bw/2,251,months[i])}`});svg+='</svg>';
+$('av243GoalChart').innerHTML=svg;
+const legend=$('av243GoalChart').parentElement.querySelector('.av243-legend');if(legend)legend.innerHTML='<span><i class="av243-dot" style="background:#189a31"></i>Měsíc splněn</span><span><i class="av243-dot" style="background:#f23e45"></i>Měsíc nesplněn</span><span><i class="av243-dot" style="background:#a6a6a6"></i>Budoucí měsíc</span>';
 }
-function monthlyChart(){let d=year()-2026,cur=monthly.map(x=>Math.max(0,x+d*15000)),prev=prior;const max=Math.ceil(Math.max(...cur,...prev)*1.32/100000)*100000;
- const x0=63,w=675,y0=24,h=220,slot=w/12,bw=23;
- let svg=`<svg class="av243-svg" viewBox="0 0 770 284" role="img" aria-label="Měsíční obraty porovnání dvou let s rozdíly">${axis(max,100000,x0,w,y0,h,'money')}`;
- for(let i=0;i<12;i++){
-  const x=x0+i*slot+5;
-  for(const [v,k] of [[prev[i],0],[cur[i],1]]){
-   const xx=x+k*(bw+2),hh=v/max*h,y=y0+h-hh;
-   svg+=`<rect x="${xx}" y="${y}" width="${bw}" height="${hh}" rx="2" fill="${k?'#1762a9':'#bfc4cd'}"/>`;
-   svg+=`<text transform="translate(${xx+bw/2+3} ${y+12}) rotate(90)" text-anchor="start" font-size="10" font-weight="700" fill="#ffffff">${fmt(v)}</text>`;
-  }
-  const diff=cur[i]-prev[i], diffText=(diff>=0?'+':'−')+fmt(Math.abs(diff));
-  const higher=Math.max(prev[i],cur[i]),yy=y0+h-higher/max*h;
-  svg+=`<text x="${x+bw+1}" y="${Math.max(12,yy-9)}" font-size="10" font-weight="700" text-anchor="middle" fill="${diff>=0?'#17663c':'#a72431'}">${diffText}</text>`;
-  svg+=`<text x="${x+bw+1}" y="263" font-size="12" text-anchor="middle" fill="${BLACK}">${months[i]}</text>`;
- }
- svg+='</svg><div class="av243-legend"><span><i class="av243-dot" style="background:#bfc4cd"></i>Obrat '+(year()-1)+'</span><span><i class="av243-dot" style="background:#1762a9"></i>Obrat '+year()+'</span><span>± rozdíl proti předchozímu roku</span></div>';
- write('av243MonthlyChart',svg);
- const total=cur.reduce((a,b)=>a+b,0),old=prev.reduce((a,b)=>a+b,0),pc=100*(total-old)/old;const el=document.querySelector('[data-kpi="av243MonthlyChart"]');if(el)el.innerHTML=`Obrat ${year()}: ${fmt(total)} Kč &nbsp; <span class="av245-kpi-tag">${pc>=0?'+':''}${pc.toLocaleString('cs-CZ',{maximumFractionDigits:1})} %</span>`;
-}
-function annualChart(){const y=year(),v=[7400000,8100000,8900000,9400000,10200000].map(x=>x+(y-2026)*270000),max=12000000,x0=58,w=684,y0=18,h=226,slot=w/5,bw=84;
- let svg=`<svg class="av243-svg" viewBox="0 0 770 284" role="img" aria-label="Roční obraty">${axis(max,2000000,x0,w,y0,h,'millions')}`;v.forEach((n,i)=>{const x=x0+i*slot+(slot-bw)/2,hh=n/max*h,yy=y0+h-hh;svg+=`<rect x="${x}" y="${yy}" width="${bw}" height="${hh}" rx="2" fill="#1762a9"/><text transform="translate(${x+bw/2+4} ${yy+12}) rotate(90)" fill="#fff" font-size="15" font-weight="700">${fmt(n)}</text><text x="${x+bw/2}" y="266" text-anchor="middle" font-size="13" fill="${BLACK}">${y-4+i}</text>`});write('av243YearlyChart',svg+'</svg>');const el=document.querySelector('[data-kpi="av243YearlyChart"]');if(el)el.textContent='Součet za jednotlivé roky';
-}
-function getGoal(){try{return Number(localStorage.getItem('av243_dashboard_preview_goal_'+$('av243Year').value))||24000000}catch(e){return 24000000}}
-function getActual(){const inputs=Array.from(document.querySelectorAll('#av243TestMonths input'));const values=[];for(const el of inputs){if(el.value.trim()==='')break;const n=Number(el.value);if(!Number.isFinite(n))break;values.push(n)}return values}
-function goalChart(){const goal=getGoal(),actual=getActual(),n=actual.length;let left=goal,need=goal/12;const data=[];for(let i=0;i<12;i++){if(i<n){const v=actual[i],p=need;data.push({v,p,d:v-p,closed:true});left-=v;need=Math.max(0,left/Math.max(1,11-i))}else data.push({v:need,p:need,d:0,closed:false})}
- const remaining=Math.max(0,left),current=n<12?remaining/(12-n):0,baseline=goal/12;
- const top=$('av245GoalHeadline');if(top)top.innerHTML=`<span class="av245-goal-stat">Roční cíl: <strong>${fmt(goal)} Kč</strong></span><span class="av245-goal-stat">Skutečnost: <strong>${fmt(goal-left)} Kč</strong></span><span class="av245-goal-stat">Zbývá: <strong>${fmt(remaining)} Kč</strong></span><span class="av245-goal-stat">Zbývá měsíců: <strong>${12-n}</strong></span><span class="av245-goal-stat">Minimální obrat: <strong>${n<12?fmt(current)+' Kč':'Rok dokončen'}</strong></span>`;
- const max=Math.max(500000,Math.ceil(Math.max(baseline,...data.map(x=>x.v))*1.22/500000)*500000),x0=78,w=1090,y0=42,h=254,slot=w/12,bw=63;
- let svg=`<svg class="av243-svg" viewBox="0 0 1240 354" role="img" aria-label="Plán obratu do konce roku, rozdíly nad sloupci a původní plán">${axis(max,500000,x0,w,y0,h,'money')}`;
- const refY=y0+h-baseline/max*h;svg+=`<line x1="${x0}" x2="${x0+w}" y1="${refY}" y2="${refY}" stroke="#315c91" stroke-width="1.6" stroke-dasharray="7 5" opacity=".8"/><rect x="${x0+3}" y="${refY-18}" width="195" height="16" rx="4" fill="#e6edf7"/><text x="${x0+9}" y="${refY-6}" font-size="11" fill="#1e5280" font-weight="700">Původní plán: ${fmt(baseline)} Kč</text>`;
- data.forEach((a,i)=>{const x=x0+i*slot+(slot-bw)/2,hh=Math.max(2,a.v/max*h),y=y0+h-hh,fill=!a.closed?'#aeb4be':a.d>=0?'#279b35':'#ed484e',ink=!a.closed?'#27384d':a.d>=0?'#13642f':'#a72431';svg+=`<rect x="${x}" y="${y}" width="${bw}" height="${hh}" rx="2" fill="${fill}"/><text transform="translate(${x+bw/2+5} ${y+11}) rotate(90)" font-size="14" font-weight="700" fill="#fff">${fmt(a.v)}</text><text x="${x+bw/2}" y="315" text-anchor="middle" font-size="13" fill="${BLACK}">${months[i]}</text>`;if(a.closed){const dif=(a.d>=0?'+':'−')+fmt(Math.abs(a.d));svg+=`<text x="${x+bw/2}" y="${Math.max(16,y-9)}" font-size="12" text-anchor="middle" font-weight="750" fill="${ink}">${dif}</text>`}});
- svg+='</svg>';write('av243GoalChart',svg);
-}
-function mount(){const panels=[['av243VisitsChart','▣','Návštěvy'],['av243OutreachChart','♧','Oslovení zákazníků'],['av243MonthlyChart','▥','Měsíční obraty'],['av243YearlyChart','▥','Roční obraty'],['av243GoalChart','◎','Plán obratu do konce roku']];
- for(const [id,icon,label]of panels){const el=$(id),panel=el?.closest('.av243-panel');if(!panel)continue;const title=panel.querySelector('.av244-panel-top h3');if(title)title.textContent=label;
- const iconEl=panel.querySelector('.av244-panel-icon');if(iconEl)iconEl.textContent=icon;
- const p=panel.querySelector('.av244-panel-body>p');if(p)p.hidden=true;
- if(id==='av243GoalChart'){let top=panel.querySelector('.av244-panel-top');if(top&&!$('av245GoalHeadline')){const div=document.createElement('div');div.id='av245GoalHeadline';div.className='av245-goal-top';top.appendChild(div)}}
- }
- const goalLegend=$('av243GoalChart')?.parentElement?.querySelector('.av243-legend');if(goalLegend)goalLegend.innerHTML='<span><i class="av243-dot" style="background:#279b35"></i>Splněný měsíc</span><span><i class="av243-dot" style="background:#ed484e"></i>Nesplněný měsíc</span><span><i class="av243-dot" style="background:#aeb4be"></i>Budoucí plán</span>';
-}
-function apply(){if(!$('av243DashboardView')||$('av243DashboardView').hidden)return;planChart('av243VisitsChart',visits,60,25);planChart('av243OutreachChart',outreach,10,5);monthlyChart();annualChart();goalChart()}
+function render(){if(!$('av243DashboardView')||$('av243DashboardView').hidden)return;pairGraph('av243VisitsChart',visit,Array(12).fill(40),BLUE,60,10);pairGraph('av243OutreachChart',contact,Array(12).fill(20),ORANGE,30,5);monthly();annual();goal()}
+function mount(){const titles=[['av243VisitsChart','Návštěvy','calendar','av246VisitsKpi'],['av243OutreachChart','Oslovení zákazníků','people','av246ContactsKpi'],['av243MonthlyChart','Měsíční obraty','bars','av246MonthKpi'],['av243YearlyChart','Roční obraty','bars','av246YearKpi'],['av243GoalChart','Plán obratu do konce roku','goal','av246GoalKpi']];for(const [id,title,ic,k]of titles){let panel=$(id)?.closest('.av243-panel');if(!panel)continue;head(panel,title,ic,k);const kpi=$(k);if(id==='av243YearlyChart'){if(kpi)kpi.remove()}if(id==='av243GoalChart'){let k2=panel.querySelector('.av246-head-stat');if(k2){k2.className='av246-goal-head'}}}
+$('av243OpenDashboard')?.addEventListener('click',()=>requestAnimationFrame(render));$('av243Year')?.addEventListener('change',()=>requestAnimationFrame(render));$('av243SaveGoal')?.addEventListener('click',()=>requestAnimationFrame(render));$('av243PrevGoal')?.addEventListener('click',()=>requestAnimationFrame(render));$('av243TestMonths')?.addEventListener('change',()=>requestAnimationFrame(render));$('av243TestExample')?.addEventListener('click',()=>requestAnimationFrame(render));$('av243TestClear')?.addEventListener('click',()=>requestAnimationFrame(render));render()}
 mount();
-const later=()=>requestAnimationFrame(apply);
-$('av243OpenDashboard')?.addEventListener('click',later);$('av243Year')?.addEventListener('change',later);
-$('av243SaveGoal')?.addEventListener('click',later);$('av243TestMonths')?.addEventListener('change',later);
-$('av243TestExample')?.addEventListener('click',later);$('av243TestClear')?.addEventListener('click',later);
 })();
 </script></body></html>
