@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.266</title>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.267</title>
 <link rel="apple-touch-icon" sizes="180x180" href="./moje-avanti-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./moje-avanti-icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="./moje-avanti-icon-512.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Moje AVANTI">
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}header{background:#a71f2b;color:white;padding:13px 25px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}header strong{font-size:23px}header small{display:block;opacity:.85;margin-top:3px}main{max-width:1480px;margin:25px auto;padding:0 18px}h1{font-size:25px;margin:0 0 8px}h2{font-size:21px;margin:0 0 16px}p{line-height:1.5}button,.filebutton{border:0;background:#a71f2b;color:#fff;border-radius:9px;padding:10px 14px;font:600 14px inherit;cursor:pointer}button{font-size:14px;font-weight:600}button.secondary,.filebutton{background:white;color:#34353a;border:1px solid #d7d9df}button.danger{background:#fff0f1;color:#9a1a24}button:hover,.tile:hover{filter:brightness(.97)}.panel{background:white;border:1px solid #e0e2e6;border-radius:14px;padding:20px;box-shadow:0 3px 14px #1c26300a}.muted{color:#737780}.lead{color:#737780;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;min-height:155px;padding:20px;background:white;border:1px solid #e0e2e6;border-radius:15px;color:#27282b;box-shadow:0 3px 12px #1c263008}.tile .symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:12px;background:#f9e8ea;color:#a71f2b;font-size:24px}.tile b{font-size:18px}.tile small{color:#737780;font-size:13px;font-weight:400}.tile.placeholder{opacity:.75}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline h1{margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,textarea{width:100%;padding:11px;border:1px solid #cfd2d9;border-radius:9px;font:inherit;background:white}input[type=file]{display:none}.search{margin-bottom:14px}.customer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding:9px 0}.customer:first-child{border-top:0}.customer h3{margin:0 0 3px;font-size:15px}.customer p{margin:0;font-size:13px;color:#737780}.customer button{padding:8px 11px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.wide{grid-column:1/-1}.address-group{border:1px solid #e0e2e6;border-radius:10px;padding:12px;margin-top:2px}.address-group summary{font-weight:700;cursor:pointer;padding:4px}.address-group .formgrid{margin-top:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.notice{font-size:12px;color:#777;margin-top:20px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px}.detail section{border-bottom:1px solid #eee;padding-bottom:12px}.detail h3{font-size:13px;color:#777;margin:0 0 7px}.detail p{margin:4px 0}.detail a{color:#a71f2b;text-decoration:none}.detail .full{grid-column:1/-1}[hidden]{display:none!important}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:140px}.detail{grid-template-columns:1fr}.detail .full{grid-column:auto}.formgrid{grid-template-columns:1fr}.toolbar button,.toolbar .filebutton{flex:1;text-align:center}header{padding:18px}main{margin:18px auto}}@media(max-width:420px){.tiles{gap:10px}.tile{padding:14px;min-height:135px}.tile b{font-size:16px}.topline{flex-wrap:wrap}}
@@ -1521,7 +1521,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 /* Kontrola aktuální schválené verze: pouze čtení, bez změn databáze. */
 (function(){
  'use strict';
- const THIS_VERSION='2.9.266';
+ const THIS_VERSION='2.9.267';
  const MANIFEST='./moje-avanti-release.json';
  let latestChecked=0, checking=false;
  function showWarning(message, version, canUpdate){
@@ -2052,6 +2052,19 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
 .av263-map-section .av266-address-row .av263-map-check{border-top:0;flex:1;min-width:160px}
 .av266-country-pick{display:flex;align-items:center;gap:8px;font-size:13px;color:#40576c}
 .av266-country-pick select{font:inherit;border:1px solid #ccd5de;border-radius:7px;padding:8px;max-width:100%;background:#fff;color:#274b6e}
+</style><style id="av267PointStyle">
+.av267-dialog{max-width:680px;width:min(95vw,680px);max-height:90vh;overflow:auto}
+.av267-dialog p{font-size:14px;line-height:1.45;margin:10px 0;color:#40566c}
+.av267-dialog .av267-point-address{font-weight:700;color:#25496d}
+.av267-search-button{display:inline-block;background:#1758a0;color:white!important;border-radius:8px;padding:11px 15px;text-decoration:none;font-weight:700}
+.av267-point-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0}
+.av267-point-controls label{display:flex;align-items:center;gap:8px}
+.av267-point-controls select{padding:9px;border:1px solid #ccd5de;border-radius:8px}
+#av267PointPreview{height:250px;min-height:180px;border:1px solid #d5deea;border-radius:9px;margin:10px 0}
+#av267PointPreview[hidden]{display:none!important}
+.av267-assign{font-size:12px!important;padding:7px 10px!important;white-space:nowrap;min-height:32px}
+#av243MapsView .av261-popup-row .av267-assign{margin:4px 0}
+#av243MapsView .av261-missing-row .av267-assign{flex:none}
 </style></head><body>
 <script>
 /* České státní a ostatní svátky (dny pracovního klidu); bez nových oprávnění ke Google účtu. */
@@ -2092,7 +2105,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
  };
 })();
 </script>
-<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version"><b id="av259Badge"></b><span>2.9.266</span></span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
+<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version"><b id="av259Badge"></b><span>2.9.267</span></span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
 <main>
 <section id="homeView"><div class="tiles">
 <button class="tile" id="tileCustomers"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg></span><b>Zákazníci <span id="tileCustomerIncomplete" class="unassigned-badge" hidden></span></b><small>Kontakty a karty zákazníků · <span id="homeCount">0</span></small></button>
@@ -2393,7 +2406,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
 <option value="300000">Každých 5 minut (Mac)</option>
 </select></label>
 <p class="muted" id="syncIntervalInfo" style="font-size:13px;margin:8px 0 0">Nastavení platí jen pro toto zařízení. Po uložení změn se synchronizuje bez čekání na interval. Tlačítko „Synchronizovat nyní“ funguje kdykoliv.</p>
-</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.266</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
+</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.267</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
 
 <section id="av196MailView" hidden>
   <div class="topline"><button type="button" class="secondary" id="av196MailBack">← Nástroje</button><h1>Hromadné e-maily</h1></div>
@@ -2470,9 +2483,22 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
   <div class="av253-map-canvas" id="av253MapCanvas" aria-label="Interaktivní mapa zákazníků"></div>
   <div id="av253MapMessage" class="av253-map-message" role="status"></div>
   <details id="av261Missing" hidden class="av261-missing"><summary id="av261MissingTitle">Místa bez polohy</summary><label>Hledat <input type="search" id="av261MissingSearch" placeholder="Zákazník nebo město"></label><div id="av261MissingRows"></div></details>
-  <p class="av253-map-credit">Polohy jsou orientační podle obce nebo jednoznačného PSČ (nikoli přesné ulice). Podklad © OpenStreetMap. Česko: © ČÚZK (RÚIAN), czechdatasets.com, CC BY 4.0. Slovensko: Registr adries MV SR, jozefgrencik/slovak-postal-codes, CC0. Filtry a poslední pohled si pamatuje tento prohlížeč.</p>
+  <p class="av253-map-credit">Automatické polohy jsou orientační podle obce nebo jednoznačného PSČ. Ručně potvrzené GPS mají přednost. Podklad © OpenStreetMap. Česko: © ČÚZK (RÚIAN), czechdatasets.com, CC BY 4.0. Slovensko: Registr adries MV SR, jozefgrencik/slovak-postal-codes, CC0. Filtry a poslední pohled si pamatuje tento prohlížeč.</p>
  </div>
 </section></main>
+<div id="av267PointDialog" class="avanti-new-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="av267PointTitle">
+ <div class="avanti-new-dialog av267-dialog">
+ <h2 id="av267PointTitle">Přiřadit polohu na mapě</h2>
+ <p id="av267PointAddress" class="av267-point-address"></p>
+ <a id="av267OsmSearch" class="av267-search-button" target="_blank" rel="noopener noreferrer">Vyhledat adresu v OpenStreetMap ↗</a>
+ <p>V OpenStreetMap vyber správný výsledek, zkopíruj jeho odkaz (Sdílet – s označenou polohou) a vlož jej sem. Můžeš také zadat GPS souřadnice.</p>
+ <label class="field">Odkaz z OpenStreetMap nebo GPS (šířka, délka)<input id="av267PointInput" type="text" placeholder="např. 50.123456, 14.123456" autocomplete="off"></label>
+ <div class="av267-point-controls"><label>Stát <select id="av267PointCountry"><option value="">Neurčeno / automaticky</option><option value="CZ">Česko</option><option value="SK">Slovensko</option><option value="OTHER">Jiný stát</option></select></label><button id="av267PreviewPoint" type="button" class="secondary">Zobrazit náhled</button></div>
+ <div id="av267PointPreview" hidden></div>
+ <p id="av267PointStatus" role="status"></p>
+ <div class="actions"><button id="av267SavePoint" type="button" disabled>Potvrdit a uložit polohu</button><button id="av267ResetPoint" type="button" class="secondary" hidden>Vrátit automatickou polohu</button><button id="av267CancelPoint" type="button" class="secondary">Zavřít</button></div>
+ </div>
+</div>
 <div id="av163TotalOverlay" class="av163-overlay" hidden role="dialog" aria-modal="true" aria-label="Celkové obraty"><div class="av163-modal"><div class="av163-modal-head"><h2>Celkové obraty</h2><button type="button" class="secondary" id="av163TotalClose">Zavřít</button></div><div id="av163TotalContent"></div></div></div><style id="avanti-task-customer-search-29178">
 #avantiTaskModal .av178-task-search{position:relative;min-width:0}
 #avantiTaskModal #av178TaskCustomerQuery{box-sizing:border-box;display:block;width:100%;min-height:58px;height:58px;font-size:17px;padding:11px 15px;border:1px solid #cbd3e1;border-radius:10px;background:#fff;color:#242832}
@@ -2986,18 +3012,42 @@ const avContacts=x=>{
 };
 const avActiveContacts=x=>avContacts(x).filter(c=>!c.archived&&String(c.name||'').trim());
 const avBranches=x=>(Array.isArray(x.branches)?x.branches:[]).filter(b=>b&&b.id);
+function av267AddressSignature(a){return JSON.stringify([a.street,a.postal,a.city,a.av266Country].map(v=>String(v||'').trim()));}
+function av267ValidPoint(p){return !!p&&!p.removed&&typeof p.lat==='number'&&Number.isFinite(p.lat)&&Math.abs(p.lat)<=85&&typeof p.lon==='number'&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180;}
 function av263MapAddresses(c){
  const nonempty=v=>String(v||'').trim()!=='';
  const branches=avBranches(c).filter(b=>!b.archived);
  const legacy=[c.homeStreet,c.homePostal,c.homeCity].some(nonempty);
  const prefs=c.av263MapVisibility&&typeof c.av263MapVisibility==='object'&&!Array.isArray(c.av263MapVisibility)?c.av263MapVisibility:{};
- const row=(key,name,address,defaultVisible)=>({key,name,address,visible:typeof prefs[key]==='boolean'?prefs[key]:defaultVisible});
+ const row=(key,name,address,defaultVisible)=>{
+  const p=c.av267MapPoints?.[key],signature=av267AddressSignature(address);
+  return {key,name,address,signature,point:av267ValidPoint(p)&&p.signature===signature?p:null,visible:typeof prefs[key]==='boolean'?prefs[key]:defaultVisible};
+ };
  const result=[row('seat','Sídlo firmy',{id:'',street:c.street,postal:c.postal,city:c.city,av266Country:c.av266Country},!branches.length&&!legacy)];
  if(legacy)result.push(row('legacy','Adresa provozovny',{id:'',street:c.homeStreet,postal:c.homePostal,city:c.homeCity,av266Country:c.av266HomeCountry},!branches.length));
  for(const b of branches)result.push(row('branch:'+b.id,String(b.name||'Provozovna'),b,true));
  return result;
 }
 window.av263MapAddresses=av263MapAddresses;
+window.av267MapAddressInfo=(id,key)=>{
+ const c=data.find(x=>String(x.id)===String(id)&&!x.archived&&!x.isColleague);
+ const r=c&&av263MapAddresses(c).find(x=>x.key===key);
+ return r?{...r,customerId:String(c.id),title:c.company||c.person||'Zákazník'}:null;
+};
+window.av267SaveMapPoint=(id,key,signature,point)=>{
+ const c=data.find(x=>String(x.id)===String(id)&&!x.archived&&!x.isColleague);
+ const row=c&&av263MapAddresses(c).find(x=>x.key===key);
+ if(!row||row.signature!==signature||point!==null&&!av267ValidPoint(point))return false;
+ const previous=c.av267MapPoints;
+ const prefs=previous&&typeof previous==='object'&&!Array.isArray(previous)?previous:{};
+ const old=prefs[key],updatedAt=Math.max(Date.now(),(Number.isSafeInteger(old?.updatedAt)?old.updatedAt:0)+1);
+ c.av267MapPoints={...prefs,[key]:point===null?{signature,updatedAt,removed:true}:{lat:point.lat,lon:point.lon,country:['CZ','SK','OTHER'].includes(point.country)?point.country:'',signature,updatedAt}};
+ if(!save()){if(previous===undefined)delete c.av267MapPoints;else c.av267MapPoints=previous;return false;}
+ window.dispatchEvent(new Event('avanti-local-change'));return true;
+};
+function av267AddressButton(c,row){
+ return '<button type="button" class="secondary av267-assign" data-av267-customer="'+safe(c.id)+'" data-av267-address="'+safe(row.key)+'">'+(row.point?'Upravit GPS':'Přiřadit polohu')+'</button>';
+}
 function av263MapCheckbox(row,includeAddress=false){
  const address=[row.address.street,[row.address.postal,row.address.city].filter(Boolean).join(' ')].filter(Boolean).join(', ');
  return '<label class="av263-map-check"><input type="checkbox" data-av263-map-address="'+safe(row.key)+'" '+(row.visible?'checked':'')+'><span>'+(includeAddress?'<strong>'+safe(row.name)+'</strong><small>'+safe(address||'Adresa neuvedena')+'</small>':'Zobrazit na mapě')+'</span></label>';
@@ -3008,7 +3058,7 @@ function av266CountrySelect(row){
  return '<label class="av266-country-pick">Stát <select data-av266-address="'+safe(row.key)+'">'+choices.map(([v,t])=>'<option value="'+safe(v)+'" '+(value===v?'selected':'')+'>'+safe(t)+'</option>').join('')+'</select></label>';
 }
 function av263MapSection(c){
- return '<section class="full av263-map-section"><h3>Zobrazit na mapě</h3>'+av263MapAddresses(c).map(row=>'<div class="av266-address-row">'+av263MapCheckbox(row,true)+av266CountrySelect(row)+'</div>').join('')+'</section>';
+ return '<section class="full av263-map-section"><h3>Zobrazit na mapě</h3>'+av263MapAddresses(c).map(row=>'<div class="av266-address-row">'+av263MapCheckbox(row,true)+av266CountrySelect(row)+av267AddressButton(c,row)+'</div>').join('')+'</section>';
 }
 function av266SaveCountry(input){
  const c=data.find(x=>x.id===current);if(!c)return;
@@ -3145,7 +3195,7 @@ function openBranchCard(branchId,tab='contact'){
  const address=[branch.street,[branch.postal,branch.city].filter(Boolean).join(' ')].filter(Boolean);
  const addressLines=address.map(v=>`<p>${safe(v)}</p>`);
  if(address.length)addressLines.push(`<p><a class="map-link" href="https://maps.apple.com/?q=${encodeURIComponent([branch.street,branch.postal,branch.city].filter(Boolean).join(', '))}" target="_blank" rel="noopener noreferrer">⌖ Otevřít v Mapách ↗</a></p>`);
- const mapAddress=av263MapAddresses(company).find(r=>r.key==='branch:'+branch.id);if(mapAddress)addressLines.push(av263MapCheckbox(mapAddress),av266CountrySelect(mapAddress));
+ const mapAddress=av263MapAddresses(company).find(r=>r.key==='branch:'+branch.id);if(mapAddress)addressLines.push(av263MapCheckbox(mapAddress),av266CountrySelect(mapAddress),av267AddressButton(company,mapAddress));
  $('av163BranchNote').value=branch.personalNote||''; $('branchContactDetails').innerHTML=section('Telefony',tel)+section('E-mail a web',email)+section('Adresa',addressLines)+(branch.note?section('Poznámka',[`<p style="white-space:pre-wrap">${safe(branch.note)}</p>`]):'');
  show('branchView');branchSelectTab(tab);branchHistoryButtons();
 }
@@ -3239,7 +3289,7 @@ function av163ChartShell(customers,year,mode){
  const legend=mode==='monthly'?`<p class="av163-legend">${av208MonthlyYears(year).map(y=>`<span class="av208-legend-item"><span class="av208-legend-color" style="background:${av208YearColor(y)}"></span>${y}</span>`).join('')}</p>`:'';
  return `<div class="av163-summary"><div><small>Rok ${year}</small><strong>${av163Fmt(cur)}</strong></div><div><small>Rok ${year-1}</small><strong>${av163Fmt(prev)}</strong></div></div><div class="av163-graph-head"><div class="av163-switch"><button type="button" data-av163-mode="yearly" class="${mode==='yearly'?'active':''}">Roční přehled</button><button type="button" data-av163-mode="monthly" class="${mode==='monthly'?'active':''}">Měsíční přehled</button></div></div>${legend}${av163Chart(customers,year,mode)}`;
 }
-// 2.9.266: individuální plány obratů – nezávislé na celkovém plánu.
+// 2.9.267: individuální plány obratů – nezávislé na celkovém plánu.
 function av257Goal(c,y){const n=c?.turnoverGoals?.[String(y)];return Number.isSafeInteger(n)&&n>0?n:null}
 function av257CustomerYears(c){return [...new Set([...av163Years([c]),...Object.keys(c.turnoverGoals||{}).filter(y=>/^\d{4}$/.test(y)).map(Number)])].sort((a,b)=>a-b)}
 function av257PlanData(c,y){
@@ -3930,7 +3980,7 @@ function avantiHistoryLocation(company,branchId){
 function avantiHistoryMethod(entry){
  const value=entry?.method||'manual';return ['manual','email','phone','task'].includes(value)?value:'manual';
 }
-// 2.9.266: čistě vizuální oddělovače chronologických záznamů.
+// 2.9.267: čistě vizuální oddělovače chronologických záznamů.
 function av260Year(date){return String(date||'').match(/^([0-9]{4})(?:-|$)/)?.[1]||''}
 function av260Divider(date,previous){
  const y=av260Year(date);
@@ -7869,7 +7919,7 @@ async function av256SyncDash(){if(!enabled()||!user?.uid)return;if(av256Busy){av
  await runTransaction(db,async tx=>{const snap=await tx.get(target);const remote=av256ValidateDash(snap.exists()?snap.data().settings||{}:{});merged=av256MergeDash(remote,before);if(!eq(merged,remote))tx.set(target,{schema:1,settings:merged})});
  if(!enabled()||user?.uid!==uid)return;const now=av256ReadDash(localStorage.getItem(AV256_DASH));const result=av256MergeDash(merged,now);if(!eq(result,merged))av256Pending=true;localStorage.setItem(AV256_DASH,JSON.stringify(result));if(!eq(now,result))window.dispatchEvent(new Event('av256-dashboard-applied'));av256Status('✓ Nastavení analýz synchronizováno.');
  }catch(e){av256Status('⚠ Nastavení analýz zatím nesynchronizováno: '+e.message)}finally{av256Busy=false;if(av256Pending){av256Pending=false;setTimeout(av256SyncDash,800)}}}
-// 2.9.266: neměnný roční žebříček, samostatný dokument posledního uzavřeného žebříčku.
+// 2.9.267: neměnný roční žebříček, samostatný dokument posledního uzavřeného žebříčku.
 window.av257RankingCloud=async (year,proposal=null)=>{
  if(!enabled()||!user?.uid)return {enabled:false};
  const uid=user.uid,target=doc(db,'users',uid,'sync','turnoverRankingV1');
@@ -8382,6 +8432,21 @@ function av264MergeMapVisibility(base,local,remote){
  if(Object.keys(times).length)flags[timestampKey]={...times};
  return {...flags};
 }
+function av267MergeMapPoints(base,local,remote){
+ const old=base||{},l=local||{},r=remote||{},out=Object.create(null);
+ for(const x of [old,l,r])if(typeof x!=='object'||Array.isArray(x))throw Error('Neplatné ruční polohy mapy.');
+ for(const k of new Set([...Object.keys(old),...Object.keys(l),...Object.keys(r)])){
+  const a=l[k],b=r[k],prior=old[k],ac=!eq(a,prior),bc=!eq(b,prior);
+  let v=ac?a:b;
+  if(ac&&bc&&!eq(a,b)){
+   if(a===undefined)v=b;else if(b===undefined)v=a;
+   else if(a.updatedAt!==b.updatedAt)v=a.updatedAt>b.updatedAt?a:b;
+   else if(a.removed!==b.removed)v=a.removed?a:b;
+   else v=JSON.stringify(canonical(a))>JSON.stringify(canonical(b))?a:b;
+  }
+  if(v!==undefined)out[k]=v;
+ }return {...out};
+}
 function merge(base,loc,remote,verifiedEnds={},approvedRegularRepair=false){
  const gone={customers:{...remote.deleted.customers,...loc.deleted.customers},visits:{...remote.deleted.visits,...loc.deleted.visits}};
  const out={customers:[],visits:[],deleted:gone,settings:{historyView:''}};
@@ -8431,6 +8496,9 @@ function merge(base,loc,remote,verifiedEnds={},approvedRegularRepair=false){
         obj[field]=googleEndEquiv(proof.google,lv)?lv:rv;continue;
        }
        throw Error(googleEndConflictDetail(id,bv,lv,rv));
+      }
+      if(kind==='customers'&&field==='av267MapPoints'){
+       obj[field]=av267MergeMapPoints(bv,lv,rv);continue;
       }
       if(kind==='customers'&&field==='av263MapVisibility'){
        obj[field]=av264MergeMapVisibility(bv,lv,rv);continue;
@@ -11652,7 +11720,7 @@ header nav .av217-hidden-nav{display:none!important}
  function customers(){try{const ctx=window.avantiReminderContext?.();if(Array.isArray(ctx?.customers))return ctx.customers.filter(c=>c&&!c.archived&&!c.isColleague);}catch(_){}try{const a=JSON.parse(localStorage.getItem(CUSTOMERS)||'[]');return Array.isArray(a)?a.filter(c=>c&&!c.archived&&!c.isColleague):[]}catch(_){return []}}
  function locations(){const output=[];for(const c of customers()){
   for(const row of window.av263MapAddresses(c)){if(!row.visible)continue;const b=row.address;
-   output.push({customer:c,branch:b,city:String(b.city||'').trim(),postal:String(b.postal||''),country:b.av266Country||'',title:String(c.company||c.person||'Zákazník'),name:row.name});
+   output.push({customer:c,branch:b,city:String(b.city||'').trim(),postal:String(b.postal||''),country:b.av266Country||'',addressKey:row.key,point:row.point,title:String(c.company||c.person||'Zákazník'),name:row.name});
   }
  }return output;}
  // Praha is a city-wide choice; detailed records stay separately searchable.
@@ -11717,6 +11785,7 @@ header nav .av217-hidden-nav{display:none!important}
  let av266PostalIndex=null;
  function av266Unique(candidates){return [...new Set(candidates)];}
  function position(entry){
+  if(entry.point&&typeof entry.point.lat==='number'&&Number.isFinite(entry.point.lat)&&Math.abs(entry.point.lat)<=85&&typeof entry.point.lon==='number'&&Number.isFinite(entry.point.lon)&&Math.abs(entry.point.lon)<=180)return {...entry.point,country:entry.country||entry.point.country||'',name:entry.city,manual:true};
   if(!localities)return null;
   const country=entry.country||'',postal=String(entry.postal||'').replace(/\D/g,'');
   if(country&&country!=='CZ'&&country!=='SK')return null;
@@ -11747,7 +11816,7 @@ header nav .av217-hidden-nav{display:none!important}
   return null;
  }
  function clearAll(){if(pins)pins.clearLayers()}
- // 2.9.266: stejné souřadnice mají jednu značku, bez náhodných posunů.
+ // 2.9.267: stejné souřadnice mají jednu značku, bez náhodných posunů.
  const av261Group=x=>String(state.mode==='company'?x.customer.groupCode||'':x.customer.ownVisitGroup||'');
  const av261Color=g=>{const n=Number(g);return Number.isInteger(n)&&n>=1&&n<=7?colorPalette[n-1]:'#85909e'};
  const av262MixedColor='#214b78';
@@ -11767,16 +11836,17 @@ header nav .av217-hidden-nav{display:none!important}
  }
  let av261MissingItems=[],av263ReturnScroll=null,av263RestoreOnOpen=false;
  window.av263ResumeMapScroll=()=>{av263RestoreOnOpen=true};
+ function av267MapAction(x){return x.addressKey?'<button type="button" class="secondary av267-assign" data-av267-customer="'+esc(x.customer.id)+'" data-av267-address="'+esc(x.addressKey)+'">'+(x.point?'Upravit GPS':'Vyhledat v OSM')+'</button>':'';}
  function av261RenderMissing(){
   const q=norm($('av261MissingSearch').value);const rows=av261MissingItems.filter(x=>norm(x.city+' '+x.title+' '+x.name).includes(q));
-  $('av261MissingRows').innerHTML=rows.length?rows.map(x=>'<div class="av261-missing-row"><strong>'+esc(x.city||'Město neuvedeno')+'</strong><button type="button" class="av262-customer-link" data-av262-customer="'+esc(x.customer.id)+'">'+esc(x.title)+' · '+esc(x.name||'Sídlo firmy')+' <span aria-hidden="true">→</span></button></div>').join(''):'<p>Žádné odpovídající položky.</p>';
+  $('av261MissingRows').innerHTML=rows.length?rows.map(x=>'<div class="av261-missing-row"><strong>'+esc(x.city||'Město neuvedeno')+'</strong><button type="button" class="av262-customer-link" data-av262-customer="'+esc(x.customer.id)+'">'+esc(x.title)+' · '+esc(x.name||'Sídlo firmy')+' <span aria-hidden="true">→</span></button>'+av267MapAction(x)+'</div>').join(''):'<p>Žádné odpovídající položky.</p>';
  }
  function av261Popup(rec){
   const companies=new Map();
   for(const x of rec.items){const id=x.customer.id;let row=companies.get(id);if(!row){row={id,title:x.title,group:av261Group(x),places:[]};companies.set(id,row)}row.places.push(x)}
   const rows=[...companies.values()].sort((a,b)=>{const n=Number(a.group||99)-Number(b.group||99);return n||a.title.localeCompare(b.title,'cs')});
   const cities=[...new Set(rec.items.map(x=>x.city))].sort((a,b)=>a.localeCompare(b,'cs'));
-  return '<div class="av253-popup av261-popup"><strong>'+esc(cities.join(' / '))+'</strong><small>'+rows.length+' zákazníků · '+rec.items.length+' provozoven / sídel</small>'+rows.map(r=>'<div class="av261-popup-row"><span class="av261-group-dot" style="background:'+av261Color(r.group)+'"></span><div><button type="button" class="av262-customer-link" data-av262-customer="'+esc(r.id)+'">'+esc(r.title)+' <span aria-hidden="true">→</span></button><small>Skupina: '+esc(r.group||'neurčeno')+'</small>'+r.places.map(x=>'<small>'+esc(x.name)+(cities.length>1?' · '+esc(x.city):'')+'</small>').join('')+'</div></div>').join('')+'</div>';
+  return '<div class="av253-popup av261-popup"><strong>'+esc(cities.join(' / '))+'</strong><small>'+rows.length+' zákazníků · '+rec.items.length+' provozoven / sídel</small>'+rows.map(r=>'<div class="av261-popup-row"><span class="av261-group-dot" style="background:'+av261Color(r.group)+'"></span><div><button type="button" class="av262-customer-link" data-av262-customer="'+esc(r.id)+'">'+esc(r.title)+' <span aria-hidden="true">→</span></button><small>Skupina: '+esc(r.group||'neurčeno')+'</small>'+r.places.map(x=>'<small>'+esc(x.name)+(cities.length>1?' · '+esc(x.city):'')+(x.point?' · GPS':'')+'</small>'+av267MapAction(x)).join('')+'</div></div>').join('')+'</div>';
  }
  function updateMarkers(){
   av262RenderLegend();
@@ -11814,6 +11884,76 @@ header nav .av217-hidden-nav{display:none!important}
   av266PostalIndex=postal;localities=names;
  }
  function loadLeaflet(){if(window.L)return Promise.resolve();return new Promise((resolve,reject)=>{if(!document.querySelector('link[data-av253-leaflet]')){const link=document.createElement('link');link.rel='stylesheet';link.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';link.setAttribute('data-av253-leaflet','');document.head.appendChild(link)}const s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=resolve;s.onerror=()=>reject(Error('Nelze načíst mapovou knihovnu.'));document.head.appendChild(s)})}
+ function av267ParsePoint(input){
+  const value=String(input||'').trim();
+  const valid=(lat,lon,center=false)=>{
+   if(!String(lat??'').trim()||!String(lon??'').trim())return null;
+   const a=Number(lat),b=Number(lon);
+   return Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a)<=85&&Math.abs(b)<=180?{lat:a,lon:b,center}:null;
+  };
+  const decimal=value.match(/^(-?\d+(?:\.\d+)?)\s*[,; ]\s*(-?\d+(?:\.\d+)?)$/);
+  if(decimal)return valid(decimal[1],decimal[2]);
+  try{
+   const u=new URL(value);if(!['www.openstreetmap.org','openstreetmap.org'].includes(u.hostname)||!['https:','http:'].includes(u.protocol))return null;
+   const m=valid(u.searchParams.get('mlat'),u.searchParams.get('mlon'));if(m)return m;
+   const hash=u.hash.match(/^#map=\d+(?:\.\d+)?\/(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)/);
+   if(hash)return valid(hash[1],hash[2],true);
+  }catch(_){}
+  return null;
+ }
+ let av267Assign=null,av267Candidate=null,av267PreviewMap=null,av267PreviewMarker=null,av267OldOverflow='',av267PreviewSeq=0;
+ function av267ClearPreview(){av267PreviewSeq++;if(av267PreviewMap){av267PreviewMap.remove();av267PreviewMap=null;av267PreviewMarker=null}$('av267PointPreview').hidden=true;}
+ function av267CloseAssignment(){
+  av267ClearPreview();$('av267PointDialog').hidden=true;document.body.style.overflow=av267OldOverflow;av267Assign=null;av267Candidate=null;
+ }
+ function av267OpenAssignment(id,key){
+  const info=window.av267MapAddressInfo?.(id,key);if(!info)return alert('Adresa už není dostupná.');
+  if(av267Assign)av267CloseAssignment();
+  av267Assign=info;av267Candidate=null;av267OldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+  const a=info.address,country=a.av266Country||info.point?.country||position({city:a.city,postal:a.postal,country:a.av266Country})?.country||'';
+  const countryName=country==='CZ'?'Česko':country==='SK'?'Slovensko':'';
+  const query=[a.street,[a.postal,a.city].filter(Boolean).join(' '),countryName].filter(Boolean).join(', ');
+  $('av267PointAddress').textContent=info.title+' · '+info.name+' · '+(query||'Adresa neuvedena');
+  $('av267OsmSearch').href='https://www.openstreetmap.org/search?query='+encodeURIComponent(query);
+  $('av267PointInput').value=info.point?info.point.lat+', '+info.point.lon:'';
+  $('av267PointCountry').value=['CZ','SK','OTHER'].includes(country)?country:'';
+  $('av267PointStatus').textContent='Původní adresa se nezmění.';
+  $('av267SavePoint').disabled=true;$('av267ResetPoint').hidden=!info.point;
+  $('av267PointDialog').hidden=false;
+  if(info.point)void av267PreviewPoint();
+ }
+ async function av267PreviewPoint(){
+  const p=av267ParsePoint($('av267PointInput').value);av267Candidate=null;$('av267SavePoint').disabled=true;av267ClearPreview();
+  if(!p){$('av267PointStatus').textContent='Vlož platné GPS souřadnice nebo odkaz z OpenStreetMap s polohou.';return;}
+  const token=av267PreviewSeq;av267Candidate=p;
+  const showStatus=()=>{$('av267PointStatus').textContent='GPS: '+p.lat.toFixed(6)+', '+p.lon.toFixed(6)+(p.center?' · Odkaz obsahuje střed mapy, zkontroluj bod.':' · Zkontroluj bod před uložením.');};
+  showStatus();$('av267PointPreview').hidden=false;
+  try{
+   await loadLeaflet();if(!av267Assign||token!==av267PreviewSeq)return;
+   av267PreviewMap=L.map('av267PointPreview',{scrollWheelZoom:false}).setView([p.lat,p.lon],17);
+   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(av267PreviewMap);
+   av267PreviewMarker=L.marker([p.lat,p.lon]).addTo(av267PreviewMap);
+   av267PreviewMap.on('click',e=>{if(!av267Candidate)return;p.lat=e.latlng.lat;p.lon=e.latlng.lng;p.center=false;av267PreviewMarker.setLatLng([p.lat,p.lon]);$('av267PointInput').value=p.lat.toFixed(6)+', '+p.lon.toFixed(6);showStatus();});
+   av267PreviewMap.invalidateSize();
+   $('av267SavePoint').disabled=false;
+  }catch(_){if(token!==av267PreviewSeq)return;$('av267PointPreview').hidden=true;$('av267PointStatus').textContent='Náhled mapy není dostupný. GPS: '+p.lat+', '+p.lon+' – ověř polohu v OpenStreetMap a potvrď pouze správný bod.';$('av267SavePoint').disabled=false;}
+ }
+ $('av267PointInput').addEventListener('input',()=>{av267Candidate=null;$('av267SavePoint').disabled=true;av267ClearPreview();$('av267PointStatus').textContent='Zobraz náhled nové polohy.';});
+ $('av267PreviewPoint').onclick=()=>void av267PreviewPoint();
+ $('av267CancelPoint').onclick=av267CloseAssignment;
+ $('av267SavePoint').onclick=()=>{
+  if(!av267Assign||!av267Candidate)return;
+  const info=av267Assign,p={...av267Candidate,country:$('av267PointCountry').value};
+  if(!window.av267SaveMapPoint?.(info.customerId,info.key,info.signature,p)){alert('Polohu se nepodařilo uložit. Adresa se mohla mezitím změnit.');return;}
+  av267RefreshButtons(info,true);av267CloseAssignment();
+ };
+ $('av267ResetPoint').onclick=()=>{
+  if(!av267Assign||!confirm('Zrušit ruční GPS polohu této adresy a vrátit automatické přiřazení?'))return;
+  const info=av267Assign;
+  if(!window.av267SaveMapPoint?.(info.customerId,info.key,info.signature,null)){alert('Polohu se nepodařilo změnit.');return;}
+  av267RefreshButtons(info,false);av267CloseAssignment();
+ };
+ function av267RefreshButtons(info,saved){document.querySelectorAll('[data-av267-address][data-av267-customer]').forEach(b=>{if(b.dataset.av267Customer===info.customerId&&b.dataset.av267Address===info.key)b.textContent=saved?'Upravit GPS':(b.closest('#av243MapsView')?'Vyhledat v OSM':'Přiřadit polohu');});}
  async function open(){if(opening)return;opening=true;try{
   renderFilters();$('av253ColorMode').value=state.mode;av262RenderLegend();
   $('av253MapMessage').textContent='Načítám mapu a české i slovenské obce…';await loadLeaflet();if(!map){map=L.map('av253MapCanvas',{zoomControl:true,scrollWheelZoom:false}).setView(state.center,state.zoom);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap contributors'}).addTo(map);pins=L.layerGroup().addTo(map);map.on('moveend',()=>{if($('av243MapsView').hidden)return;const c=map.getCenter();state.center=[c.lat,c.lng];state.zoom=map.getZoom();store()})}const savedCenter=state.center.slice(),savedZoom=state.zoom;setTimeout(()=>{if($('av243MapsView').hidden)return;map.invalidateSize({pan:false});map.setView(savedCenter,savedZoom,{animate:false})},100);await getLocalities();updateMarkers();
@@ -11823,6 +11963,10 @@ header nav .av217-hidden-nav{display:none!important}
  $('av253AddFilter').onclick=()=>{if(state.filters.length>=8)return alert('Pro přehlednost nejvýše 8 filtrů.');state.filters.push({type:'company',value:''});store();renderFilters()};
  $('av253ClearFilters').onclick=()=>{state.filters=[];store();renderFilters();updateMarkers()};
  $('av253ColorMode').onchange=e=>{state.mode=e.target.value==='own'?'own':'company';store();updateMarkers()};
+ document.addEventListener('click',e=>{
+  const button=e.target.closest?.('[data-av267-address][data-av267-customer]');if(!button)return;
+  e.preventDefault();e.stopPropagation();av267OpenAssignment(button.dataset.av267Customer,button.dataset.av267Address);
+ },true);
  $('av243MapsView').addEventListener('click',e=>{
   const button=e.target.closest?.('[data-av262-customer]');if(!button)return;
   e.preventDefault();e.stopPropagation();
@@ -11834,6 +11978,7 @@ header nav .av217-hidden-nav{display:none!important}
  window.addEventListener('storage',e=>{if(e.key===CUSTOMERS&&!$('av243MapsView').hidden){renderFilters();updateMarkers()}});
  window.addEventListener('avanti-local-change',()=>{if(!$('av243MapsView').hidden){renderFilters();updateMarkers()}});
  window.addEventListener('avanti-edit-saved',()=>{if(!$('av243MapsView').hidden){renderFilters();updateMarkers()}});
+ window.addEventListener('avanti-cloud-applied',()=>{if(!$('av243MapsView').hidden)setTimeout(()=>{if(!$('av243MapsView').hidden){renderFilters();updateMarkers()}},0)});
 })();
 </script>
 <style id="av257Style">
