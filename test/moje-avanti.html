@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.274</title>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.277</title>
 <link rel="apple-touch-icon" sizes="180x180" href="./moje-avanti-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./moje-avanti-icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="./moje-avanti-icon-512.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Moje AVANTI">
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}header{background:#a71f2b;color:white;padding:13px 25px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}header strong{font-size:23px}header small{display:block;opacity:.85;margin-top:3px}main{max-width:1480px;margin:25px auto;padding:0 18px}h1{font-size:25px;margin:0 0 8px}h2{font-size:21px;margin:0 0 16px}p{line-height:1.5}button,.filebutton{border:0;background:#a71f2b;color:#fff;border-radius:9px;padding:10px 14px;font:600 14px inherit;cursor:pointer}button{font-size:14px;font-weight:600}button.secondary,.filebutton{background:white;color:#34353a;border:1px solid #d7d9df}button.danger{background:#fff0f1;color:#9a1a24}button:hover,.tile:hover{filter:brightness(.97)}.panel{background:white;border:1px solid #e0e2e6;border-radius:14px;padding:20px;box-shadow:0 3px 14px #1c26300a}.muted{color:#737780}.lead{color:#737780;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;min-height:155px;padding:20px;background:white;border:1px solid #e0e2e6;border-radius:15px;color:#27282b;box-shadow:0 3px 12px #1c263008}.tile .symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:12px;background:#f9e8ea;color:#a71f2b;font-size:24px}.tile b{font-size:18px}.tile small{color:#737780;font-size:13px;font-weight:400}.tile.placeholder{opacity:.75}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline h1{margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,textarea{width:100%;padding:11px;border:1px solid #cfd2d9;border-radius:9px;font:inherit;background:white}input[type=file]{display:none}.search{margin-bottom:14px}.customer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding:9px 0}.customer:first-child{border-top:0}.customer h3{margin:0 0 3px;font-size:15px}.customer p{margin:0;font-size:13px;color:#737780}.customer button{padding:8px 11px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.wide{grid-column:1/-1}.address-group{border:1px solid #e0e2e6;border-radius:10px;padding:12px;margin-top:2px}.address-group summary{font-weight:700;cursor:pointer;padding:4px}.address-group .formgrid{margin-top:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.notice{font-size:12px;color:#777;margin-top:20px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px}.detail section{border-bottom:1px solid #eee;padding-bottom:12px}.detail h3{font-size:13px;color:#777;margin:0 0 7px}.detail p{margin:4px 0}.detail a{color:#a71f2b;text-decoration:none}.detail .full{grid-column:1/-1}[hidden]{display:none!important}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:140px}.detail{grid-template-columns:1fr}.detail .full{grid-column:auto}.formgrid{grid-template-columns:1fr}.toolbar button,.toolbar .filebutton{flex:1;text-align:center}header{padding:18px}main{margin:18px auto}}@media(max-width:420px){.tiles{gap:10px}.tile{padding:14px;min-height:135px}.tile b{font-size:16px}.topline{flex-wrap:wrap}}
@@ -1521,7 +1521,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 /* Kontrola aktuální schválené verze: pouze čtení, bez změn databáze. */
 (function(){
  'use strict';
- const THIS_VERSION='2.9.274';
+ const THIS_VERSION='2.9.277';
  const MANIFEST='./moje-avanti-release.json';
  let latestChecked=0, checking=false;
  function showWarning(message, version, canUpdate){
@@ -2113,7 +2113,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
  };
 })();
 </script>
-<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version"><b id="av259Badge"></b><span>2.9.274</span></span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
+<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version"><b id="av259Badge"></b><span>2.9.277</span></span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
 <main>
 <section id="homeView"><div class="tiles">
 <button class="tile" id="tileCustomers"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg></span><b>Zákazníci <span id="tileCustomerIncomplete" class="unassigned-badge" hidden></span></b><small>Kontakty a karty zákazníků · <span id="homeCount">0</span></small></button>
@@ -2337,7 +2337,11 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
 </div></section>
 <style id="av219-meeting-styles">#visitView.av219-is-meeting #av219StandardVisitPanel{display:none!important}#visitView:not(.av219-is-meeting) #av219MeetingPanel{display:none!important}#visitView.av219-is-meeting #av219MeetingPanel{display:block!important}.av219-meeting-panel{max-width:970px;margin:0 auto}.av219-meeting-form{display:grid;gap:18px}.av219-meeting-heading h2{margin:0}.av219-meeting-heading p{margin:4px 0 0}.av219-meeting-completed{display:flex;align-items:center;gap:12px;font-weight:650;font-size:17px;padding:12px 0}.av219-meeting-completed input{width:21px;height:21px}#av219MeetingTitle[readonly]{background:#f4f6f9;color:#334155}@media(max-width:600px){.av219-meeting-form .formgrid{grid-template-columns:1fr}}</style>
 <section id="calendarView" hidden><div class="topline cal-sticky-actions"><div class="cal-action-left"><button class="secondary" type="button" id="calendarBack">← Zpět</button><h1>Kalendář</h1></div><div class="cal-toolbar" aria-label="Ovládání období a zobrazení kalendáře"><div class="cal-period-controls"><button type="button" id="calPrev" aria-label="Předchozí měsíc">←</button><h2 id="calTitle"></h2><button type="button" id="calNext" aria-label="Následující měsíc">→</button></div><div class="cal-view-mode" role="group" aria-label="Zobrazení kalendáře"><button type="button" data-cal-mode="day" aria-pressed="false">Den</button><button type="button" data-cal-mode="week" aria-pressed="false">Týden</button><button type="button" data-cal-mode="month" aria-pressed="true" class="active">Měsíc</button></div></div><button type="button" id="calToday" class="cal-action-today" title="Přejít na aktuální datum">Dnes</button><div class="cal-connect-top"><button type="button" class="cal-unassigned-toggle avanti-followup-toggle" id="calFollowUpToggle" hidden aria-expanded="false" aria-controls="calFollowUpPanel" title="Nedokončené schůzky"><span aria-hidden="true">●</span> <span id="calFollowUpCount">0</span></button><button type="button" class="cal-unassigned-toggle avanti-pending-toggle" id="calPendingToggle" hidden aria-expanded="false" aria-controls="calPendingPanel" title="Plánované schůzky"><span aria-hidden="true">●</span> <span id="calPendingCount">0</span></button><button type="button" class="cal-unassigned-toggle" id="calUnassignedToggle" hidden disabled title="Nepřiřazené události" aria-label="Nepřiřazené události" aria-expanded="false" aria-controls="calUnassignedPanel"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span id="calUnassignedCount">0</span></button><button type="button" class="cal-unassigned-toggle avanti-tasks-toggle" id="calTasksToggle" hidden aria-expanded="false" aria-controls="calTasksPanel" title="Nesplněné úkoly"><span aria-hidden="true">●</span> <span id="calTasksCount">0</span></button><button type="button" class="cal-all-button" id="av173SearchToggle" title="Vyhledat v kalendáři" aria-label="Vyhledat v kalendáři" aria-expanded="false">🔍</button><button type="button" class="cal-all-button active" id="calAllEvents" aria-pressed="true">Vše</button><button type="button" class="cal-new-btn" id="calNewOpen" title="Nový záznam">+ Nový</button><button type="button" id="av189PersonalSettings" class="cal-all-button av189-personal-settings" title="Nastavení soukromých kalendářů (Soukromé / Rodina)" aria-label="Nastavení soukromých kalendářů">⚙</button><button type="button" class="cal-sync-now" id="calSyncNow" title="Synchronizovat nyní" aria-label="Synchronizovat nyní"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5"/><path d="M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18.7 7L20 12"/><path d="M18.4 15A7 7 0 0 1 5.3 17L4 12"/></svg></button><button type="button" id="googleCalendarConnect">Připojit</button><button type="button" id="googleCalendarDisconnect" class="secondary" hidden>Odpojit</button></div></div><section class="av173-cal-search" id="av173SearchPanel" hidden aria-label="Vyhledávání v kalendáři"><div class="av173-cal-controls"><label>Hledat<input type="search" id="av173Query" placeholder="Událost, zákazník, místo…"></label><label>Období<select id="av173Period"><option value="month">Měsíc</option><option value="year" selected>Rok</option><option value="all">Vše</option></select></label><label id="av173MonthWrap" hidden>Měsíc<select id="av173Month"></select></label><label id="av173YearWrap">Rok<select id="av173Year"></select></label></div><div class="av173-cal-states"><label><input type="checkbox" data-av173-state="done" checked> Dokončené</label><label><input type="checkbox" data-av173-state="planned" checked> Plánované</label><label><input type="checkbox" data-av173-state="overdue" checked> Nedokončené</label><label><input type="checkbox" data-av173-state="unassigned" checked> Nepřiřazené</label></div><p class="muted" id="av173SearchInfo"></p><div id="av173SearchResults"></div></section><section class="panel cal-unassigned-panel" id="calFollowUpPanel" hidden aria-label="Nedokončené schůzky"><div class="cal-unassigned-head"><h2>Nedokončené schůzky</h2><button type="button" class="secondary" id="calFollowUpClose">Zavřít přehled</button></div><p class="muted">Uložené návštěvy s restem. Klepnutím otevřeš detail a můžeš je dokončit.</p><input type="search" class="av173-quick" data-av173-filter="calFollowUpList" placeholder="Hledat v tomto přehledu…" aria-label="Hledat v přehledu"><div id="calFollowUpList" class="cal-unassigned-list"></div></section><section class="panel cal-unassigned-panel" id="calPendingPanel" hidden aria-label="Nedokončené schůzky"><div class="cal-unassigned-head"><h2>Plánované schůzky</h2><button type="button" class="secondary" id="calPendingClose">Zavřít přehled</button></div><p class="muted">Schůzky dosud vedené jako plánované. Klepnutím otevřeš jejich detail.</p><input type="search" class="av173-quick" data-av173-filter="calPendingList" placeholder="Hledat v tomto přehledu…" aria-label="Hledat v přehledu"><div id="calPendingList" class="cal-unassigned-list"></div></section><section class="panel cal-unassigned-panel" id="calTasksPanel" hidden aria-label="Úkoly"><div class="cal-unassigned-head"><h2>Úkoly</h2><button type="button" class="secondary" id="calTasksClose">Zavřít přehled</button></div><p class="muted">Nesplněné úkoly. Kliknutím otevřeš úpravu nebo odložení termínu.</p><input type="search" class="av173-quick" data-av173-filter="calTasksList" placeholder="Hledat v tomto přehledu…" aria-label="Hledat v přehledu"><div id="calTasksList" class="cal-unassigned-list"></div><div class="actions"><button type="button" id="calTasksNew">+ Nový úkol</button></div><p class="muted" id="avantiTaskGoogleStatus" role="status"></p></section><section class="panel cal-unassigned-panel" id="calUnassignedPanel" hidden aria-label="Nepřiřazené události"><div class="cal-unassigned-head"><h2>Nepřiřazené události</h2><button type="button" class="secondary" id="calUnassignedClose">Zavřít přehled</button></div><p class="muted">Klepnutím na schůzku otevřeš přímo její detail.</p><input type="search" class="av173-quick" data-av173-filter="calUnassignedList" placeholder="Hledat v tomto přehledu…" aria-label="Hledat v přehledu"><div id="calUnassignedList" class="cal-unassigned-list"></div></section><p class="cal-sync-message" id="calSyncMessage" role="status" aria-live="polite"></p><div class="panel"><p class="cal-info" style="display:none">Dokončené návštěvy jsou fialové, nedokončené červené a plánované zelené. Nepřiřazené události z Googlu jsou modré. Google události lze přiřadit zákazníkům. Nově uložené a upravené návštěvy se automaticky zapisují do Google Kalendáře po připojení. Včetně soukromých poznámek.</p><div class="cal-weekdays"><span>Po</span><span>Út</span><span>St</span><span>Čt</span><span>Pá</span><span>So</span><span>Ne</span></div><div id="av181PersonalToolbar"><label><input type="checkbox" id="av181PersonalVisible" checked> <span class="av182-personal-dot" aria-hidden="true"></span> Soukromé + <span class="av188-family-dot" aria-hidden="true"></span> Rodina</label><button type="button" id="av181PersonalChoose">⚙ Soukromé kalendáře</button><span id="av181PersonalStatus" role="status"></span></div>
-<div class="cal-grid" id="calGrid"></div><div class="cal-footer"><p><b>Legenda:</b> 🔴 Nedokončené · 🟢 Plánované · 🔵 Nepřiřazené Google události · 🟣 Dokončené · 🟡 Úkoly · 🟤 Soukromé · 🟠 Rodina</p><p><b>Stav:</b> <span class="cal-google-status" id="googleCalendarStatus" role="status">Google Kalendář není připojen.</span></p><p class="muted">Google události lze přiřadit zákazníkům. Schůzky vytvořené v AVANTI se zapisují do Google. U propojených Apple/Google událostí se čas upraví v původní události pouze po ruční změně v Moje AVANTI; jinak zůstává zachován. Poznámka do hlášení se do kalendáře nikdy neposílá.</p></div></div></section>
+<div class="cal-grid" id="calGrid"></div><div class="cal-footer"><p><b>Legenda:</b> 🔴 Nedokončené · 🟢 Plánované · 🔵 Nepřiřazené Google události · 🟣 Dokončené · 🟡 Úkoly · 🟤 Soukromé · 🟠 Rodina</p><p><b>Stav:</b> <span class="cal-google-status" id="googleCalendarStatus" role="status">Google Kalendář není připojen.</span></p>
+ <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0">
+ <label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-height:40px;font-weight:600">
+ <input style="width:20px;height:20px;flex:none" type="checkbox" id="av277Remember" autocomplete="off" disabled>
+ Automaticky připojovat kalendář na tomto zařízení</label><span id="av277Hint"></span></div><p class="muted">Google události lze přiřadit zákazníkům. Schůzky vytvořené v AVANTI se zapisují do Google. U propojených Apple/Google událostí se čas upraví v původní události pouze po ruční změně v Moje AVANTI; jinak zůstává zachován. Poznámka do hlášení se do kalendáře nikdy neposílá.</p></div></div></section>
 
 <section id="calNewView" hidden>
  <div class="topline"><button class="secondary" type="button" id="calNewBack">← Zpět do kalendáře</button><h1 id="calNewHeading">Nový záznam</h1></div>
@@ -2414,7 +2418,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
 <option value="300000">Každých 5 minut (Mac)</option>
 </select></label>
 <p class="muted" id="syncIntervalInfo" style="font-size:13px;margin:8px 0 0">Nastavení platí jen pro toto zařízení. Po uložení změn se synchronizuje bez čekání na interval. Tlačítko „Synchronizovat nyní“ funguje kdykoliv.</p>
-</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.274</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
+</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.277</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
 
 <section id="av196MailView" hidden>
   <div class="topline"><button type="button" class="secondary" id="av196MailBack">← Nástroje</button><h1>Hromadné e-maily</h1></div>
@@ -9318,7 +9322,8 @@ window.addEventListener('avanti-local-change',()=>{
   localChangeTimer=setTimeout(()=>{localChangeTimer=null;sync();},650);
  }
 });
-onAuthStateChanged(auth,u=>{user=u;clearInterval(timer);timer=null;controls();if(u){setTimeout(()=>void syncTaskCloud(u.uid),1700);setTimeout(()=>void syncWarehouse(u.uid),2300);setTimeout(()=>void av205SyncTargets(u.uid),2700)};if(!enabled())reminderStatus('Pripominky ulozene jen v tomto zarizeni – synchronizace vypnuta.');if(!enabled())showNotesStatus(u?'Poznámky uložené v zařízení · synchronizace vypnutá':'Poznámky uložené v zařízení · nepřihlášeno','pending');if(enabled()){status('working','Kontroluji cloud…');report('Synchronizace zapnutá · ověřuji aktuální data…');startPeriodicSync();sync()}else{status('warning',u?'Vypnuto':'Nepřihlášeno');report(u?'Přihlášeno · synchronizace vypnutá':'Nepřihlášeno · přihlas se přes Google')}});
+onAuthStateChanged(auth,u=>{user=u;
+ window.dispatchEvent(new CustomEvent('av277-account',{detail:u?{uid:u.uid,getIdToken:()=>u.getIdToken()}:null}));clearInterval(timer);timer=null;controls();if(u){setTimeout(()=>void syncTaskCloud(u.uid),1700);setTimeout(()=>void syncWarehouse(u.uid),2300);setTimeout(()=>void av205SyncTargets(u.uid),2700)};if(!enabled())reminderStatus('Pripominky ulozene jen v tomto zarizeni – synchronizace vypnuta.');if(!enabled())showNotesStatus(u?'Poznámky uložené v zařízení · synchronizace vypnutá':'Poznámky uložené v zařízení · nepřihlášeno','pending');if(enabled()){status('working','Kontroluji cloud…');report('Synchronizace zapnutá · ověřuji aktuální data…');startPeriodicSync();sync()}else{status('warning',u?'Vypnuto':'Nepřihlášeno');report(u?'Přihlášeno · synchronizace vypnutá':'Nepřihlášeno · přihlas se přes Google')}});
 function checkOnReturn(){if(enabled()&&!busy&&(!lastVerifiedAt||Date.now()-lastVerifiedAt>=pollMs())){status('working','Kontroluji cloud…');sync()}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkOnReturn()});
 window.addEventListener('focus',checkOnReturn);
@@ -9420,9 +9425,157 @@ getRedirectResult(auth).catch(e=>report('Přihlášení: '+e.message));
  const GLOBAL_INDEX_INTERVAL_MS=300000;
  const GLOBAL_FIRST='1900-01-01T00:00:00Z',GLOBAL_LAST='2100-01-01T00:00:00Z';
  const SESSION_KEY='avanti-calendar-token-v1';
- function saveSession(response){calendarExpires=Date.now()+Math.max(0,(Number(response.expires_in)||3500)-90)*1000;try{sessionStorage.setItem(SESSION_KEY,JSON.stringify({token:response.access_token,expires:calendarExpires}))}catch(_){}}
- function restoreSession(){try{const saved=JSON.parse(sessionStorage.getItem(SESSION_KEY)||'null');if(!saved?.token||!saved.expires||Date.now()>=saved.expires){sessionStorage.removeItem(SESSION_KEY);return false}token=saved.token;calendarExpires=saved.expires;connected=true;calendarVerified=false;controls();window.dispatchEvent(new Event('av181-google-token-changed'));status('Obnovuji připojení Kalendáře…');return true}catch(_){return false}}
- function expireSession(){clearInterval(linkedCheckTimer);linkedCheckTimer=null;globalRequestEpoch++;globalEvents=[];globalLoaded=false;globalIndexError=false;lastGlobalFetchAt=0;token=null;connected=false;calendarVerified=false;calendarExpires=0;try{sessionStorage.removeItem(SESSION_KEY)}catch(_){}controls();status('Přístup ke Kalendáři vypršel. Připoj se znovu.')}
+ // Přihlašování ke kalendáři.
+ const AUTO='avanti-calendar-auto-v277', ENDPOINT='https://europe-west1-moje-avanti.cloudfunctions.net/avantiCalendar277';
+ const autoBox=$('av277Remember'),hint=$('av277Hint');
+ let owner=null,mode=false,epoch=0,inflight=null,alarm=0,backoff=0,manual=false;
+ const pref=()=>{try{return localStorage.getItem(AUTO)||''}catch(_){return ''}};
+ const enabled=()=>!!owner&&pref()===owner.uid;
+ const localStatus=()=>{autoBox.checked=enabled();autoBox.disabled=!owner||manual;
+   hint.textContent=!owner?'Pro automatické připojení se přihlas k účtu AVANTI.':enabled()?'Automatická obnova na tomto zařízení je zapnutá.':'Vyžaduje nastavenou službu kalendáře ve Firebase.'};
+ function controls(){
+   $('googleCalendarConnect').hidden=connected;
+   $('googleCalendarConnect').disabled=manual||!!inflight;
+   $('googleCalendarDisconnect').hidden=!connected&&!enabled();
+   localStatus();
+ }
+ function reset(){
+   clearInterval(linkedCheckTimer);linkedCheckTimer=null;globalRequestEpoch++;
+   globalEvents=[];globalLoaded=false;globalIndexError=false;lastGlobalFetchAt=0;
+   token=null;connected=calendarVerified=false;calendarExpires=0;events=[];loadedMonth='';
+   try{sessionStorage.removeItem(SESSION_KEY)}catch(_){}
+   clearGoogleEvents();window.dispatchEvent(new Event('av181-google-token-changed'));
+ }
+ function cancel(){epoch++;clearTimeout(alarm);inflight=null;backoff=0;manual=false;mode=false;reset();controls()}
+ function disconnect(){
+   try{localStorage.removeItem(AUTO)}catch(_){}
+   cancel();status('Google Kalendář odpojen na tomto zařízení.');
+ }
+ function soon(delay){clearTimeout(alarm);alarm=setTimeout(()=>void resume(),Math.max(500,delay))}
+ function expireSession(){
+   reset();controls();
+   if(enabled()){status('Obnovuji přístup ke kalendáři…');soon(1000)}
+   else status('Přístup ke Kalendáři vypršel. Připoj se znovu.');
+ }
+ function saveSession(response){
+   calendarExpires=Date.now()+(Number(response.expires_in)-90)*1000;
+   try{sessionStorage.removeItem(SESSION_KEY);if(!mode)sessionStorage.setItem(SESSION_KEY,JSON.stringify({token,expires:calendarExpires}))}catch(_){}
+ }
+ async function checked(response){
+   if(!response||typeof response.access_token!=='string'||!response.access_token||!Number.isFinite(+response.expires_in)||+response.expires_in<150||+response.expires_in>86400)throw Error('Chybí platný přístup ke kalendáři.');
+   const r=await fetch('https://www.googleapis.com/calendar/v3/users/me/calendarList/'+encodeURIComponent(CALENDAR_ID),{
+     headers:{Authorization:'Bearer '+response.access_token},cache:'no-store',redirect:'error',signal:AbortSignal.timeout(15000)});
+   if(!r.ok){
+     if([403,404].includes(r.status))throw Error('Účet nemá přístup ke kalendáři AVANTI. Zkontroluj výběr účtu a oprávnění.');
+     throw Error('Ověření kalendáře se nezdařilo (HTTP '+r.status+').');
+   }
+   const c=await r.json();
+   if(c.id!==CALENDAR_ID||!['writer','owner'].includes(c.accessRole))throw Error('Chybí právo zápisu do kalendáře AVANTI.');
+ }
+ async function activate(response,automatic,ticket){
+   await checked(response);
+   if(ticket!==epoch||automatic&&!enabled())return false;
+   const first=!connected||automatic!==mode;
+   mode=automatic;token=response.access_token;saveSession(response);connected=calendarVerified=true;backoff=0;
+   controls();status('Připojeno · Obousměrný test aktivní.');
+   soon(calendarExpires-Date.now()-(automatic?60000:0));
+   window.dispatchEvent(new Event('av181-google-token-changed'));
+   if(first){loadedMonth='';startLinkedCheckTimer();void refresh();void refreshGlobalIndex(true)}
+   // Stejná fronta jako při ručním připojení. Zápisy se spouštějí až po ověření práv.
+   void (async()=>{
+     await flushDeletes();
+     if(ticket!==epoch||!connected)return;
+     queueSharedPending();await flushPending();
+     if(ticket===epoch&&connected)await window.avantiTaskCloud?.syncGoogle();
+   })().catch(()=>{if(ticket===epoch)status('Připojeno. Některé zápisy čekají na synchronizaci.')});
+   return true;
+ }
+ function resume(force=false){
+   if(manual)return;
+   if(inflight)return inflight;
+   const now=Date.now();
+   if(connected&&now>=calendarExpires){reset();controls()}
+   if(!enabled()){
+     if(mode){cancel();status('Automatické připojení bylo ukončeno.')}
+     else if(connected)soon(calendarExpires-now);
+     else status('Google Kalendář není připojen.');
+     return;
+   }
+   if(!force&&connected&&mode&&calendarExpires-now>61000){soon(calendarExpires-now-60000);return}
+   if(!navigator.onLine){status('Bez připojení. Kalendář se obnoví po návratu sítě.');if(connected)soon(calendarExpires-now);return}
+   const ticket=epoch,account=owner;
+   if(!connected)status('Obnovuji připojení ke kalendáři…');
+   inflight=(async()=>{
+     try{
+       const proof=await account.getIdToken();
+       if(ticket!==epoch||!enabled())return;
+       const r=await fetch(ENDPOINT,{method:'POST',headers:{Authorization:'Bearer '+proof,'Content-Type':'application/json'},
+         body:'{}',cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(25000)});
+       if(ticket!==epoch)return;
+       if([401,403,409].includes(r.status)){
+         if(r.status===409)throw Object.assign(Error('Přístup byl zrušen nebo vypršel. Obnov propojení na Macu.'),{stop:true});
+         throw Object.assign(Error('Služba nepovolila tento účet AVANTI. Zkontroluj přihlášení.'),{stop:true});
+       }
+       if(!r.ok)throw Error('Služba kalendáře je dočasně nedostupná.');
+       const info=await r.json();
+       if(ticket!==epoch||!enabled())return;
+       if(info.calendar!==CALENDAR_ID)throw Object.assign(Error('Služba vrátila jiný kalendář.'),{stop:true});
+       return await activate(info,true,ticket);
+     }catch(e){
+       if(ticket!==epoch)return;
+       if(e.stop||Date.now()>=calendarExpires){reset();controls()}
+       if(e.stop){clearTimeout(alarm);try{localStorage.removeItem(AUTO)}catch(_){}mode=false;status(e.message);return}
+       backoff=Math.min(300000,backoff?backoff*2:30000);
+       const why=e instanceof TypeError?'Služba není dostupná. Ověř její nasazení ve Firebase.':e.message;
+       status('Automatické připojení se nezdařilo. '+why+' Zkusím to znovu.');
+       soon(connected?Math.min(backoff,calendarExpires-Date.now()):backoff);
+     }finally{if(ticket===epoch){inflight=null;controls()}}
+   })();
+   controls();return inflight;
+ }
+ autoBox.onchange=()=>{
+   if(!autoBox.checked){disconnect();return}
+   if(!owner){controls();return}
+   try{localStorage.setItem(AUTO,owner.uid)}catch(_){controls();status('Volbu nelze uložit v prohlížeči.');return}
+   cancel();void resume(true);
+ };
+ window.addEventListener('av277-account',e=>{
+   const prev=owner;owner=e.detail;
+   if((mode||inflight||enabled())&&prev?.uid!==owner?.uid){cancel();if(!enabled())status('Automatické připojení čeká na původní účet AVANTI.')}
+   controls();if(enabled())void resume();
+ });
+ window.addEventListener('storage',e=>{if(e.key===AUTO||e.key===null){cancel();if(enabled())void resume();else status('Kalendář byl odpojen.')}});
+ async function restoreSession(){
+   if(pref()){try{sessionStorage.removeItem(SESSION_KEY)}catch(_){}return}
+   const ticket=epoch;
+   try{
+     const s=JSON.parse(sessionStorage.getItem(SESSION_KEY)||'null');
+     if(!s?.token||!(s.expires>Date.now())){sessionStorage.removeItem(SESSION_KEY);return}
+     await activate({access_token:s.token,expires_in:(s.expires-Date.now())/1000+90},false,ticket);
+   }catch(_){if(ticket===epoch)status('Připoj Google Kalendář znovu.')}
+ }
+ async function connect(){
+   if(inflight||manual||connected)return;
+   if(enabled()){void resume(true);return}
+   const ticket=++epoch;
+   manual=true;controls();status('Připravuji přihlášení…');
+   function finish(error){
+     if(ticket!==epoch)return;
+     manual=false;controls();if(error)status(error);
+   }
+   try{
+     if(!window.google?.accounts?.oauth2)await loadGis();
+     if(ticket!==epoch)return;
+     tokenClient=google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPE,include_granted_scopes:false,
+       callback:async response=>{
+         if(ticket!==epoch)return;
+         if(response.error)return finish('Přihlášení nebylo dokončeno.');
+         try{await activate(response,false,ticket);finish()}
+         catch(e){finish('Ověření kalendáře se nezdařilo. '+e.message)}
+       },error_callback:()=>finish('Přihlášení nebylo dokončeno. Zkus znovu Připojit.')});
+     tokenClient.requestAccessToken({prompt:'select_account'});
+   }catch(e){finish(e.message)}
+ }
  function status(message){
  $('googleCalendarStatus').textContent=message;
  const failed=/nezdař|nepodař|odmít|chyba|chyb|čeká|neplatn|přerušen|vypršel|zrušená|zrušena|kontrola propojení:/i.test(message);
@@ -9430,26 +9583,13 @@ getRedirectResult(auth).catch(e=>report('Přihlášení: '+e.message));
  if(/Obousměrný test aktivní|Návštěva synchronizována do Google|Opraveno propojení a aktualizována/i.test(message))calendarVerified=true;
  window.avantiSetServiceState?.('calendar',!connected?'off':failed||!navigator.onLine?'warning':calendarVerified?'ok':'warning',!connected?'Nepřipojeno':failed?message:calendarVerified?'Připojeno a ověřeno':'Připojeno, ověřuji');
 }
- function controls(){$('googleCalendarConnect').hidden=connected;$('googleCalendarDisconnect').hidden=!connected}
  function loadGis(){return new Promise((resolve,reject)=>{if(window.google?.accounts?.oauth2){resolve();return}const script=document.createElement('script');script.src='https://accounts.google.com/gsi/client';script.async=true;script.onload=resolve;script.onerror=()=>reject(Error('Nepodařilo se načíst přihlášení Google.'));document.head.append(script)})}
- async function connect(){
-  status('Připravuji přihlášení…');
-  try{
-   await loadGis();
-   tokenClient ||= google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPE,callback:async response=>{
-    if(response.error){status('Google přihlášení: '+response.error);return}
-    token=response.access_token;saveSession(response);connected=true;window.dispatchEvent(new Event('av181-google-token-changed'));calendarVerified=false;loadedMonth='';controls();status('Připojeno. Načítám události…');await verifyCalendarConnection();await flushDeletes();await refresh();queueSharedPending();await flushPending();window.avantiTaskCloud?.syncGoogle();startLinkedCheckTimer();void refreshGlobalIndex(true);
-   },error_callback:e=>status('Přihlášení nebylo dokončeno: '+(e.type||'neznámá chyba'))});
-   tokenClient.requestAccessToken({prompt:'consent'});
-  }catch(e){status(e.message)}
- }
- function disconnect(){clearInterval(linkedCheckTimer);linkedCheckTimer=null;globalRequestEpoch++;globalEvents=[];globalLoaded=false;globalIndexError=false;lastGlobalFetchAt=0;if(token&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(token,()=>{});token=null;connected=false;calendarVerified=false;calendarExpires=0;try{sessionStorage.removeItem(SESSION_KEY)}catch(_){}events=[];loadedMonth='';controls();clearGoogleEvents();status('Google Kalendář odpojen.');}
  async function verifyCalendarConnection(){
   if(!connected||!token||!navigator.onLine)return;
   try{
    const url='https://www.googleapis.com/calendar/v3/calendars/'+encodeURIComponent(CALENDAR_ID)+'/events?maxResults=1';
-   const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
-   if(response.status===401){expireSession();return}
+   const attempted=token;const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
+   if(response.status===401){if(attempted===token)expireSession();return}
    if(!response.ok)throw Error('HTTP '+response.status);
    calendarVerified=true;status('Připojeno · Obousměrný test aktivní.');return true;
   }catch(e){status('Ověření Google Kalendáře se nezdařilo: '+e.message);return false}
@@ -9578,8 +9718,8 @@ getRedirectResult(auth).catch(e=>report('Přihlášení: '+e.message));
      const params=new URLSearchParams({timeMin:GLOBAL_FIRST,timeMax:GLOBAL_LAST,singleEvents:'true',orderBy:'startTime',maxResults:'2500',fields:'nextPageToken,items(id,summary,description,location,start(date,dateTime),end(date,dateTime),status)'});
      if(pageToken)params.set('pageToken',pageToken);
      const url='https://www.googleapis.com/calendar/v3/calendars/'+encodeURIComponent(CALENDAR_ID)+'/events?'+params;
-     const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
-     if(response.status===401){expireSession();return false;}
+     const attempted=token;const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
+     if(response.status===401){if(attempted===token)expireSession();return false;}
      if(!response.ok)throw Error('HTTP '+response.status);
      const body=await response.json();
      incoming.push(...(body.items||[]).filter(e=>e.id&&e.status!=='cancelled'));
@@ -9690,6 +9830,7 @@ getRedirectResult(auth).catch(e=>report('Přihlášení: '+e.message));
   }
   $('googleEventBack').onclick=()=>{$('googleEventDetailView').hidden=true;$('calendarView').hidden=false;window.scrollTo(0,0)};
    window.avantiCalendarForceRefresh=async()=>{
+  if(enabled()&&(!connected||Date.now()+60000>=calendarExpires))await resume(true);
   if(!connected||!token)return false;
   const updated=await refresh(true);
   const indexed=await refreshGlobalIndex(true);
@@ -9702,8 +9843,8 @@ async function refresh(force=false){
  loading=true;status('Načítám '+m.label+'…');try{
   const start=new Date(m.first+'T00:00:00'),end=new Date(m.last+'T00:00:00');end.setDate(end.getDate()+1);
   const url='https://www.googleapis.com/calendar/v3/calendars/'+encodeURIComponent(CALENDAR_ID)+'/events?'+new URLSearchParams({timeMin:start.toISOString(),timeMax:end.toISOString(),singleEvents:'true',orderBy:'startTime',maxResults:'2500'});
-  const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
-  if(response.status===401){expireSession();return}
+  const attempted=token;const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
+  if(response.status===401){if(attempted===token)expireSession();return}
   if(!response.ok){const body=await response.json().catch(()=>({}));throw Error((body.error?.message||'HTTP '+response.status)+(response.status===401?' (přihlášení vypršelo)':''))}
   const json=await response.json();
   // Pokud už uživatel přešel na jiný měsíc, zastaralou odpověď neaplikujeme.
@@ -9737,8 +9878,8 @@ async function refresh(force=false){
    function googleEventGone(response,event){return response.status===404||response.status===410||(response.ok&&event?.status==='cancelled')}
    async function confirmGoogleRemoval(url){
     await googleReadWait(450);
-    const second=await fetch(url,{headers:{Authorization:'Bearer '+token}});
-    if(second.status===401){expireSession();return false}
+    const attempted=token;const second=await fetch(url,{headers:{Authorization:'Bearer '+token}});
+    if(second.status===401){if(attempted===token)expireSession();return false}
     if(!second.ok&&second.status!==404&&second.status!==410)return false;
     const e=second.ok?await second.json():null;
     return googleEventGone(second,e);
@@ -9770,8 +9911,8 @@ async function refresh(force=false){
       if(latest.status!=='planned'&&latest.googleCalendarDeleted===true)continue;
       const url='https://www.googleapis.com/calendar/v3/calendars/'+encodeURIComponent(CALENDAR_ID)+'/events/'+encodeURIComponent(v.googleCalendarId);
       try{
-       const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
-       if(response.status===401){expireSession();break}
+       const attempted=token;const response=await fetch(url,{headers:{Authorization:'Bearer '+token}});
+       if(response.status===401){if(attempted===token)expireSession();break}
        if(!response.ok&&response.status!==404&&response.status!==410)continue;
        const e=response.ok?await response.json():null;
        if(googleEventGone(response,e)){
@@ -10199,11 +10340,13 @@ const ids=new Set(),existing=[],absent=[];
  window.addEventListener('avanti-cloud-sync-complete',()=>{if(connected){queueSharedPending();void flushPending();void reconcileLinked()}});
  window.addEventListener('avanti-local-change',()=>{if(connected)paint()});
  controls();updateUnassignedBadge();
- window.addEventListener('focus',()=>{if(connected&&calendarExpires&&Date.now()>=calendarExpires)expireSession()});
- document.addEventListener('visibilitychange',()=>{if(!document.hidden&&connected&&calendarExpires&&Date.now()>=calendarExpires)expireSession()});
+ const wake=()=>{if(!document.hidden&&(enabled()||connected))void resume()};
+ window.addEventListener('focus',wake);
+ window.addEventListener('pageshow',wake);
+ document.addEventListener('visibilitychange',wake);
  window.addEventListener('offline',()=>{if(connected)window.avantiSetServiceState?.('calendar','warning','Zařízení je offline')});
- window.addEventListener('online',()=>{if(connected)status(calendarVerified?'Připojeno · Obousměrný test aktivní.':'Připojeno · čeká na ověření')});
- if(restoreSession()){startLinkedCheckTimer();setTimeout(()=>{void verifyCalendarConnection();void refresh();void flushDeletes();queueSharedPending();void flushPending();void refreshGlobalIndex(true)},0)}
+ window.addEventListener('online',()=>{wake();if(connected)void verifyCalendarConnection()});
+ void restoreSession();
 })();
 </script>
 <script>
@@ -10302,7 +10445,7 @@ if(/^Složka: /.test(t))driveVerified=true;
 const $=id=>document.getElementById(id);
 const KEY='moje-avanti-calendar-tasks-v1';
 const CALENDAR_ID='63f2e0684fd3dfaf8063b7b2976a63e557b7af541dbd5b3b306234cc44eb7d8a@group.calendar.google.com';
-const TOKEN_KEY='avanti-calendar-token-v1';
+
 let editing=null, busy=false, lastSync=0;
 function read(){try{const a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){console.warn('[Úkoly] Neplatná místní data',e);return []}}
 function emit(){window.dispatchEvent(new Event('avanti-calendar-tasks-change'))}
@@ -10321,7 +10464,7 @@ function av218FloatDue(){
  if(modified)save(list);
  return modified;
 }
-function token(){try{const v=JSON.parse(sessionStorage.getItem(TOKEN_KEY)||'null');return v?.token&&v.expires>Date.now()?v.token:null}catch(_){return null}}
+function token(){return window.av181PersonalGoogleAuth?.()?.token||null}
 function status(message){$('avantiTaskGoogleStatus').textContent=message}
 function modal(visible){$('avantiTaskModal').hidden=!visible}
 function listPanel(visible){
