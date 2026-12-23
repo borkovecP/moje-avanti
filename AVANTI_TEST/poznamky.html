@@ -8,6 +8,7 @@ article{display:flex;flex-direction:column;padding:0 clamp(16px,2.4vw,47px) 20px
 @media(max-width:720px){header{height:108px;flex-wrap:wrap;align-content:center;gap:6px 10px}#searchbox{order:6;width:100%;height:39px}#sync span{display:none}#sync{padding:8px}#sync:after{content:'Sync'}#new{font-size:14px;padding:8px 10px}h1{font-size:17px}.env{font-size:9px}main{display:block;height:calc(100dvh - 108px)}#middle,article{height:100%;border:0}body.editing #middle,body:not(.editing) article,body.editing #searchbox,body.editing #menu,body.editing #brand{display:none}body.editing header{height:58px}body.editing main{height:calc(100dvh - 58px)}body.editing #back{display:inline-flex}#tools{padding:9px 0}#tools select{max-width:39%}input,textarea,select{font-size:16px}#rows{padding:0 12px}.row{padding:16px}#body{min-height:145px;font-size:16px}#tools button{min-width:36px}#title{font-size:23px}.stamp{padding:16px 0 9px}footer{padding-bottom:env(safe-area-inset-bottom)}.emptylist{padding-top:15vh}}
 @media(max-width:405px){header{gap:5px;padding:0 7px}#sync:after{display:none}#tools button{padding:6px}#tools select{max-width:34%}}
 [hidden]{display:none!important}
+#showOnCardLine{display:flex;align-items:center;gap:8px;min-height:42px;font-size:14px;cursor:pointer;margin-top:8px;color:#693f0e}#showOnCard{flex:none;width:20px;height:20px;accent-color:#354fa0}
 </style></head>
 <body>
 <header><button id="menu" data-icon="menu" aria-label="Složky"></button><button id="back" data-icon="back">Seznam</button><div id="logo" data-icon="book"></div><div id="brand"><h1>Poznámky</h1><div class="env">AVANTI TEST</div></div>
@@ -15,12 +16,12 @@ article{display:flex;flex-direction:column;padding:0 clamp(16px,2.4vw,47px) 20px
 <button id="sync" class="end"><i></i><span>Pouze toto zařízení</span></button><button id="new" class="primary" data-icon="plus">Nová poznámka</button></header>
 <main><div id="shade"></div>
 <aside><button id="closeSide" data-icon="back">Zpět</button><div id="nav"></div><div class="folderhead">MOJE SLOŽKY<button id="addFolder" title="Nová složka" data-icon="plus"></button></div><div id="folders"></div>
-<div class="bottom"><button id="export" data-icon="download">Zálohovat poznámky</button><button id="import" data-icon="upload">Obnovit ze zálohy</button><input id="file" type="file" accept=".json,application/json" hidden><p>POZNÁMKY · 1.0.0</p></div></aside>
+<div class="bottom"><button id="export" data-icon="download">Zálohovat poznámky</button><button id="import" data-icon="upload">Obnovit ze zálohy</button><input id="file" type="file" accept=".json,application/json" hidden><p>POZNÁMKY · 1.1.0</p></div></aside>
 <section id="middle"><div class="bar"><h2 id="heading" class="clip">Všechny poznámky</h2><span class="pill" id="count">0</span></div><div id="rows"></div></section>
 <article id="welcome"><svg class="book" viewBox="0 0 250 178" fill="none" aria-hidden="true"><ellipse cx="124" cy="158" rx="97" ry="9" fill="#ecf1fa"/><path d="M37 99a86 74 0 1 1 172 0q1 23-10 38H48Q36 119 37 99" fill="#f3f6fd"/><g transform="rotate(-8 123 95)"><rect x="67" y="21" width="114" height="138" rx="10" fill="#354fa0"/><rect x="72" y="26" width="104" height="128" rx="6" fill="#ccd8f4"/><rect x="72" y="23" width="104" height="128" rx="6" fill="white" stroke="#b9c9ed"/><path d="M91 24v127" stroke="#d4dff5"/><path d="M105 48h46M105 62h31" stroke="#4760ab" stroke-width="5" stroke-linecap="round"/><path d="M104 85h56m-56 13h56m-56 13h56m-56 13h34" stroke="#d7e1f4" stroke-width="3" stroke-linecap="round"/><path d="M63 47h16M63 70h16M63 93h16M63 116h16M63 139h16" stroke="#233561" stroke-width="5" stroke-linecap="round"/></g><g transform="rotate(32 179 110)"><path d="M171 59q0-6 7-6h5q6 0 6 6v81l-9 20-9-20z" fill="#f4b24e"/><path d="M171 140h18l-9 20z" fill="#f8dabb"/><path d="M176 152h8l-4 8z" fill="#233561"/><path d="M171 68h18" stroke="#233561" stroke-width="6"/><path d="M185 72v68" stroke="#d78836" stroke-width="5"/></g></svg>
 <h2>První poznámka</h2><p>Zapiš si třeba, které dekory máš u zákazníka vyřadit. Zápis můžeš později zařadit do složky.</p><div><button id="start" class="primary" data-icon="plus">Napsat poznámku</button></div></article>
 <article id="editor" hidden><div id="tools"><select id="folder" aria-label="Složka"></select><button id="pin" data-icon="pin" title="Připnout"></button><button id="done" data-icon="check" title="Označit jako vyřízenou"></button><button id="archive" data-icon="archive" title="Archivovat"></button><button id="trash" data-icon="trash" title="Do koše"></button></div>
-<div id="date" class="stamp"></div><input id="title" placeholder="Název poznámky" aria-label="Název poznámky" maxlength="140"><div id="who" class="flex"></div><textarea id="body" placeholder="Sem napiš nebo nadiktuj poznámku…" aria-label="Text poznámky" maxlength="32000"></textarea>
+<div id="date" class="stamp"></div><input id="title" placeholder="Název poznámky" aria-label="Název poznámky" maxlength="140"><div id="who" class="flex"></div><label id="showOnCardLine" hidden><input type="checkbox" id="showOnCard"> Zobrazovat na kartě zákazníka pod názvem firmy</label><textarea id="body" placeholder="Sem napiš nebo nadiktuj poznámku…" aria-label="Text poznámky" maxlength="32000"></textarea>
 <footer class="flex"><span id="status" role="status"></span><button id="cancel" class="end">Zrušit</button><button id="save" class="primary" data-icon="check">Uložit</button></footer></article></main>
 <dialog id="modal"><h2 id="caption"></h2><p id="message"></p><input id="answer" autocomplete="off" hidden><div id="choices"></div><div id="actions" class="flex"></div></dialog><div id="toast" role="status" hidden></div>
 <script>
@@ -60,7 +61,7 @@ function noteStore(namespace, notify) {
         !Number.isSafeInteger(x.time)||x.time<0||x.time>8640000000000000||!str(x.title,140)||
         !(x.kind==='folder'?x.title.trim()&&['open','trash'].includes(x.state):
         x.kind==='note'&&str(x.text,32000)&&(x.text.trim()||x.title.trim())&&['open','trash','archive'].includes(x.state)&&
-        (x.folder===''||id(x.folder))&&str(x.customer,240)&&typeof x.pin==='boolean'&&typeof x.done==='boolean'))
+        (x.folder===''||id(x.folder))&&str(x.customer,240)&&typeof x.pin==='boolean'&&typeof x.done==='boolean'&&(x.showOnCard===undefined||typeof x.showOnCard==='boolean')))
       throw Error('Neplatný formát poznámky. Původní záznamy zůstaly uložené.');
   }
   function payload(data){
@@ -95,7 +96,7 @@ function noteStore(namespace, notify) {
       const x={kind:old?.kind||d.kind,id:old?.id||uid(),rev:uid(),parent:old?.rev||'',time:Date.now(),state:d.state,title:d.title.trim()};
       if(x.kind==='folder'){
         if(x.state==='open'&&all.some(y=>y.kind==='folder'&&y.rev!==x.parent&&y.state==='open'&&y.title.localeCompare(x.title,'cs',{sensitivity:'accent'})===0))throw Error('Tahle složka už existuje.');
-      }else Object.assign(x,{text:d.text,folder:d.folder||'',customer:d.customer||'',pin:!!d.pin,done:!!d.done});
+      }else Object.assign(x,{text:d.text,folder:d.folder||'',customer:d.customer||'',pin:!!d.pin,done:!!d.done,showOnCard:!!(d.pin&&d.customer&&d.showOnCard===true)});
       verify(x);s.log.push(x);return x;
     },true);
   }
@@ -173,6 +174,8 @@ function draw(){
 }
 function tools(){
  const trash=edit.state==='trash';
+ $('showOnCardLine').hidden=!embedded||!edit.pin||!edit.customer||trash;
+ $('showOnCard').checked=edit.showOnCard===true;
  $('folder').replaceChildren(new Option('Bez složky',''),...folders.map(f=>new Option(f.title,f.id)));
  $('folder').value=folders.some(f=>f.id===edit.folder)?edit.folder:'';
  for(const key of ['pin','done']){
@@ -185,7 +188,7 @@ function tools(){
  for(const k of ['title','body','folder','save'])$(k).disabled=trash;
  $('who').hidden=!embedded;$('who').innerHTML=edit.customer?'<button class="assigned" id="card">'+svg('user')+'<span class="clip">'+esc(custName(cust(edit.customer)))+'</span></button>'+(trash?'':'<button id="unlink" title="Odpojit zákazníka">'+svg('close')+'</button>'):'<button id="addCustomer">'+svg('user')+'Přiřadit zákazníka</button>';
  if($('addCustomer')){$('addCustomer').disabled=trash;$('addCustomer').onclick=chooseCustomer}
- if($('unlink'))$('unlink').onclick=()=>{edit.customer='';changed();tools()};
+ if($('unlink'))$('unlink').onclick=()=>{edit.customer='';edit.showOnCard=false;changed();tools()};
  if($('card'))$('card').onclick=async()=>{if(dirty)return toast('Nejdřív poznámku ulož.');try{await ask('open',edit.customer)}catch(e){error(e)}};
 }
 function setDirty(v){dirty=v;channel('dirty',v)}
@@ -206,7 +209,7 @@ async function refresh(){
  for(const x of rows.filter(x=>x.state==='open')){if(ids.has(x.id))conflicts.add(x.id);ids.add(x.id)}
  if(!sections[scope]&&!folders.some(f=>f.id===scope))scope='all';
  if(!working&&edit?.rev&&!rows.some(x=>x.rev===edit.rev)){
-   if(!dirty)openNote(null);else $('status').textContent='Jinde upraveno · ulož jako kopii'
+   if(!dirty){const same=rows.filter(x=>x.id===edit.id&&x.state===edit.state);openNote(same.length===1?same[0]:null)}else $('status').textContent='Jinde upraveno · ulož jako kopii'
  }
  draw()
 }
@@ -254,8 +257,9 @@ $('new').onclick=$('start').onclick=create;
 $('back').onclick=$('cancel').onclick=async()=>{if(await confirmChange())openNote(null)};
 $('save').onclick=()=>save();$('q').oninput=draw;
 $('title').oninput=$('body').oninput=changed;
+$('showOnCard').onchange=()=>{edit.showOnCard=$('showOnCard').checked;changed()};
 $('folder').onchange=()=>{edit.folder=$('folder').value;changed()};
-for(const k of ['done','pin'])$(k).onclick=()=>{edit[k]=!edit[k];changed();tools()};
+for(const k of ['done','pin'])$(k).onclick=()=>{edit[k]=!edit[k];if(!edit.pin)edit.showOnCard=false;changed();tools()};
 $('archive').onclick=()=>save(edit.state==='archive'?'open':'archive');
 $('trash').onclick=async()=>{if(edit.state==='trash')return save('open');if(await promptUser('Přesunout do koše?','Zápis můžeš později obnovit.',[['Do koše','del']]))save('trash')};
 $('addFolder').onclick=()=>manage();
@@ -294,7 +298,7 @@ if(!embedded){
      if(m.type==='refresh'){refresh().catch(error);return}
      const p=pending.get(m.id);if(!p)return;pending.delete(m.id);clearTimeout(p.timeout);m.err?p.fail(Error(m.err)):p.ok(m.value);
    };
-   refresh().then(()=>channel('ready',{version:'1.0.0',api:1})).catch(e=>channel('fail',e.message))
+   refresh().then(()=>channel('ready',{version:'1.1.0',api:1})).catch(e=>channel('fail',e.message))
  });
  parent.postMessage('avanti-notes-ready-1','*')
 }
