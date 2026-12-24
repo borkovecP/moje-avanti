@@ -1,18 +1,20 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moje AVANTI – Spuštění</title>
-  <meta http-equiv="refresh" content="0;url=./test/moje-avanti-2.9.71-test-celodenni-nahore.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moje AVANTI</title>
+<meta http-equiv="refresh" content="0;url=./test/moje-avanti.html">
+<script>
+(function(){
+  var u = new URL("./test/moje-avanti.html", window.location.href);
+  if (window.location.search) u.search = window.location.search;
+  if (window.location.hash) u.hash = window.location.hash;
+  window.location.replace(u.href);
+})();
+</script>
 </head>
 <body>
-  <p>Otevírám Moje AVANTI…</p>
-  <p>
-    <a href="./test/moje-avanti-2.9.71-test-celodenni-nahore.html">
-      Otevřít aplikaci
-    </a>
-  </p>
+<p>Otevírám aktuální verzi Moje AVANTI… <a href="./test/moje-avanti.html">Pokračovat</a></p>
 </body>
 </html>
