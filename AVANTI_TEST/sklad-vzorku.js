@@ -86,13 +86,13 @@ function draw(){
   if(sort==='qtyAsc'||sort==='qtyDesc')visible.sort((a,b)=>(sort==='qtyAsc'?1:-1)*(a.balance-b.balance));
  }
 
- const headers=log?['Položka','Datum','Pohyb','Ks','Zákazník / poznámka']:editing?['Položka','Stav',mode==='count'?'Skutečnost':'Počet ks',mode==='count'?'Rozdíl':'Nový stav']:['Položka','Příjem','Zákazníci','Na firmu','Inventura','Stav (ks)',''];
+ const headers=log?['Položka','Datum','Pohyb','Ks','Zákazník / poznámka']:editing?['Položka','Stav',mode==='count'?'Skutečnost':'Počet ks',mode==='count'?'Rozdíl':'Nový stav']:['Položka','Aktuální stav (ks)',''];
  el('Head').innerHTML='<tr>'+headers.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
  el('Rows').innerHTML=visible.map((r,i)=>{
   if(log)return '<tr><td>'+label(r.row)+'</td><td>'+esc(fmt(r.date))+'</td><td>'+esc(r.type)+(r.type==='Inventura'?'<small>'+esc(r.before)+' → '+esc(r.actual)+'</small>':'')+'</td><td>'+signed(r.delta)+'</td><td>'+esc([!r.row.kind&&r.kind,r.note].filter(Boolean).join(" · "))+'</td></tr>';
   const value=entries.get(r.key)??'';
-  return '<tr><td>'+label(r)+'</td>'+(editing?'<td>'+r.balance+'</td><td><input aria-label="'+esc(r.name+' '+r.kind)+'" type="number" inputmode="numeric" min="'+(mode==='count'?0:1)+'" step="1" max="999999" data-i="'+i+'" value="'+value+'"></td><td>'+preview(r,value)+'</td>':[r.received,r.issued,r.returned,signed(r.adjust),'<b class="'+(r.balance<0?'loss':'')+'">'+r.balance+'</b>','<button class="secondary" data-log="'+i+'">Historie</button>'].map(x=>'<td class="num">'+x+'</td>').join(''))+'</tr>'
- }).join('')||'<tr><td colspan="7">Žádné odpovídající záznamy.</td></tr>';
+  return '<tr><td>'+label(r)+'</td>'+(editing?'<td>'+r.balance+'</td><td><input aria-label="'+esc(r.name+' '+r.kind)+'" type="number" inputmode="numeric" min="'+(mode==='count'?0:1)+'" step="1" max="999999" data-i="'+i+'" value="'+value+'"></td><td>'+preview(r,value)+'</td>':['<b class="'+(r.balance<0?'loss':'')+'">'+r.balance+'</b>','<button class="secondary" data-log="'+i+'">Historie</button>'].map(x=>'<td class="num">'+x+'</td>').join(''))+'</tr>'
+ }).join('')||'<tr><td colspan="'+headers.length+'">Žádné odpovídající záznamy.</td></tr>';
  summary()
 }
 function delta(r,v){return mode==='count'?v-r.balance:mode==='out'?-v:+v}
