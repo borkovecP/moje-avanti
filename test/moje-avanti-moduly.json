@@ -1,1 +1,1 @@
-{"api": 1, "modules": []}
+{"api": 1, "modules": [{"id": "sklad-vzorku", "name": "Sklad vzorků", "version": "1.0.0", "api": 1, "src": "./moduly/sklad-vzorku-1.0.0.js"}]}
