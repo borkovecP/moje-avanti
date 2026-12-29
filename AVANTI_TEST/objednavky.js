@@ -1,8 +1,8 @@
-/* Moje AVANTI – nezávislý modul Objednávky, 1.0.0 TEST.
+/* Moje AVANTI – nezávislý modul Objednávky, 1.0.1 TEST.
    Záznamy jsou součástí zákazníka; k hostiteli přistupuje pouze přes API. */
 (function(root){
 'use strict';
-const VERSION='1.0.0', KEY='avOrdersV1', MAX_PDF=500*1024, MAX_PDF_TOTAL=1500*1024;
+const VERSION='1.0.1', KEY='avOrdersV1', MAX_PDF=500*1024, MAX_PDF_TOTAL=1500*1024;
 const STAGES=[
  ['inquiry','Přijatá poptávka','Vypracovat nabídku',10],
  ['offer','Odeslaná nabídka','Čeká na objednávku',20],
@@ -13,6 +13,7 @@ const STAGES=[
  ['depositPaid','Zaplacená záloha','Záloha uhrazena',70],
  ['planned','Plánovaný termín expedice','Expedice plánována',80],
  ['shipped','Skutečné odeslání zákazníkovi','Dokončeno',90],
+ ['finished','Ukončeno – bez dalšího sledování','Ukončeno',90],
  ['cancelled','Ukončeno bez realizace','Nerealizováno',90],
  ['reopened','Znovu otevřeno','Otevřeno',0],
  ['note','Poznámka','',0]
@@ -33,7 +34,7 @@ const validDate=d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(Da
 const validTime=t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t||'');
 function status(o){
  const events=o.events||[];let closed='',highest=0,key='';
- for(const e of events){if(e.kind==='shipped'||e.kind==='cancelled')closed=e.kind;else if(e.kind==='reopened')closed='';else if((stage.get(e.kind)?.[3]||0)>highest){highest=stage.get(e.kind)[3];key=e.kind}}
+ for(const e of events){if(['shipped','cancelled','finished'].includes(e.kind))closed=e.kind;else if(e.kind==='reopened')closed='';else if((stage.get(e.kind)?.[3]||0)>highest){highest=stage.get(e.kind)[3];key=e.kind}}
  if(closed)return {key:closed,label:stage.get(closed)[2],closed:true};
  // A paid deposit must not disappear when an estimated shipment date is added.
  const requested=events.findLastIndex(e=>e.kind==='depositRequested'),paid=events.findLastIndex(e=>e.kind==='depositPaid');
@@ -107,6 +108,7 @@ async function pdfFile(file){
 function mount(api){
  const $=id=>document.getElementById(id);
  const dialog=$('avOrderDialog'),global=$('avOrderContent'),card=$('avOrderCard'),branch=$('avOrderBranch');
+ let previewUrl=null;
  let activeFilter='open',query='',sortKey='updatedAt',descending=true,scope=null,editing=null,context=null,busy=false,dirty=false,cardFilter='open',branchFilter='open';
  const get=()=>api.customers(),customer=id=>get().find(c=>c.id===id),tasks=()=>api.tasks();
  const flatten=()=>get().flatMap(c=>rows(c).map(o=>({c,o})));
@@ -148,18 +150,18 @@ function mount(api){
   if(!$('branchPaneAvOrders').hidden)cardDraw(branch,api.current(),api.branch(),branchFilter);
  }
  function error(e){$('avOrderError').textContent=e?.message||String(e);}
- function setDialog(html,title){dialog.innerHTML='<div class="av-order-dialog-head"><h2>'+esc(title)+'</h2>'+button('close','Zavřít ×')+'</div><p id="avOrderError" role="alert"></p>'+html;if(!dialog.open)dialog.showModal();dirty=false;}
- function close(){if(busy)return;if(dirty&&!confirm('Zavřít bez uložení rozepsaného záznamu?'))return;dirty=false;dialog.close();editing=null;context=null;}
+ function setDialog(html,title){if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}dialog.innerHTML='<div class="av-order-dialog-head"><h2>'+esc(title)+'</h2>'+button('close','Zavřít ×')+'</div><p id="avOrderError" role="alert"></p>'+html;if(!dialog.open)dialog.showModal();dirty=false;}
+ function close(){if(busy)return;if(dirty&&!confirm('Zavřít bez uložení rozepsaného záznamu?'))return;dirty=false;if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}dialog.close();editing=null;context=null;}
  function branchesSelect(c,bid=''){
   return '<option value="">Celá firma / bez provozovny</option>'+api.branches(c||{}).filter(b=>!b.archived||b.id===bid).map(b=>'<option value="'+esc(b.id)+'" '+(b.id===bid?'selected':'')+'>'+esc(b.name||b.city||'Provozovna')+'</option>').join('');
  }
- function stagesSelect(kind){return STAGES.filter(e=>!['reopened'].includes(e[0])).map(([k,l])=>'<option value="'+k+'" '+(k===kind?'selected':'')+'>'+esc(l)+'</option>').join('');}
+ function stagesSelect(kind){return STAGES.filter(e=>!['reopened','finished'].includes(e[0])).map(([k,l])=>'<option value="'+k+'" '+(k===kind?'selected':'')+'>'+esc(l)+'</option>').join('');}
  function stageFields(kind='inquiry',event=null,initial=false){
-  return '<label>Typ záznamu<select name="kind">'+(initial?'<option value="">Bez prvního záznamu</option>':'')+stagesSelect(kind)+'</select></label><label>Datum<input name="date" type="date" required value="'+esc(event?.date||today())+'"></label><label class="av-order-wide">Text e-mailu / poznámka<textarea name="text" rows="5" placeholder="Vlož text z e-mailu nebo doplň poznámku…">'+esc(event?.text||'')+'</textarea></label><div class="av-order-wide" data-pdf-field '+(kind==='confirmation'?'':'hidden')+'><label>PDF potvrzení (do 500 kB)<input name="pdf" type="file" accept="application/pdf,.pdf"></label>'+(event?.pdf?'<small>Uloženo: '+esc(event.pdf.name)+'</small><label class="av-order-check"><input name="removePdf" type="checkbox"> Odstranit stávající PDF</label>':'')+'</div><div class="av-order-wide av-order-reminder-form" data-reminder-field '+(['inquiry','received'].includes(kind)&&!event?'':'hidden')+'><label class="av-order-check"><input type="checkbox" name="remind"> Přidat připomínku do kalendáře</label><div class="av-order-grid" data-reminder-time hidden><label>Datum<input type="date" name="remDate" value="'+today()+'"></label><label>Čas<input type="time" name="remTime" value="17:00"></label></div></div>';
+  return '<label>Typ záznamu<select name="kind">'+(initial?'<option value="">Bez prvního záznamu</option>':'')+stagesSelect(kind)+'</select></label><label>Datum<input name="date" type="date" required value="'+esc(event?.date||today())+'"></label><label class="av-order-wide">Text e-mailu / poznámka<textarea name="text" rows="5" placeholder="Vlož text z e-mailu nebo doplň poznámku…">'+esc(event?.text||'')+'</textarea></label><div class="av-order-wide" data-pdf-field '+(kind==='confirmation'?'':'hidden')+'><label>PDF potvrzení (do 500 kB)</label><input name="pdf" type="file" accept="application/pdf,.pdf" hidden><button type="button" class="av-pdf-add" data-oa="pickPdf">+ Přidat PDF</button><p data-pdf-selected role="status"></p>'+(event?.pdf?'<small class="av-pdf-ok">✓ PDF vloženo: '+esc(event.pdf.name)+'</small><label class="av-order-check"><input name="removePdf" type="checkbox"> Odstranit stávající PDF</label>':'')+'</div><div class="av-order-wide av-order-reminder-form" data-reminder-field '+(['inquiry','received'].includes(kind)&&!event?'':'hidden')+'><label class="av-order-check"><input type="checkbox" name="remind"> Přidat připomínku do kalendáře</label><div class="av-order-grid" data-reminder-time hidden><label>Datum<input type="date" name="remDate" value="'+today()+'"></label><label>Čas<input type="time" name="remTime" value="17:00"></label></div></div>';
  }
  function wireStage(form,event){
   const update=()=>{const k=form.elements.kind.value;form.querySelector('[data-pdf-field]').hidden=k!=='confirmation';const r=form.querySelector('[data-reminder-field]');r.hidden=!!event||!['inquiry','received'].includes(k);if(r.hidden)form.elements.remind.checked=false;form.querySelector('[data-reminder-time]').hidden=!form.elements.remind.checked;};
-  form.elements.kind.onchange=update;form.elements.remind.onchange=update;update();
+  form.elements.pdf.onchange=()=>{const f=form.elements.pdf.files[0];form.querySelector('[data-pdf-selected]').textContent=f?'✓ Vybráno: '+f.name+' – ulož záznam.':'';};form.elements.kind.onchange=update;form.elements.remind.onchange=update;update();
  }
  function openNew(cid='',bid=''){
   context={cid,bid};editing=null;const cs=get().filter(c=>!c.archived&&!c.isColleague&&api.isCustomer(c)).sort((a,b)=>ownerName(a).localeCompare(ownerName(b),'cs'));
@@ -176,7 +178,7 @@ function mount(api){
    if(!pending(o,k)&&!on)return '';
    return '<div class="av-order-reminder-row"><div><strong>'+esc(t.label)+'</strong><small>'+(on?esc(fmt(existing.date)+' '+existing.time):'Bez aktivní připomínky')+'</small></div>'+button('reminder',on?'Změnit':'Přidat','data-kind="'+k+'"')+(on?button('cancelReminder','Zrušit','data-kind="'+k+'"'):'')+'</div>';
   }).join('');
-  const history=[...(o.events||[])].reverse().map(e=>'<article class="av-order-event"><div><strong>'+esc(stage.get(e.kind)?.[1]||e.kind)+'</strong><span>'+esc(fmt(e.date))+'</span></div>'+(e.text?'<div class="av-order-text">'+esc(e.text)+'</div>':'')+(e.pdf?button('pdf','Náhled PDF: '+esc(e.pdf.name),'data-eid="'+esc(e.id)+'"')+button('downloadPdf','Stáhnout PDF','data-eid="'+esc(e.id)+'"'):'')+(!['shipped','cancelled','reopened'].includes(e.kind)?button('editEvent','Upravit záznam','data-eid="'+esc(e.id)+'"'):'')+'</article>').join('');
+  const history=[...(o.events||[])].reverse().map(e=>'<article class="av-order-event"><div><strong>'+esc(stage.get(e.kind)?.[1]||e.kind)+'</strong><span>'+esc(fmt(e.date))+'</span></div>'+(e.text?'<div class="av-order-text">'+esc(e.text)+'</div>':'')+(e.pdf?'<p class="av-pdf-ok">✓ PDF vloženo</p>'+button('pdf','Náhled PDF: '+esc(e.pdf.name),'data-eid="'+esc(e.id)+'"')+button('downloadPdf','Stáhnout PDF','data-eid="'+esc(e.id)+'"'):'')+(!['shipped','cancelled','finished','reopened'].includes(e.kind)?button('editEvent','Upravit záznam','data-eid="'+esc(e.id)+'"'):'')+'</article>').join('');
   setDialog('<div class="av-order-detail-summary"><div><strong>'+esc(ownerName(c))+'</strong>'+(branchName(c,o)?'<small>'+esc(branchName(c,o))+'</small>':'')+'<span class="av-order-status '+(s.closed?'closed':'')+'">'+esc(s.label)+'</span></div>'+button('rename','Upravit název / provozovnu')+'</div>'+(reminderHtml?'<h3>Moje úkoly</h3>'+reminderHtml:'')+'<div class="av-order-actions">'+(s.closed?button('reopen','Znovu otevřít'): '<button type="button" data-oa="addEvent">+ Přidat záznam</button>'+button('finish','Ukončit zakázku'))+'</div><h3>Historie zakázky</h3>'+(history||'<p class="muted">Zatím bez záznamů.</p>')+'<div class="av-order-actions av-order-danger">'+button('delete','Smazat testovací zakázku')+'</div>',o.title);
  }
  function openEntry(kind, eid=null){
@@ -228,6 +230,7 @@ function mount(api){
   const b=e.target.closest('[data-oa]');if(!b||busy)return;const act=b.dataset.oa;
   const area=b.closest('#avOrderContent,#avOrderCard,#avOrderBranch');let pair;
   try{
+   if(act==='pickPdf'){dialog.querySelector('input[name=pdf]').click();return;}
    if(act==='new'){openNew(area===global?'':api.current(),area===branch?api.branch():'');return;}
    if(act==='open'){openDetail(b.dataset.cid,b.dataset.oid);return;}
    if(act==='filter'){activeFilter=b.dataset.filter;drawGlobal();return;}
@@ -236,14 +239,14 @@ function mount(api){
    if(act==='backDetail'){if(dirty&&!confirm('Zahodit rozepsané změny?'))return;openDetail(context.cid,context.oid);return;}
    pair=context&&find(context.cid,context.oid);if(!pair)return;const {c,o}=pair;
    if(act==='addEvent'){const s=status(o),k=({inquiry:'offer',offer:'received',received:'sent',sent:'confirmation',confirmation:'planned',depositRequested:'depositPaid',depositPaid:'planned',planned:'shipped'})[s.key]||'note';openEntry(k);return;}
-   if(act==='finish'){openEntry('shipped');return;}
+   if(act==='finish'){if(confirm('Ukončit zakázku bez povinného data expedice? Aktivní připomínky se uzavřou.')){commit(c,addEvent(o,{kind:'finished',date:today()}));openDetail(c.id,o.id);}return;}
    if(act==='editEvent'){openEntry('',b.dataset.eid);return;}
    if(act==='rename'){openRename();return;}
    if(act==='reminder'){openReminder(b.dataset.kind);return;}
    if(act==='cancelReminder'){if(confirm('Zrušit tuto připomínku v kalendáři?')){commit(c,o,false,{kind:b.dataset.kind,cancel:true});openDetail(c.id,o.id);}return;}
    if(act==='reopen'){if(confirm('Znovu otevřít tuto zakázku?')){commit(c,addEvent(o,{kind:'reopened',date:today()}));openDetail(c.id,o.id);}return;}
    if(act==='delete'){if(confirm('Trvale smazat tuto TEST zakázku včetně historie a příloh?')){commit(c,o,true);dirty=false;close();}return;}
-   if(act==='pdf'||act==='downloadPdf'){const p=o.events.find(e=>e.id===b.dataset.eid)?.pdf;if(!p)return;const blob=new Blob([Uint8Array.from(atob(p.data),x=>x.charCodeAt(0))],{type:'application/pdf'}),url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';if(act==='downloadPdf')a.download=p.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),120000);return;}
+   if(act==='pdf'||act==='downloadPdf'){const p=o.events.find(e=>e.id===b.dataset.eid)?.pdf;if(!p)return;const blob=new Blob([Uint8Array.from(atob(p.data),x=>x.charCodeAt(0))],{type:'application/pdf'}),url=URL.createObjectURL(blob);if(act==='pdf'){setDialog('<div class="av-order-actions">'+button('backDetail','← Zpět k zakázce')+button('downloadPdf','Stáhnout PDF','data-eid="'+esc(b.dataset.eid)+'"')+'</div><iframe class="av-pdf-preview" title="Náhled PDF" src="'+esc(url)+'"></iframe><p>Pokud se PDF nezobrazí správně, použij Stáhnout PDF.</p>',p.name);previewUrl=url;return;}const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';if(act==='downloadPdf')a.download=p.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),120000);return;}
   }catch(err){if(dialog.open)error(err);else alert(err.message);}
  }
  for(const el of [global,card,branch,dialog])el.addEventListener('click',onClick);
