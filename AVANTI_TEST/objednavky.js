@@ -1,8 +1,8 @@
-/* Moje AVANTI – nezávislý modul Objednávky, 1.0.1 TEST.
+/* Moje AVANTI – nezávislý modul Objednávky, 1.0.2 TEST.
    Záznamy jsou součástí zákazníka; k hostiteli přistupuje pouze přes API. */
 (function(root){
 'use strict';
-const VERSION='1.0.1', KEY='avOrdersV1', MAX_PDF=500*1024, MAX_PDF_TOTAL=1500*1024;
+const VERSION='1.0.2', KEY='avOrdersV1', MAX_PDF=500*1024, MAX_PDF_TOTAL=1500*1024;
 const STAGES=[
  ['inquiry','Přijatá poptávka','Vypracovat nabídku',10],
  ['offer','Odeslaná nabídka','Čeká na objednávku',20],
@@ -109,7 +109,7 @@ function mount(api){
  const $=id=>document.getElementById(id);
  const dialog=$('avOrderDialog'),global=$('avOrderContent'),card=$('avOrderCard'),branch=$('avOrderBranch');
  let previewUrl=null;
- let activeFilter='open',query='',sortKey='updatedAt',descending=true,scope=null,editing=null,context=null,busy=false,dirty=false,cardFilter='open',branchFilter='open';
+ let activeFilter='all',query='',sortKey='updatedAt',descending=true,scope=null,editing=null,context=null,busy=false,dirty=false,cardFilter='all',branchFilter='all';
  const get=()=>api.customers(),customer=id=>get().find(c=>c.id===id),tasks=()=>api.tasks();
  const flatten=()=>get().flatMap(c=>rows(c).map(o=>({c,o})));
  const find=(cid,oid)=>{const c=customer(cid),o=rows(c).find(x=>x.id===oid);return c&&o?{c,o}:null};
@@ -127,7 +127,7 @@ function mount(api){
   const field=({c,o},k)=>({customer:ownerName(c)+' '+branchName(c,o),title:o.title,status:status(o).label,updatedAt:o.updatedAt,reminder:chosenReminder(o)?.date||'',exp:exp(o)})[k]||'';
   hits.sort((a,b)=>(desc?-1:1)*field(a,skey).localeCompare(field(b,skey),'cs',{numeric:true})||a.o.id.localeCompare(b.o.id));
   const cols=[['customer','Zákazník / provozovna'],['title','Zakázka'],['status','Stav'],['updatedAt','Poslední změna'],['reminder','Připomínka'],['exp','Expedice']];
-  return '<p class="muted av-order-count">Zobrazeno: '+hits.length+'</p>'+(hits.length?'<div class="av-order-table"><table><thead><tr>'+cols.map(([k,L])=>'<th aria-sort="'+(skey===k?(desc?'descending':'ascending'):'none')+'"><button type="button" data-oa="sort" data-key="'+k+'">'+L+' '+(skey===k?(desc?'↓':'↑'):'↕')+'</button></th>').join('')+'</tr></thead><tbody>'+hits.map(({c,o})=>{const s=status(o),r=chosenReminder(o);return '<tr><td>'+esc(ownerName(c))+(branchName(c,o)?'<small>'+esc(branchName(c,o))+'</small>':'')+'</td><td><button class="av-order-link" type="button" data-oa="open" data-cid="'+esc(c.id)+'" data-oid="'+esc(o.id)+'">'+esc(o.title)+'</button></td><td><span class="av-order-status '+(s.closed?'closed':pending(o,'offer')||pending(o,'send')?'attention':'')+'">'+esc(s.label)+'</span></td><td>'+esc(localTime(o.updatedAt))+'</td><td>'+ (r?esc(fmt(r.date)+' '+r.time):'—')+'</td><td>'+esc(fmt(exp(o)))+(lastOf(o,'shipped')?' <small>skutečná</small>':exp(o)?' <small>plán</small>':'')+'</td></tr>'}).join('')+'</tbody></table></div>':'<p class="muted av-order-empty">Žádné zakázky v tomto přehledu.</p>');
+  return '<p class="muted av-order-count">Zobrazeno: '+hits.length+'</p>'+(hits.length?'<div class="av-order-table"><table><thead><tr>'+cols.map(([k,L])=>'<th aria-sort="'+(skey===k?(desc?'descending':'ascending'):'none')+'"><button type="button" data-oa="sort" data-key="'+k+'">'+L+' '+(skey===k?(desc?'↓':'↑'):'↕')+'</button></th>').join('')+'</tr></thead><tbody>'+hits.map(({c,o})=>{const s=status(o),r=chosenReminder(o);return '<tr><td><button class="av-order-link" type="button" data-oa="customer" data-cid="'+esc(c.id)+'" data-bid="'+esc(o.branchId||'')+'">'+esc(ownerName(c))+(branchName(c,o)?'<small>'+esc(branchName(c,o))+'</small>':'')+'</button>'+'</td><td><button class="av-order-link" type="button" data-oa="open" data-cid="'+esc(c.id)+'" data-oid="'+esc(o.id)+'">'+esc(o.title)+'</button></td><td><span class="av-order-status '+(s.closed?'closed':pending(o,'offer')||pending(o,'send')?'attention':'')+'">'+esc(s.label)+'</span></td><td>'+esc(localTime(o.updatedAt))+'</td><td>'+ (r?esc(fmt(r.date)+' '+r.time):'—')+'</td><td>'+esc(fmt(exp(o)))+(lastOf(o,'shipped')?' <small>skutečná</small>':exp(o)?' <small>plán</small>':'')+'</td></tr>'}).join('')+'</tbody></table></div>':'<p class="muted av-order-empty">Žádné zakázky v tomto přehledu.</p>');
  }
  function filterOptions(value){return [['open','Otevřené'],['closed','Ukončené'],['all','Všechny'],['offer','Vypracovat nabídky'],['send','Odeslat objednávky']].map(([v,l])=>'<option value="'+v+'" '+(v===value?'selected':'')+'>'+l+'</option>').join('')}
  function drawGlobal(){
@@ -141,8 +141,9 @@ function mount(api){
  }
  function refresh(){
   if(!api.enabled())return;
-  $('avOrderTab').textContent='Objednávky ('+rows(customer(api.current())).filter(o=>!status(o).closed).length+')';
-  $('avOrderBranchTab').textContent='Objednávky ('+rows(customer(api.current())).filter(o=>o.branchId===api.branch()&&!status(o).closed).length+')';
+  function tabCount(el,orders){const open=orders.filter(o=>!status(o).closed).length;el.textContent='Objednávky ('+orders.length+')';if(open){const badge=document.createElement('span');badge.className='av-order-open-count';badge.textContent=open;badge.title='Rozpracované zakázky: '+open;el.append(badge);}}
+  tabCount($('avOrderTab'),rows(customer(api.current())));
+  tabCount($('avOrderBranchTab'),rows(customer(api.current())).filter(o=>o.branchId===api.branch()));
   const tileCount=flatten().filter(({o})=>!status(o).closed).length;
   $('avOrderTileCount').textContent=tileCount+' otevřených';
   if(!$('avOrdersView').hidden)drawGlobal();
@@ -232,6 +233,7 @@ function mount(api){
   try{
    if(act==='pickPdf'){dialog.querySelector('input[name=pdf]').click();return;}
    if(act==='new'){openNew(area===global?'':api.current(),area===branch?api.branch():'');return;}
+   if(act==='customer'){if(area===global)api.openCustomer(b.dataset.cid,b.dataset.bid);else api.openCustomer(b.dataset.cid,b.dataset.bid,false);return;}
    if(act==='open'){openDetail(b.dataset.cid,b.dataset.oid);return;}
    if(act==='filter'){activeFilter=b.dataset.filter;drawGlobal();return;}
    if(act==='sort'){const k=b.dataset.key;descending=sortKey===k?!descending:['updatedAt','reminder','exp'].includes(k);sortKey=k;refresh();return;}
@@ -255,7 +257,7 @@ function mount(api){
  dialog.addEventListener('input',()=>{dirty=true});dialog.addEventListener('change',()=>{dirty=true});dialog.addEventListener('submit',submit);
  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
  function reconcile(){const list=restoreMissing(get(),tasks());if(list)api.saveTasks(list);}
- return {open(){activeFilter='open';query='';api.show();refresh();},refresh,reconcile,close};
+ return {open(){activeFilter='all';query='';api.show();refresh();},resume(){api.show();refresh();},refresh,reconcile,close};
 }
 const api={api:1,version:VERSION,mount,model:{status,pending,makeOrder,addEvent,taskChanges,restoreMissing,rows,validDate,pdfFile}};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
