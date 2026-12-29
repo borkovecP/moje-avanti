@@ -214,4 +214,4 @@ return {open(){
 }});
 
 
-(()=>{let instance=null;const tile=document.getElementById('swOpen'),host=document.getElementById('swHost');window.AvantiModules.register('sklad-vzorku','1.0.0',{activate(){if(!window.avStockBridge)throw Error('Chybí rozhraní skladu');tile.onclick=()=>{try{if(!instance)instance=window.avSampleWarehouse.mount(host,window.avStockBridge);instance.open()}catch(e){alert(e.message)}};tile.hidden=false;},deactivate(){tile.hidden=true;tile.onclick=null;host.replaceChildren();instance=null;document.getElementById('whOverview').hidden=false;}})})();
+(()=>{let instance=null;const tile=document.getElementById('swOpen'),host=document.getElementById('swHost');window.AvantiModules.register('sklad-vzorku','1.0.1',{activate(){if(!window.avStockBridge)throw Error('Chybí rozhraní skladu');tile.onclick=()=>{try{if(!instance)instance=window.avSampleWarehouse.mount(host,window.avStockBridge);instance.open()}catch(e){alert(e.message)}};tile.hidden=false;},deactivate(){tile.hidden=true;tile.onclick=null;host.replaceChildren();instance=null;document.getElementById('whOverview').hidden=false;}})})();
