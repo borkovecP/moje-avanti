@@ -1,4 +1,4 @@
-// AVANTI TEST 2.9.298 – verze cloudového formátu 2. Jediný projekt, explicitní seznam dat. Bez přenosu přístupových údajů a nastavení přihlášení.
+// AVANTI TEST 2.9.299 – verze cloudového formátu 2. Jediný projekt, explicitní seznam dat. Bez přenosu přístupových údajů a nastavení přihlášení.
 const config={projectId:'moje-avanti-test',authDomain:'moje-avanti-test.firebaseapp.com',apiKey:'AIzaSyAKo9TUaG4OaO71n3tXPm9PldBqBd1um5E',appId:'1:447816184383:web:4047889fced4dec7053e8a'};
 const suffixes=['customers','visits','sample-catalog','detached-samples','ideas','reminders','reminder-folders','calendar-tasks','warehouse-gifts','library-folders','library-records','monthly-visit-targets','dashboard-shared','annual-ranking','deleted'];
 const keys=suffixes.map(n=>'moje-avanti-'+n+'-v1');
@@ -250,7 +250,7 @@ async function sync(manual=false){
     if(!manual)return;
     const verified=await loadRemote(account,head,hash);
     if(await digest(verified)!==hash)throw Error('Původní cloudová data se nepodařilo ověřit.');
-    if(!confirm('Převést TEST na nový formát rozdělených dat?\n'+describe(stats(raw))+'\nPůvodní bloky zůstanou v databázi. Na ostatních zařízeních nejdřív otevři TEST 2.9.298.'))return;
+    if(!confirm('Převést TEST na nový formát rozdělených dat?\n'+describe(stats(raw))+'\nPůvodní bloky zůstanou v databázi. Na ostatních zařízeních nejdřív otevři TEST 2.9.299.'))return;
     await transmit(account,head,raw,hash);return
    }
    if(manual){const verified=await loadRemote(account,head,hash);if(await digest(verified)!==hash||snapshot()!==raw||user!==account)throw Error('Cloudová data se nepodařilo ověřit.');}
@@ -269,7 +269,7 @@ async function sync(manual=false){
     if(!manual)return;
     const verified=await loadRemote(account,head,remote);
     if(await digest(verified)!==remote)throw Error('Původní cloudová data se nepodařilo ověřit.');
-    if(!confirm('Převést TEST a uložit místní změny do nového formátu?\n'+describe(stats(raw))+'\nNa ostatních zařízeních nejdřív otevři TEST 2.9.298.'))return
+    if(!confirm('Převést TEST a uložit místní změny do nového formátu?\n'+describe(stats(raw))+'\nNa ostatních zařízeních nejdřív otevři TEST 2.9.299.'))return
    }
    await transmit(account,head,raw,hash);return
   }
