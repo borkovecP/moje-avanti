@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 2.9.288</title>
+<!doctype html><html lang="cs"><head><script>if(!localStorage.getItem("avanti-v3-transition")){localStorage.removeItem("moje-avanti-sync-195-on");localStorage.removeItem("moje-avanti-sync-25-on");localStorage.setItem("avanti-v3-transition","1");}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1d22" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>Moje AVANTI · 3.0.0</title>
 <link rel="apple-touch-icon" sizes="180x180" href="./moje-avanti-icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="./moje-avanti-icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="./moje-avanti-icon-512.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Moje AVANTI">
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a;background:#f4f5f7}*{box-sizing:border-box}body{margin:0}header{background:#a71f2b;color:white;padding:13px 25px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}header strong{font-size:23px}header small{display:block;opacity:.85;margin-top:3px}main{max-width:1480px;margin:25px auto;padding:0 18px}h1{font-size:25px;margin:0 0 8px}h2{font-size:21px;margin:0 0 16px}p{line-height:1.5}button,.filebutton{border:0;background:#a71f2b;color:#fff;border-radius:9px;padding:10px 14px;font:600 14px inherit;cursor:pointer}button{font-size:14px;font-weight:600}button.secondary,.filebutton{background:white;color:#34353a;border:1px solid #d7d9df}button.danger{background:#fff0f1;color:#9a1a24}button:hover,.tile:hover{filter:brightness(.97)}.panel{background:white;border:1px solid #e0e2e6;border-radius:14px;padding:20px;box-shadow:0 3px 14px #1c26300a}.muted{color:#737780}.lead{color:#737780;margin:0 0 22px}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;min-height:155px;padding:20px;background:white;border:1px solid #e0e2e6;border-radius:15px;color:#27282b;box-shadow:0 3px 12px #1c263008}.tile .symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:12px;background:#f9e8ea;color:#a71f2b;font-size:24px}.tile b{font-size:18px}.tile small{color:#737780;font-size:13px;font-weight:400}.tile.placeholder{opacity:.75}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.topline h1{margin:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,textarea{width:100%;padding:11px;border:1px solid #cfd2d9;border-radius:9px;font:inherit;background:white}input[type=file]{display:none}.search{margin-bottom:14px}.customer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #eee;padding:9px 0}.customer:first-child{border-top:0}.customer h3{margin:0 0 3px;font-size:15px}.customer p{margin:0;font-size:13px;color:#737780}.customer button{padding:8px 11px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}.wide{grid-column:1/-1}.address-group{border:1px solid #e0e2e6;border-radius:10px;padding:12px;margin-top:2px}.address-group summary{font-weight:700;cursor:pointer;padding:4px}.address-group .formgrid{margin-top:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.notice{font-size:12px;color:#777;margin-top:20px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px}.detail section{border-bottom:1px solid #eee;padding-bottom:12px}.detail h3{font-size:13px;color:#777;margin:0 0 7px}.detail p{margin:4px 0}.detail a{color:#a71f2b;text-decoration:none}.detail .full{grid-column:1/-1}[hidden]{display:none!important}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:140px}.detail{grid-template-columns:1fr}.detail .full{grid-column:auto}.formgrid{grid-template-columns:1fr}.toolbar button,.toolbar .filebutton{flex:1;text-align:center}header{padding:18px}main{margin:18px auto}}@media(max-width:420px){.tiles{gap:10px}.tile{padding:14px;min-height:135px}.tile b{font-size:16px}.topline{flex-wrap:wrap}}
@@ -1530,7 +1530,7 @@ header button.header-service[data-status="error"] .service-dot{background:#ff7c7
 /* Kontrola aktuální schválené verze: pouze čtení, bez změn databáze. */
 (function(){
  'use strict';
- const THIS_VERSION='2.9.288';
+ const THIS_VERSION='3.0.0';
  const MANIFEST='./moje-avanti-release.json';
  let latestChecked=0, checking=false;
  function showWarning(message, version, canUpdate){
@@ -2124,7 +2124,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
  };
 })();
 </script>
-<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version"><b id="av259Badge"></b><span>2.9.288</span></span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
+<header><button id="brandHome" class="brand" title="Domovská obrazovka">Moje AVANTI <span class="brand-version"><b id="av259Badge"></b><span>3.0.0</span></span></button><nav aria-label="Hlavní navigace"><button id="navCustomers" class="av217-hidden-nav">♧ Zákazníci <span id="navCustomerIncomplete" class="unassigned-badge" hidden></span></button><button id="navVisits" class="av217-hidden-nav">▤ Návštěvy <span id="navVisitsFollowUp" class="unassigned-badge avanti-followup-badge" hidden title="Nedokončené schůzky"></span> <span id="navVisitsPending" class="unassigned-badge avanti-pending-badge" hidden></span></button><button id="navCalendar" class="av217-hidden-nav">▦ Kalendář <span id="navCalendarUnassigned" class="unassigned-badge" hidden></span> <span id="navCalendarTasks" class="unassigned-badge avanti-tasks-badge" title="Nesplněné úkoly">0</span></button><span class="av191-head-stat" id="av191VisitsCount" title="Uskutečněné osobní návštěvy tento měsíc / měsíční plán">Návštěvy —/—</span><span class="av191-head-stat" id="av217OutreachCount" role="button" tabindex="0" title="Oslovení zákazníci v tomto měsíci">Oslovení – / –</span><span class="av191-head-stat" id="av191CustomersCount" title="Různí zákazníci navštívení letos / aktivní zákazníci v databázi">Zákazníci —/—</span></nav><div id="headerServiceStates" role="group" aria-label="Stav připojení služeb"><button id="headerCalendarState" class="header-service" type="button" data-status="off" title="Google Kalendář: nepřipojeno" aria-label="Google Kalendář: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span class="service-dot"></span></button><button id="headerDriveState" class="header-service" type="button" data-status="off" title="Google Disk: nepřipojeno" aria-label="Google Disk: nepřipojeno"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h7l7 12-3.5 6h-14L1 15 8 3Z"/><path d="m8 3 7 12M1 15h21"/></svg><span class="service-dot"></span></button></div><button id="headerSync" type="button" title="Stav synchronizace; podrobnosti v Nastavení" aria-label="Stav synchronizace" data-status="waiting"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></svg><span id="headerSyncDot"></span><span id="headerSyncRev">–</span></button></header>
 <main>
 <section id="homeView"><div class="tiles"><button class="tile av193-home-tile" hidden="" id="avOrderTile" style="--accent:#8b3c18;--soft:#f7e9df" type="button"><span aria-hidden="true" class="symbol" style="font-size:45px;line-height:1">▤</span><b>Objednávky</b><small id="avOrderTileCount">0 otevřených</small></button>
 <button class="tile" id="tileCustomers"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2"/><path d="M17 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg></span><b>Zákazníci <span id="tileCustomerIncomplete" class="unassigned-badge" hidden></span></b><small>Kontakty a karty zákazníků · <span id="homeCount">0</span></small></button>
@@ -2284,7 +2284,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
 <div class="av201-action-slot"><button type="button" class="secondary" id="customerFilterClear">↻ Vymazat filtry</button><button type="button" id="customerFilterApply">✓ Použít filtry</button></div>
 </div></div>
 <div id="incompletePanel" class="incomplete-panel" hidden><div class="incomplete-head"><h2>Nedokončené záznamy</h2><button type="button" class="secondary" id="incompleteClose">Zavřít přehled</button></div><p class="muted">Po výběru zákazníka otevřeš jeho kartu a doplníš chybějící údaje.</p><div id="incompleteList"></div></div><div id="av227ReviewPanel" class="incomplete-panel" hidden><div class="incomplete-head"><h2>K prověření</h2><button type="button" class="secondary" id="av227ReviewClose">Zavřít přehled</button></div><p class="muted">Ručně označené údaje, které je potřeba ověřit nebo opravit.</p><div id="av227ReviewList"></div></div><div class="customer-filter-lower"><div class="toolbar customer-toolbar"><button type="button" id="av195NewColleague" class="secondary av195-new-colleague">+ Přidat kolegu</button><button type="button" class="secondary" id="av218MeetingsOpen">▦ Porady</button><button type="button" class="secondary" id="customerBulkToggle">Vybrat zákazníky</button><button type="button" class="danger" id="customerBulkDelete" hidden>Smazat vybrané (0)</button><button type="button" class="secondary" id="customerBulkCancel" hidden>Zrušit výběr</button></div><div id="customerActiveFilters" class="customer-active-filters" hidden></div><div id="av200CustomerFound" class="av200-customer-found" role="status" aria-live="polite" hidden></div></div>
-<div class="panel"><div id="customers"></div></div><p class="notice">Testovací verze. Před většími změnami exportuj zálohu.</p></section>
+<div class="panel"><div id="customers"></div></div><p class="notice">Před většími změnami exportuj zálohu.</p></section>
 <section id="av218MeetingsView" hidden>
  <div class="topline"><button type="button" class="secondary" id="av218MeetingsBack">← Zpět na zákazníky</button><h1>Porady</h1></div>
  <div class="panel av218-meetings-panel"><p class="muted">Interní přehled porad propojených s kalendářem. Porady se vykazují do týdenního hlášení, ale nezapočítávají se mezi obchodní návštěvy.</p><div id="av218MeetingsList" class="visit-history-list"></div></div>
@@ -2429,7 +2429,7 @@ body>header #brandHome .brand-version{display:inline-flex!important;flex-directi
 <option value="300000">Každých 5 minut (Mac)</option>
 </select></label>
 <p class="muted" id="syncIntervalInfo" style="font-size:13px;margin:8px 0 0">Nastavení platí jen pro toto zařízení. Po uložení změn se synchronizuje bez čekání na interval. Tlačítko „Synchronizovat nyní“ funguje kdykoliv.</p>
-</div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 2.9.288</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
+</div><div class="settings-block settings-backup"><h2>Údržba cloudové databáze</h2><p class="muted">Kontrola historie pouze čtením. Ruční snímek vychází z potvrzených cloudových dat a může odstranit nepotřebnou historii.</p><div class="settings-actions"><button class="secondary" id="deltaMaintenanceRead" type="button">Zkontrolovat historii</button><button class="secondary" id="deltaMaintenanceWrite" type="button">Vytvořit ověřený snímek</button></div><p class="muted" id="deltaMaintenanceStatus" role="status" style="white-space:pre-wrap"></p></div><div class="settings-block settings-backup" id="cloudReceivePanel"><h2>První připojení Macu</h2><p class="muted">Jednorázově převezme zákazníky, návštěvy a číselník vzorků z cloudu pouze do tohoto prohlížeče. Místní data předtím zazálohuje. <strong>Do cloudu nic nezapisuje.</strong> Používej jen v nové prázdné testovací aplikaci na Macu (nebo se starými testovacími daty 1+1), vždy s vypnutou synchronizací.</p><div class="settings-actions"><button class="secondary" disabled="" id="syncReceiveCloud" type="button">↓ Převzít data z cloudu do Macu</button></div><p aria-live="polite" class="muted" id="syncReceiveStatus" role="status" style="white-space:pre-wrap"></p></div><div class="settings-block settings-backup"><h2>Přechod na synchronizaci 3.0</h2><p class="muted">Jednorázově zkopíruje ověřená původní cloudová data do nové struktury. Původní databázi nemění. Nejdříve zazálohuj data a zablokuj staré zápisy podle návodu.</p><button id="syncSeedTest" type="button" class="secondary" disabled>Převést původní cloud do verze 3.0</button><p id="syncSeedStatus" role="status" class="muted"></p></div><h2>O aplikaci</h2><p>Moje AVANTI · 3.0.0</p><p class="muted">Stav synchronizace se zobrazuje vpravo v červené liště.</p></div></details></div></section><section id="av164ExportsView" hidden><div class="topline"><button type="button" class="secondary" id="av164ExportsBack">← Zpět</button><h1>EXPORTY</h1></div><div class="panel av164-exports-panel"><p class="muted">Pravidelné týdenní exporty. Stejné funkce zůstávají dostupné také v Nastavení.</p><div class="settings-block"><h2>Týdenní hlášení návštěv</h2><p class="muted">Celý týden od pondělí do neděle. Předvolen je poslední dokončený týden.</p><div class="settings-actions"><label class="field">Datum v týdnu<input type="date" id="av164QuickWeek"></label><button type="button" id="av164QuickReport">↓ Export týdenního hlášení (Excel)</button></div><p id="av164QuickWeekText" class="muted"></p></div><div class="settings-block"><h2>Vydané vzorky</h2><p class="muted">Záznamy s činností „Dodáno“ za zvolené období.</p><div class="settings-actions"><label class="field">Od<input type="date" id="av164QuickFrom"></label><label class="field">Do<input type="date" id="av164QuickTo"></label><button type="button" id="av164QuickIssued">↓ Export vydaných vzorků (Excel)</button></div><p id="av164QuickIssuedStatus" class="muted" role="status"></p></div></div></section>
 
 <section id="av196MailView" hidden>
   <div class="topline"><button type="button" class="secondary" id="av196MailBack">← Nástroje</button><h1>Hromadné e-maily</h1></div>
@@ -6963,20 +6963,20 @@ $('restoreAllFile').onchange=async e=>{
   if(backup.app!=='Moje AVANTI'||backup.backupType!=='complete'||!Array.isArray(backup.customers)||!Array.isArray(backup.visits))throw Error('Neplatná úplná záloha.');
   if(new Set(backup.customers.map(c=>c.id)).size!==backup.customers.length||new Set(backup.visits.map(v=>v.id)).size!==backup.visits.length)throw Error('Záloha obsahuje duplicitní ID.');
   if(!backup.customers.every(c=>c&&typeof c.id==='string'&&(typeof c.company==='string'||typeof c.person==='string'))||!backup.visits.every(v=>v&&typeof v.id==='string'&&typeof v.date==='string'))throw Error('Záloha obsahuje neplatné záznamy.');
-  if(visits.some(v=>v.googleCalendarId&&!v.historicalOnly)||backup.visits.some(v=>v.googleCalendarId&&!v.historicalOnly))throw Error('Obnova návštěv propojených s Google Kalendářem není bezpečně podporovaná. Nic nebylo změněno.');
-  const preparedVisits=backup.visits.map(historicalVisit);
+  if(!(location.hostname==='borkovecp.github.io'&&location.pathname.startsWith('/moje-avanti/')))throw Error('Import pouze na produkční adrese.');
+  const preparedVisits=structuredClone(backup.visits);
   const preparedSamples=Array.isArray(backup.detachedSamples)?backup.detachedSamples:getDetachedSamples();
   if(!preparedSamples.every(x=>x&&typeof x==='object'))throw Error('Neplatná historická evidence vzorků.');
   // Katalog vzorků se při obnově nepřepisuje, aby nebyl nechtěně poškozen.
   const extra=av278RestoreChanges(backup);
   downloadAvantiSegment('komplet-pred-obnovou',av278Payload());
-  if(!confirm('Před pokračováním ověř, že záloha současných dat byla skutečně stažena.\n\nObnovit '+backup.customers.length+' zákazníků a '+preparedVisits.length+' historických návštěv?\nObnoví se také poznámky a další moduly obsažené v záloze. Vyplněný číselník vzorků zůstane beze změny.\n\nANO = obnovit, NE = beze změny.')){importOutcome('cancel','Obnova úplné zálohy byla zrušena. Data zůstala beze změny.');return;}
+  if(!confirm('Před pokračováním ověř, že záloha současných dat byla skutečně stažena.\n\nObnovit '+backup.customers.length+' zákazníků a '+preparedVisits.length+' návštěv se zachovanými vazbami?\nObnoví se také poznámky a další moduly obsažené v záloze. Vyplněný číselník vzorků zůstane beze změny.\n\nANO = obnovit, NE = beze změny.')){importOutcome('cancel','Obnova úplné zálohy byla zrušena. Data zůstala beze změny.');return;}
   const changes=[[KEY,JSON.stringify(backup.customers)],[VISIT_KEY,JSON.stringify(preparedVisits)],['moje-avanti-detached-samples-v1',JSON.stringify(preparedSamples)],...extra];
   const old=changes.map(([key])=>[key,localStorage.getItem(key)]);
   try{
    for(const [key,value] of changes)localStorage.setItem(key,value);
    data=backup.customers;visits=preparedVisits;render();fillCustomerClassifications();
-   window.dispatchEvent(new Event('avanti-local-change'));alert('Obnova dokončena.\nZákazníci: '+data.length+'\nHistorické návštěvy: '+visits.length+'\nAplikace se nyní znovu načte.');location.reload();
+   window.dispatchEvent(new Event('avanti-local-change'));alert('Obnova dokončena.\nZákazníci: '+data.length+'\nNávštěvy: '+visits.length+'\nAplikace se nyní znovu načte.');location.reload();
   }catch(err){for(const [key,value] of old){try{if(value===null)localStorage.removeItem(key);else localStorage.setItem(key,value)}catch(_){}}throw Error('Uložení selhalo; byl proveden pokus o obnovení původních dat: '+err.message)}
  }catch(err){importOutcome('error','Obnova úplné zálohy nebyla provedena: '+err.message)}finally{e.target.value=''}
 };
@@ -7882,14 +7882,21 @@ render();
 <script type="module">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js';
 import {getAuth,GoogleAuthProvider,signInWithPopup,signInWithRedirect,getRedirectResult,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js';
-import {getFirestore,doc,getDoc,getDocFromServer,runTransaction} from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js';
+import {getFirestore,doc,getDoc as rawGetDoc,getDocFromServer as rawGetDocFromServer,runTransaction as rawRunTransaction,collection,getDocsFromServer} from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-firestore.js';
 const config={apiKey:'AIzaSyAQobrG_n5fUdnQgS9JSYyvWokSWrIhwzo',authDomain:'moje-avanti.firebaseapp.com',projectId:'moje-avanti',storageBucket:'moje-avanti.firebasestorage.app',messagingSenderId:'1075628554394',appId:'1:1075628554394:web:0f9b8d925ae69d6b44c723'};
 const $=id=>document.getElementById(id);
+import {adapter} from './delta/adapter.mjs?v=3000';
+if(!(location.hostname==='borkovecp.github.io'&&location.pathname.startsWith('/moje-avanti/')))throw Error('Neplatná produkční adresa');
 const app=initializeApp(config),auth=getAuth(app),db=getFirestore(app),provider=new GoogleAuthProvider();
+const {getDoc,getDocFromServer,runTransaction,checkpoint}=adapter({db,doc,getDocFromServer:rawGetDocFromServer,runTransaction:rawRunTransaction,onWrite:info=>{let el=document.getElementById('deltaWriteInfo');if(!el){el=document.createElement('p');el.id='deltaWriteInfo';el.className='muted';document.getElementById('syncState').after(el);}el.textContent='Poslední potvrzený zápis hlavní databáze: '+info.count+' změněných záznamů · '+info.bytes+' B ('+(info.bytes/1024).toFixed(2)+' KiB) · '+info.kind;}});
 provider.setCustomParameters({prompt:'select_account'});
 const BASE='moje-avanti-sync-195-baseline',ON='moje-avanti-sync-25-on',DEL='moje-avanti-deleted-v1',HIST='moje-avanti-history-view-v3';
 const KC='moje-avanti-customers-v1',KV='moje-avanti-visits-v1';
 const ref=uid=>doc(db,'users',uid,'sync','v2');
+const maintenanceStatus=$('deltaMaintenanceStatus');
+async function maintenanceInspect(){const uid=auth.currentUser?.uid;if(!uid)throw Error('Nejprve se přihlas');const col=collection(db,'users',uid,'deltaV3');const h=await rawGetDocFromServer(doc(db,'users',uid,'deltaV3','head'));if(!h.exists())throw Error('Cloud není inicializován');const m=h.data(),docs=await getDocsFromServer(col),ids=docs.docs.map(d=>d.id);maintenanceStatus.textContent=['Revize cloudu (aplikace): '+(m.revision+1),'Interní revize historie: '+m.revision,'Aktuální snímek: '+m.manifest.revision,'Předchozí snímek: '+(m.previousSnapshot?.manifest.revision??'neevidován'),'Uložené snímky (metadata): '+ids.filter(x=>/^snapshot-.*-meta$/.test(x)).length,'Počet uložených revizí: '+ids.filter(x=>/^revision-\d+$/.test(x)).length,'Vyčištěno do revize: '+(m.prunedThrough??0),'Poslední zaznamenané čištění: '+(m.lastPrune?m.lastPrune.at+' · '+m.lastPrune.deleted+' dokumentů':'zatím bez záznamu')].join('\n');}
+async function maintenanceAction(write){const buttons=[$('deltaMaintenanceRead'),$('deltaMaintenanceWrite')];buttons.forEach(b=>b.disabled=true);try{if(write){if(!auth.currentUser)throw Error('Nejprve se přihlas');if(!confirm('Vytvořit ověřený snímek aktuálních cloudových dat a provést bezpečnou údržbu historie? Místní změny se tím neodesílají.'))return;const done=await checkpoint(ref(auth.currentUser.uid));await maintenanceInspect();maintenanceStatus.textContent+='\n'+(done?'Snímek vytvořen.':'Snímek již odpovídá aktuální revizi.');}else await maintenanceInspect();}catch(e){maintenanceStatus.textContent='Údržba: '+e.message;}finally{buttons.forEach(b=>b.disabled=false);}}
+$('deltaMaintenanceRead').onclick=()=>maintenanceAction(false);$('deltaMaintenanceWrite').onclick=()=>maintenanceAction(true);
 const CATALOG_KEY='moje-avanti-sample-catalog-v1';
 const CATALOG_BASE='moje-avanti-sync-catalog-baseline-v1';
 // Samostatný modul nemůže volat funkce skryté v předchozím IIFE.
@@ -8710,6 +8717,8 @@ function mergeCustomerEntries(baseList,localList,remoteList,customerId,field){
   for(const key of new Set([...Object.keys(b||{}),...Object.keys(l),...Object.keys(r)])){
    if(key==='id')continue;
    const bv=b?.[key],lv=l[key],rv=r[key],lc=!eq(lv,bv),rc=!eq(rv,bv);
+   if(lc&&rc&&!eq(lv,rv)&&field==='avOrdersV1'&&key==='events'&&Array.isArray(lv)&&Array.isArray(rv)){result[key]=mergeCustomerEntries(bv,lv,rv,customerId,'avOrdersV1/'+id+'/events');continue;}
+   if(lc&&rc&&!eq(lv,rv)&&field==='avOrdersV1'&&key==='updatedAt'&&typeof lv==='string'&&typeof rv==='string'){result[key]=lv>rv?lv:rv;continue;}
    if(lc&&rc&&!eq(lv,rv))
     throw Error('Současná úprava stejného údaje ('+label+'/'+id+'/'+key+'). Nic se nepřepsalo; synchronizace pozastavena');
    const value=lc?lv:rv;
@@ -8900,7 +8909,14 @@ function av274Checkpoint(base,sent,confirmed,raw){
  if(changed)localStorage.setItem(BASE,JSON.stringify({...base,customers}));
 }
 
+// TEST 304: ignore PDF-only differences; retain all order text and metadata.
+function withoutOrderPDF(state){
+ const copy=structuredClone(state);
+ for(const c of copy.customers)for(const o of c.avOrdersV1||[])for(const e of o.events||[])delete e.pdf;
+ return copy;
+}
 function merge(base,loc,remote,verifiedEnds={},approvedRegularRepair=false,chooseMonth=null){
+ base=withoutOrderPDF(base);loc=withoutOrderPDF(loc);remote=withoutOrderPDF(remote);
  const gone={customers:{...remote.deleted.customers,...loc.deleted.customers},visits:{...remote.deleted.visits,...loc.deleted.visits}};
  const out={customers:[],visits:[],deleted:gone,settings:{historyView:''}};
  for(const kind of ['customers','visits']){
@@ -8971,7 +8987,7 @@ function merge(base,loc,remote,verifiedEnds={},approvedRegularRepair=false,choos
         const v=ac?a:b;if(v!==undefined)goals[y]=v;
        }obj[field]=goals;continue;
       }
-      if(kind==='customers'&&(field==='branches'||field==='contacts'||field==='sampleEvents'||field==='historyEntries')&&
+      if(kind==='customers'&&(field==='branches'||field==='contacts'||field==='sampleEvents'||field==='historyEntries'||field==='avOrdersV1')&&
          Array.isArray(lv)&&Array.isArray(rv)&&
          (bv===undefined||Array.isArray(bv))){
        obj[field]=mergeCustomerEntries(bv,lv,rv,id,field);
@@ -9071,7 +9087,7 @@ function checked(){if(!lastVerifiedAt){$('syncChecked').textContent='Zatím neov
 function verified(rev){lastVerifiedAt=Date.now();lastVerifiedRev=rev;$('headerSyncRev').textContent=String(rev);status('ok','Synchronizováno');checked()}
 setInterval(checked,10000);
 
-function controls(){$('syncCheckCloud').disabled=!user||busy||enabled();$('syncLogin').hidden=!!user;$('syncEnable').disabled=!user||busy||enabled();$('syncEnable').textContent=enabled()?'Synchronizace zapnutá':'Zapnout synchronizaci';$('syncNow').disabled=!enabled()||busy;$('syncPause').disabled=!enabled()||busy;$('syncIntervalSelect').disabled=busy;$('syncReceiveCloud').disabled=!user||busy||!isSyncPausedOnThisDevice()||enabled()}
+function controls(){$('syncSeedTest').disabled=!user||busy||!isSyncPausedOnThisDevice()||enabled();$('syncCheckCloud').disabled=!user||busy||enabled();$('syncLogin').hidden=!!user;$('syncEnable').disabled=!user||busy||enabled();$('syncEnable').textContent=enabled()?'Synchronizace zapnutá':'Zapnout synchronizaci';$('syncNow').disabled=!enabled()||busy;$('syncPause').disabled=!enabled()||busy;$('syncIntervalSelect').disabled=busy;$('syncReceiveCloud').disabled=!user||busy||!isSyncPausedOnThisDevice()||enabled()}
 function stop(s){localStorage.removeItem(ON);clearInterval(timer);timer=null;status(s.includes('⚠')?'error':'warning',s.includes('⚠')?'Vyžaduje pozornost':'Vypnuto');report(s);controls()}
  function temporaryConnectionError(e){
   const code=String(e?.code||'').toLowerCase(),message=String(e?.message||'').toLowerCase();
@@ -9209,6 +9225,11 @@ $('syncCheckCloud').onclick=async()=>{
    lines.push('Mac: '+itemCount(deviceCatalog)+' položek; cloud: '+itemCount(cloudCatalog)+' položek.',
     eq(deviceCatalog,cloudCatalog)?'✓ Číselníky jsou shodné.':'⚠ Číselníky se liší; před zapnutím vyžadují kontrolu.');
   }
+  const counts=(state,cat)=>{const orders=state.customers.flatMap(c=>c.avOrdersV1||[]);return [orders.length,orders.reduce((n,o)=>n+(o.events||[]).length,0),orders.reduce((n,o)=>n+(o.events||[]).filter(e=>e.pdf).length,0),(cat?.stock278||[]).length,state.customers.reduce((n,c)=>n+(c.sampleEvents||[]).length,0)];};
+  const labels=['Objednávky','Historie objednávek','PDF','Pohyby skladu','Evidence vzorků zákazníků'];
+  const lc=counts(device,deviceCatalog),rc=mainSnap.exists()?counts(clean(mainSnap.data()),catalogSnap.exists()?catalogSnap.data().catalog:null):null;
+  lines.push('','EVIDENCE A MODULY');labels.forEach((label,i)=>lines.push(label+': místně '+lc[i]+' · cloud '+(rc?rc[i]:'nenalezen')+(rc&&lc[i]!==rc[i]?' · rozdíl':'')));
+  for(const [label,id] of [['Poznámky','ideasV1'],['Připomínky','remindersV1'],['Složky připomínek','reminderFoldersV1'],['Složky knihovny','libraryFoldersV1'],['Záznamy knihovny','libraryRecordsV1'],['Dárkový sklad','giftWarehouseV1'],['Úkoly kalendáře','calendarTasksV1'],['Měsíční cíle','monthlyVisitTargetsV1'],['Nastavení přehledu','dashboardSettingsV1'],['Žebříček obratů','turnoverRankingV1']]){try{const d=await rawGetDocFromServer(doc(db,'users',uid,'sync',id));lines.push(label+': '+(d.exists()?'cloud dostupný · '+new TextEncoder().encode(JSON.stringify(d.data())).length+' B':'cloudový dokument nenalezen'));}catch(e){lines.push(label+': kontrola selhala · '+e.message);}}
   lines.push('','Toto je diagnostika. Synchronizace se nezapnula.');
   output.textContent=lines.join('\n');
  }catch(e){output.textContent='Kontrola nedokončena: '+e.message+'\nNedocházelo k zápisu do cloudu ani do místních dat.';}
@@ -9230,24 +9251,7 @@ $('syncEnable').onclick=async()=>{
   const freshDevice=before.customers.length===0&&before.visits.length===0&&!localStorage.getItem(BASE);
   // Nejprve ověř cloud; starý lokální záznam může postrádat ochranný tombstone.
   let snap=await getDocFromServer(ref(uid));
-  if(!snap.exists()){
-   // Nové prostředí: inicializace pouze z opravdu prázdného zařízení,
-   // po výslovném potvrzení. Nikdy neobnovovat cloud z historických dat.
-   if(beforeRaw.customers.length||beforeRaw.visits.length||localStorage.getItem(BASE)||
-      Object.keys(beforeRaw.deleted.customers).length||Object.keys(beforeRaw.deleted.visits).length)
-     throw Error('Cloud je prázdný, ale toto zařízení obsahuje starší data. Inicializaci proveď na čistém zařízení.');
-   if(!confirm('VYTVOŘIT PRÁZDNÝ CLOUD?\n\nVe Firebase chybí synchronizační data. Vytvoří se prázdná databáze zákazníků a návštěv (0 + 0).\n\nNejprve se stáhne záloha tohoto zařízení. Pokračovat?'))return;
-   backup(beforeRaw);
-   if(user?.uid!==uid||!eq(local(),beforeRaw))throw Error('Místní data nebo přihlášení se změnily. Nic nebylo vytvořeno.');
-   await runTransaction(db,async tx=>{
-    const current=await tx.get(ref(uid));
-    if(current.exists())return;
-    if(!eq(local(),beforeRaw))throw Error('Místní data se změnila.');
-    tx.set(ref(uid),{...beforeRaw,schema:2,revision:1});
-   });
-   snap=await getDoc(ref(uid));
-   if(!snap.exists())throw Error('Cloud nebyl vytvořen.');
-  }
+  if(!snap.exists())throw Error('Nejdříve proveď jednorázový převod do verze 3.0.');
   if(user?.uid!==uid)throw Error('Přihlášení se změnilo');
   const remote=clean(snap.data());valid(remote);
   // Pokud cloud prokazatelne eviduje smazani test-014, lze stary lokalni
@@ -9413,8 +9417,8 @@ async function receiveCloudToThisDevice(){
   // Zarizeni obsahujici realna data nesmi byt prepsano pouhym omylem.
   const emptyMac=before.customers.length===0&&before.visits.length===0&&itemCount(beforeCatalog)===0;
   const legacyTestMac=before.customers.length===1&&before.visits.length===1&&itemCount(beforeCatalog)===0;
-  if(!emptyMac&&!legacyTestMac)
-   throw Error('Převzetí je povoleno pouze na prázdné testovací instalaci Macu, případně se starými testovacími daty 1 zákazník / 1 návštěva a prázdným číselníkem. Jiná místní data nebyla změněna.');
+  if(!emptyMac)
+   throw Error('Převzetí je povoleno pouze na prázdném zařízení. Jiná místní data nebyla změněna.');
   const cloud=await fetchBoth();
   // Zive pocty cloudu se mohou menit; nevyzadujeme historicke pilotni hodnoty.
   // Odmitneme ale prazdny nebo zjevne podezrely serverovy obsah.
@@ -9481,6 +9485,27 @@ async function receiveCloudToThisDevice(){
   info.textContent='Převzetí nedokončeno: '+e.message;
  }finally{busy=false;controls();}
 }
+$('syncSeedTest').onclick=async()=>{
+ if(!user||busy||!isSyncPausedOnThisDevice())return;
+ const uid=user.uid,info=$('syncSeedStatus');busy=true;controls();
+ try{
+  const legacy=await rawGetDocFromServer(ref(uid)),existing=await getDocFromServer(ref(uid));
+  if(existing.exists())throw Error('Nová databáze již existuje. Převod se neopakuje.');
+  if(!legacy.exists())throw Error('Původní cloud nebyl nalezen.');
+  const state=clean(legacy.data()),before=local();valid(state);valid(before);
+  if(!state.customers.length||!eq(state,before))throw Error('Místní data a původní cloud se liší. Převod zastaven; nejprve ověř synchronizaci 2.9.288 a zálohu.');
+  const cat=await rawGetDocFromServer(catalogRef(uid));if(!cat.exists()||!eq(cat.data().catalog,readCatalog()))throw Error('Číselník se liší. Převod zastaven.');
+  $('backupAll').click();
+  if(!confirm('PŘEVOD DO 3.0 – '+state.customers.length+' zákazníků, '+state.visits.length+' návštěv. Potvrď, že záloha je stažena a staré zápisy jsou zablokovány pravidly Firebase. Pokračovat?'))return;
+  if(user?.uid!==uid||!eq(local(),before)||!isSyncPausedOnThisDevice())throw Error('Místní stav se změnil.');
+  await runTransaction(db,async tx=>{const current=await tx.get(ref(uid));const source=await tx.getLegacy(ref(uid));if(!source.exists()||!eq(source.data(),legacy.data()))throw Error('Původní cloud se změnil.');if(current.exists())throw Error('Nová databáze již existuje.');if(user?.uid!==uid||!eq(local(),before))throw Error('Místní stav se změnil.');tx.set(ref(uid),{...state,schema:2,revision:1});});
+  const [next,previous]=await Promise.all([getDocFromServer(ref(uid)),rawGetDocFromServer(ref(uid))]);
+  if(!next.exists()||!eq(clean(next.data()),state)||!previous.exists()||!eq(previous.data(),legacy.data()))throw Error('Kontrola převodu nesouhlasí. Synchronizaci nezapínej.');
+  localStorage.setItem(BASE,JSON.stringify(state));localStorage.setItem(CATALOG_BASE,JSON.stringify(cat.data().catalog));
+  lastVerifiedAt=Date.now();lastVerifiedRev=next.data().revision;$('headerSyncRev').textContent=String(lastVerifiedRev);checked();status('warning','Převod ověřen · synchronizace vypnuta');
+  info.textContent='Převod ověřen: '+state.customers.length+' zákazníků, '+state.visits.length+' návštěv. Původní cloud zachován. Synchronizace vypnuta.';report(info.textContent);
+ }catch(e){info.textContent='Převod zastaven: '+e.message;report(info.textContent);status('error','Vyžaduje pozornost');}finally{busy=false;controls();}
+};
 $('syncReceiveCloud').onclick=receiveCloudToThisDevice;
 $('syncNow').onclick=async()=>{await sync();if(user?.uid&&enabled())await syncWarehouse(user.uid)};window.avantiCloudSyncNow=async()=>{if(!enabled())return false;const before=lastVerifiedAt;await sync();return enabled()&&!busy&&lastVerifiedAt!==null&&lastVerifiedAt!==before};$('syncPause').onclick=()=>{stop('Synchronizace pozastavena.');showNotesStatus('Poznámky zůstávají v tomto zařízení · synchronizace vypnutá','pending')};
 let localChangeTimer=null;
@@ -9528,7 +9553,7 @@ getRedirectResult(auth).catch(e=>report('Přihlášení: '+e.message));
 </script><script>
 /* Google Calendar API: příchozí události se přiřazují bez přepisování původních polí. */
 (()=>{'use strict';
- const CLIENT_ID='1075628554394-6jf1ucipdhu4s4ctqrd3jb6vmub8iop9.apps.googleusercontent.com';
+ const CLIENT_ID='disabled-test.apps.googleusercontent.com';
  const CALENDAR_ID='63f2e0684fd3dfaf8063b7b2976a63e557b7af541dbd5b3b306234cc44eb7d8a@group.calendar.google.com';
  const SCOPE='https://www.googleapis.com/auth/calendar.events https://www.googleapis.com/auth/calendar.calendarlist.readonly';
  const $=id=>document.getElementById(id);
@@ -10481,7 +10506,7 @@ const ids=new Set(),existing=[],absent=[];
     dequeue(id);loadedMonth='';
     status('Návštěva synchronizována do Google Kalendáře.');alert('Google potvrdil uložení návštěvy '+v.date+' '+v.time+'.');
     await refresh();
-   }catch(err){status('Google odmítl zápis: '+err.message);alert('Google odmítl TEST: '+err.message+'\nZačátek: '+JSON.stringify(body.start))}
+   }catch(err){status('Google odmítl zápis: '+err.message);alert('Google odmítl zápis: '+err.message+'\nZačátek: '+JSON.stringify(body.start))}
   });
   window.addEventListener('avanti-visit-deleted',e=>{
    const {visitId,googleCalendarId}=e.detail||{};
@@ -10521,7 +10546,7 @@ const ids=new Set(),existing=[],absent=[];
 <script>
 /* Samostatný přístup Google Drive API, pouze scope drive.readonly. */
 (()=>{'use strict';
- const CLIENT_ID='1075628554394-6jf1ucipdhu4s4ctqrd3jb6vmub8iop9.apps.googleusercontent.com';
+ const CLIENT_ID='disabled-test.apps.googleusercontent.com';
  const SCOPE='https://www.googleapis.com/auth/drive.readonly';
  const CENIKY_FOLDER_ID='1Q1-CKkkWnJfGFJIravbmiayyvP4EenPx';
  const $=id=>document.getElementById(id);
