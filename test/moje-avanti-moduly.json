@@ -1,1 +1,1 @@
-{"api": 1, "modules": [{"id": "sklad-vzorku", "name": "Sklad vzorků", "version": "1.0.1", "api": 1, "src": "./moduly/sklad-vzorku-1.0.1.js"}, {"id": "objednavky", "name": "Objednávky", "version": "1.0.5", "api": 1, "src": "./moduly/objednavky-1.0.5.js"}]}
+{"api": 1, "modules": [{"id": "sklad-vzorku", "name": "Sklad vzorků", "version": "1.0.2", "api": 1, "src": "./moduly/sklad-vzorku-1.0.2.js"}, {"id": "objednavky", "name": "Objednávky", "version": "1.0.5", "api": 1, "src": "./moduly/objednavky-1.0.5.js"}]}
